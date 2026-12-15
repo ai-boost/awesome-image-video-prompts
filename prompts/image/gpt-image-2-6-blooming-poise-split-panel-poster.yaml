@@ -1,0 +1,35 @@
+id: gpt-image-2-6-blooming-poise-split-panel-poster
+title:
+  en: Red gown model in photo and paper cut diorama
+  zh: 红裙模特的照片与剪纸微景观双拼海报
+model: GPT Image 2.6
+mode: image-edit
+category: poster
+tags:
+- split-panel
+- paper-cut
+- diorama
+- editorial-poster
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2131602577074577627
+  credit: Sharon Riley
+  likes: 182
+  captured: '2026-12-15'
+  posted: '2026-12-12'
+notes:
+  en: 'The prompt splits the frame 50/50: the top panel keeps the reference photo''s subject, outfit and pose as real photography, and the bottom panel rebuilds the same figure as layered paper sculpture in a scalloped window. Fixed slots for palette, theme and title, plus a named ivory paper ground and registration marks, tie both halves into one editorial system.'
+  zh: 提示词把画面平分为两半：上半部分保留参考照片中的人物、服装和姿态，呈现真实摄影；下半部分把同一人物重建为叠层剪纸雕塑，置于波浪边框的窗口中。固定的配色、主题与标题槽位，加上象牙色纸张底纹和套准标记，把两部分统一为一套编辑风格。
+prompt: |
+  Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [ACCENT COLOR] as the dominant palette.
+  Upper panel — Photographic reality (50%)
+  Display the original reference photograph, preserving the subject's identity, outfit, pose, proportions, accessories and distinctive visual features. Use realistic textures, soft natural lighting, balanced composition and premium editorial photography.
+  Lower panel — Artistic reinterpretation (50%)
+  Reimagine the same subject as an intricate handcrafted 3D paper-cut diorama inside an organic scalloped window. Surround the subject with layered paper sculptures inspired by [ENVIRONMENT OR THEME].
+  Preserve recognizable details, colors and silhouette. Use curved paper edges, realistic paper thickness, tactile textures, overlapping layers and delicate ambient shadows.
+  Graphic design details
+  Use a warm ivory textured paper background, thin circular construction lines, geometric registration marks, miniature illustrated icons representing the subject, small color swatches, subtle botanical motifs and restrained vintage serif typography.
+  Add a small title reading [TITLE] and edition number [EDITION NUMBER].
+  Maintain a cohesive visual relationship between both panels.
+  Mood: [EMOTIONAL TONE]. Premium contemporary editorial design, handcrafted paper engineering, sophisticated art direction, museum-quality collectible print.
+  Negative prompt: No watermarks, random text, distorted anatomy, unnecessary objects or cluttered composition.

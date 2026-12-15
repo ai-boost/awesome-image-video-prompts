@@ -104,33 +104,33 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1259 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (197)
-  - [Action, chases and sports](#vid-action) (256)
-  - [Sci-fi and fantasy](#vid-scifi-fantasy) (112)
+- [Video prompts](#video) (1274 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (201)
+  - [Action, chases and sports](#vid-action) (258)
+  - [Sci-fi and fantasy](#vid-scifi-fantasy) (116)
   - [Anime and animation](#vid-anime) (85)
-  - [Ads and product videos](#vid-commercial) (142)
+  - [Ads and product videos](#vid-commercial) (143)
   - [Dialogue and talking heads](#vid-dialogue) (59)
-  - [Music and dance](#vid-music-dance) (52)
-  - [Phone footage and vlogs](#vid-vlog) (201)
+  - [Music and dance](#vid-music-dance) (53)
+  - [Phone footage and vlogs](#vid-vlog) (203)
   - [Nature, travel and aerial](#vid-nature) (13)
   - [Animals and pets](#vid-animal) (39)
-  - [VFX and transformations](#vid-vfx) (103)
-- [Image prompts](#image) (1529 entries)
-  - [Posters and editorial layouts](#img-poster) (230)
+  - [VFX and transformations](#vid-vfx) (104)
+- [Image prompts](#image) (1545 entries)
+  - [Posters and editorial layouts](#img-poster) (234)
   - [Infographics and slides](#img-infographic) (96)
   - [Phone and UI mockups](#img-ui-mockup) (30)
-  - [Product shots and e-commerce](#img-product) (80)
+  - [Product shots and e-commerce](#img-product) (81)
   - [Logos, ads and packaging](#img-brand) (28)
   - [Photo realism](#img-realism) (147)
-  - [Portraits](#img-portrait) (300)
+  - [Portraits](#img-portrait) (306)
   - [Characters and figures](#img-character) (115)
-  - [Illustration](#img-illustration) (130)
-  - [Comics and storyboards](#img-comic) (21)
-  - [Photo to art](#img-photo-to-art) (133)
+  - [Illustration](#img-illustration) (131)
+  - [Comics and storyboards](#img-comic) (22)
+  - [Photo to art](#img-photo-to-art) (135)
   - [Architecture and interiors](#img-architecture) (24)
   - [Maps](#img-map) (16)
-  - [Collage](#img-collage) (112)
+  - [Collage](#img-collage) (113)
   - [Photo editing](#img-edit) (67)
 - [Agent recipes: editing video](#recipes) (5 entries)
 - [Guides and skills](#guides)
@@ -141,31 +141,31 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
-- 2026-12-08 · [Archer aims up at shoebill on branch](pages/en/video-animal.md#seedance-archer-shoebill-slapstick) · Seedance 2.5
-- 2026-12-08 · [Steampunk city balcony with airship and train](pages/en/video-scifi-fantasy.md#kling-steampunk-city-balcony-remaster) · Kling 4.0
-- 2026-12-08 · [Whiteboard diagram of deep learning concepts](pages/en/image-infographic.md#nano-banana-whiteboard-deep-learning) · Nano Banana 3
-- 2026-12-08 · [Sunset sea photo above, boat emblem below](pages/en/image-poster.md#gpt-image-2-6-sea-boat-split-poster) · GPT Image 2.6
-- 2026-12-08 · [White horse beside glass ribbon, GRACE headline](pages/en/image-poster.md#gpt-image-2-6-grace-horse-glass-ribbon-poster) · GPT Image 2.6
-- 2026-12-08 · [Woman in giant straw hat on SOLACE poster](pages/en/image-poster.md#gpt-image-2-6-straw-hat-solace-poster) · GPT Image 2.6
-- 2026-12-08 · [Airplane selfie with tongue out and eye patches](pages/en/image-realism.md#gpt-image-2-6-airplane-selfie-eye-patches) · GPT Image 2.6
-- 2026-12-08 · [Sunny afternoon photo over nine vintage illustrated miniatures](pages/en/image-photo-to-art.md#gpt-image-2-6-sunny-afternoon-photo-diptych) · GPT Image 2.6
-- 2026-12-08 · [Fern curl editorial poster with annotations and palette](pages/en/image-poster.md#gpt-image-2-6-fern-spiral-editorial-poster) · GPT Image 2.6
-- 2026-12-08 · [Woman kneeling in gym mirror selfie](pages/en/image-portrait.md#nano-banana-woman-gym-mirror-selfie-red-top) · Nano Banana 3
-- 2026-12-08 · [Man seated in luxury office beneath pastel portrait](pages/en/image-portrait.md#nano-banana-man-desk-pastel-portrait) · Nano Banana 3
-- 2026-12-08 · [Striped lighthouse under a sweeping yellow beam](pages/en/image-illustration.md#nano-banana-lighthouse-screen-print-beam) · Nano Banana 2.1
+- 2026-12-15 · [Pixel cardinal sprite sheet with matching audio spectrogram](#nano-banana-cardinal-sprite-spectrogram) · Nano Banana 3
+- 2026-12-15 · [Cairo minarets split into photo and geometric poster](pages/en/image-poster.md#gpt-image-2-6-cairo-minarets-geometric-poster) · GPT Image 2.6
+- 2026-12-15 · [Adidas speaker concept with sage lattice grille](pages/en/image-product.md#nano-banana-adidas-acoustic-speaker) · Nano Banana 3
+- 2026-12-15 · [Man floats from cinema seat into movie screen](pages/en/video-scifi-fantasy.md#wan-telekinesis-cinema-screen-jump) · Wan 3.0
+- 2026-12-15 · [Low angle iPhone selfie of woman under ceiling light](pages/en/image-portrait.md#nano-banana-iphone-selfie-ceiling-close-up) · Nano Banana 3
+- 2026-12-15 · [Red gown model in photo and paper cut diorama](pages/en/image-poster.md#gpt-image-2-6-blooming-poise-split-panel-poster) · GPT Image 2.6
+- 2026-12-15 · [Chibi Santa girl with gift poster](pages/en/image-poster.md#gpt-image-2-6-holiday-cheer-poster) · GPT Image 2.6
+- 2026-12-15 · [Man in red tinted sunglasses, low key studio portrait](pages/en/image-portrait.md#gpt-image-2-6-red-tinted-sunglasses-portrait) · GPT Image 2.6
+- 2026-12-15 · [Black and white portrait with golden sunglass lenses](pages/en/image-portrait.md#nano-banana-selective-color-sunglasses-portrait) · Nano Banana 3
+- 2026-12-15 · [Cat and chickadee photo beside gold enamel pin](pages/en/image-photo-to-art.md#gpt-image-2-6-cat-chickadee-enamel-pin) · GPT Image 2.6
+- 2026-12-15 · [Woman smiling with eyes closed in car selfie](pages/en/image-portrait-2.md#gpt-image-2-6-car-selfie-eyes-closed-smile) · GPT Image 2.6
+- 2026-12-15 · [Manga cover of crowned hero on convenience store shelf](pages/en/image-comic.md#nano-banana-weekly-shonen-japan-cover) · Nano Banana Pro
 
 <a id="bymodel"></a>
 ## By model
 
 - [MAGI-2](https://agentcraft.dev/en/prompts/video/magi-2/): 14 prompts, each with its output and source
-- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 737 prompts, each with its output and source
+- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 751 prompts, each with its output and source
 - [MiniMax H3](https://agentcraft.dev/en/prompts/video/minimax-h3/): 316 prompts, each with its output and source
-- [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 67 prompts, each with its output and source
+- [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 68 prompts, each with its output and source
 - [Kling 4.0](https://agentcraft.dev/en/prompts/video/kling-4-0/): 43 prompts, each with its output and source
-- [GPT Image 2.6](https://agentcraft.dev/en/prompts/image/gpt-image-2-6/): 158 prompts, 43 of them animated GIFs, each with its output and source
+- [GPT Image 2.6](https://agentcraft.dev/en/prompts/image/gpt-image-2-6/): 169 prompts, 43 of them animated GIFs, each with its output and source
 - [Nano Banana 2.1](https://agentcraft.dev/en/prompts/image/nano-banana-2-1/): 100 prompts, each with its output and source
 - [Seedream 5.5](https://agentcraft.dev/en/prompts/image/seedream-5-5/): 20 prompts, each with its output and source
-- [Nano Banana 3](https://agentcraft.dev/en/prompts/image/nano-banana-3/): 13 prompts, each with its output and source
+- [Nano Banana 3](https://agentcraft.dev/en/prompts/image/nano-banana-3/): 17 prompts, each with its output and source
 
 <a id="video"></a>
 ## Video prompts
@@ -251,7 +251,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 197 entries](pages/en/video-cinematic.md)**
+**[All 201 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -307,7 +307,7 @@ Shot 4: A dramatic, low-angle shot focusing on the basketball hoop as the man, s
 
 </details>
 
-**[All 256 entries](pages/en/video-action.md)**
+**[All 258 entries](pages/en/video-action.md)**
 
 <a id="vid-scifi-fantasy"></a>
 ## Sci-fi and fantasy
@@ -447,7 +447,7 @@ SFX: <alarm rattle, slap, blanket rustle, water splash, braid tug, boot thud, bu
 
 </details>
 
-**[All 112 entries](pages/en/video-scifi-fantasy.md)**
+**[All 116 entries](pages/en/video-scifi-fantasy.md)**
 
 <a id="vid-anime"></a>
 ## Anime and animation
@@ -656,7 +656,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[All 142 entries](pages/en/video-commercial.md)**
+**[All 143 entries](pages/en/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## Dialogue and talking heads
@@ -877,7 +877,7 @@ Only drawings, contour lines and graphic shapes. No text, typography, letters, n
 
 </details>
 
-**[All 52 entries](pages/en/video-music-dance.md)**
+**[All 53 entries](pages/en/video-music-dance.md)**
 
 <a id="vid-vlog"></a>
 ## Phone footage and vlogs
@@ -1034,7 +1034,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 </details>
 
-**[All 201 entries](pages/en/video-vlog.md)**
+**[All 203 entries](pages/en/video-vlog.md)**
 
 <a id="vid-nature"></a>
 ## Nature, travel and aerial
@@ -1489,7 +1489,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 
 </details>
 
-**[All 103 entries](pages/en/video-vfx.md)**
+**[All 104 entries](pages/en/video-vfx.md)**
 
 <a id="image"></a>
 ## Image prompts
@@ -1701,7 +1701,7 @@ PHASE 5: MINIMALIST BRANDING.
 
 </details>
 
-**[All 230 entries](pages/en/image-poster.md)**
+**[All 234 entries](pages/en/image-poster.md)**
 
 <a id="img-infographic"></a>
 ## Infographics and slides
@@ -2048,7 +2048,7 @@ Ultra-realistic liquid detail, sharp reflections, premium commercial photography
 
 </details>
 
-**[All 80 entries](pages/en/image-product.md)**
+**[All 81 entries](pages/en/image-product.md)**
 
 <a id="img-brand"></a>
 ## Logos, ads and packaging
@@ -2315,7 +2315,7 @@ GPT Image 2 · Edit · Source: [@tadasgedgaudas on X](https://x.com/tadasgedgaud
 
 </details>
 
-**[All 300 entries](pages/en/image-portrait.md)**
+**[All 306 entries](pages/en/image-portrait.md)**
 
 <a id="img-character"></a>
 ## Characters and figures
@@ -2447,6 +2447,54 @@ Final output: one polished square image containing a clearly organized 4×4 grid
 
 All of this category with previews on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/illustration/)
 
+<a id="nano-banana-cardinal-sprite-spectrogram"></a>
+### Pixel cardinal sprite sheet with matching audio spectrogram
+
+<a href="https://x.com/fofrAI/status/2130742061485711704"><img src="previews/nano-banana-cardinal-sprite-spectrogram.jpg" width="360"></a>
+
+The prompt maps nine animation frames to percentages of the timeline and places three whistled phrases at the same percentages in a spectrogram strip below, so motion and sound line up. A fixed camera, a shared ground line, and at least 15 percent padding in every cell keep the loop steady and stop sparks or wings from crossing cell edges.
+
+Nano Banana 3 · Text-to-image · Source: [@fofrAI on X](https://x.com/fofrAI/status/2130742061485711704) · 4,940 likes on 2026-12-15
+
+[`pixel-art`](pages/en/tags.md#tag-pixel-art) [`sprite-sheet`](pages/en/tags.md#tag-sprite-sheet) [`spectrogram`](pages/en/tags.md#tag-spectrogram) [`animation`](pages/en/tags.md#tag-animation)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
+
+TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):
+A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.
+Arrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.
+
+Frame-by-frame motion:
+- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.
+- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.
+- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.
+- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.
+- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.
+- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.
+- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.
+- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.
+- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.
+
+BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):
+The bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.
+
+Exact time-frequency acoustic content aligned to Frames 1 through 9:
+- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.
+- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:
+  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.
+  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.
+  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.
+- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.
+
+STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
+NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
+```
+
+</details>
+
 <a id="nano-banana-map-screenshot-anime-panorama-shibuya"></a>
 ### Anime style panorama of Shibuya Crossing from map screenshot
 
@@ -2470,26 +2518,7 @@ prompt: make me a panorama of this location in an anime style
 
 </details>
 
-<a id="gpt-image-risograph-rainy-bus-stop-illustration"></a>
-### Risograph illustration of woman at rainy bus stop
-
-<a href="https://x.com/Naiknelofar788/status/2051493607916589106"><img src="previews/gpt-image-risograph-rainy-bus-stop-illustration.jpg" width="360"></a>
-
-The prompt names only the print traits: bold outlines, misaligned ink layers, paper grain and a two or three color limit. It asks for generous negative space and minimal props, so the model builds a calm, sparse scene.
-
-GPT Image 2 · Text-to-image · Source: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2051493607916589106) · 806 likes on 2026-10-28
-
-[`risograph`](pages/en/tags.md#tag-risograph) [`minimal`](pages/en/tags.md#tag-minimal) [`pastel`](pages/en/tags.md#tag-pastel) [`print-texture`](pages/en/tags.md#tag-print-texture) [`negative-space`](pages/en/tags.md#tag-negative-space)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A crisp, printmaking-like aesthetic with bold outlines and natural deformation. Pastel color palette, vintage print texture, slightly misaligned ink layers, and rough paper grain. A calm poster composition with generous negative space rather than filling the frame. Props and background kept minimal. Color theme 2–3 colors.
-```
-
-</details>
-
-**[All 130 entries](pages/en/image-illustration.md)**
+**[All 131 entries](pages/en/image-illustration.md)**
 
 <a id="img-comic"></a>
 ## Comics and storyboards
@@ -2557,7 +2586,7 @@ Start epic and high-energy, then shift into calm, intimate, slightly emotional e
 
 </details>
 
-**[All 21 entries](pages/en/image-comic.md)**
+**[All 22 entries](pages/en/image-comic.md)**
 
 <a id="img-photo-to-art"></a>
 ## Photo to art
@@ -2704,7 +2733,7 @@ GPT Image 2.6 · Edit · Source: [@Maercihh on X](https://x.com/Maercihh/status/
 
 </details>
 
-**[All 133 entries](pages/en/image-photo-to-art.md)**
+**[All 135 entries](pages/en/image-photo-to-art.md)**
 
 <a id="img-architecture"></a>
 ## Architecture and interiors
@@ -2899,7 +2928,7 @@ Composition: keep the real person as the central focus, surrounded by chibi stic
 
 </details>
 
-**[All 112 entries](pages/en/image-collage.md)**
+**[All 113 entries](pages/en/image-collage.md)**
 
 <a id="img-edit"></a>
 ## Photo editing
@@ -3153,9 +3182,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 254 · [`fashion`](pages/en/tags.md#tag-fashion) 168 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 144 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 120 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 112 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 96 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 88 · [`reference-image`](pages/en/tags.md#tag-reference-image) 85 · [`christmas`](pages/en/tags.md#tag-christmas) 85 · [`fantasy`](pages/en/tags.md#tag-fantasy) 83 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 70 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 61 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 57 · [`comedy`](pages/en/tags.md#tag-comedy) 57 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 53
+[`portrait`](pages/en/tags.md#tag-portrait) 259 · [`fashion`](pages/en/tags.md#tag-fashion) 171 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 145 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 120 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 113 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 97 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 83 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 54
 
-**[All 3229 tags](pages/en/tags.md)**
+**[All 3250 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

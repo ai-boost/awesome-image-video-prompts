@@ -1,0 +1,51 @@
+id: seedance-mall-escalator-two-women
+title:
+  en: Two women pass on parallel mall escalators
+  zh: 两位女子在并排的商场扶梯上向下走
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- pixar-style
+- 3d-animation
+- short-film
+- family
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2130125401888547178
+  credit: Zarnab_with_Ai
+  captured: '2026-12-15'
+  posted: '2026-12-08'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2130125401888547178
+notes:
+  en: Each scene is numbered with its shot type, and the wardrobe is spelled out (blue sweater, beige coat, black dress), which keeps the two characters recognisable across cuts. Sound cues are listed in their own section so the audio is generated alongside the picture.
+  zh: 每个场景都标明序号和镜头类型，并写清服装（蓝毛衣、米色大衣、黑色连衣裙），让两个角色在多次切换后仍然好认。音效单独列出，使声音与画面一同生成。
+prompt: |
+  Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.
+
+  Scene 1 – The Shopping Mall:
+  Two women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.
+
+  Scene 2 – The Humble Mother's Happiness:
+  Show a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.
+
+  Scene 3 – The Elegant Woman:
+  Show the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.
+
+  Scene 4 – A Loving Family Reunion:
+  The modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.
+
+  Scene 5 – A Lonely Return Home:
+  Cut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.
+
+  Scene 6 – The Emotional Ending:
+  She slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.
+
+  Visual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.
+
+  Camera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.
+
+  Audio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.
+
+  Quality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.

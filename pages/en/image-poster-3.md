@@ -1,6 +1,146 @@
 # Posters and editorial layouts
 
-[Back to the list](../../README.md) · All 230 entries · [1](image-poster.md) · [2](image-poster-2.md) · **3**
+[Back to the list](../../README.md) · All 234 entries · [1](image-poster.md) · [2](image-poster-2.md) · **3**
+
+<a id="gpt-image-pastel-anime-fantasy-heroine-key-visual-poster"></a>
+### Pastel anime fantasy poster with staff-wielding heroine
+
+<a href="https://x.com/8co28/status/2046978759946072262"><img src="../../previews/gpt-image-pastel-anime-fantasy-heroine-key-visual-poster.jpg" width="360"></a>
+
+The prompt fixes a limited palette of lavender, white and gold, then assigns every text block a position: tagline, name, callouts, vertical copy, inset expression portraits, title and footer. Naming the pose, costume parts and key art finish keeps the heroine consistent while the typography stays integrated.
+
+GPT Image 2 · Text-to-image · Source: [@8co28 on X](https://x.com/8co28/status/2046978759946072262) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`anime`](tags.md#tag-anime) [`fantasy`](tags.md#tag-fantasy) [`key-visual`](tags.md#tag-key-visual) [`japanese-typography`](tags.md#tag-japanese-typography) [`pastel`](tags.md#tag-pastel)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A vertical Japanese anime fantasy game or light-novel promotional poster in a soft pastel lavender, white, and gold palette, featuring a single heroic teenage girl as the main subject in a grand celestial city. She stands in a dynamic three-quarter full-body pose, slightly turned left, holding an ornate staff in her left hand, with her right arm extended behind her as if caught in wind. Her face is obscured by a flat pale square censor block centered over the head, but the visible design suggests a delicate anime heroine with very long flowing silver-lilac hair, side bangs, loose strands, and star-shaped hair ornaments with dark indigo ribbon bows. She wears an elaborate magical-girl style dress: off-shoulder white bodice with navy and violet trim, gold star motifs, layered asymmetrical skirt in white, periwinkle, violet, and deep indigo, a very large dark blue waist bow with a gold star jewel, detached flowing sleeves, gold chains with tiny star charms draped at the hip, white thigh-high stockings, and a blue star-shaped garter ornament on one thigh. Her staff is tall and elegant, dark shaft with gold frame elements and a suspended faceted blue crystal near the top, decorated with bows and star accents. The background is an airy fantasy skyline of white towers, cathedral-like spires, clouds, feathers, and drifting pink petals, with bright ethereal backlighting and a dreamy heroic atmosphere. Compose it like a polished key visual poster with abundant Japanese typography integrated into the artwork. At the upper left, place the Japanese tagline text "願いが、未来を照らす。" with two smaller lines below it. At the upper right, place a star-like emblem, the large character name "ルミナ", the subtitle "— Lumina —", and a smaller CV credit line. On the right side, add 3 vertically stacked feature callouts, each with a small icon and a bold Japanese heading followed by 2 short lines of smaller text. On the left side, add 1 vertical Japanese copy block running downward beside the character. At the lower right, include 3 small portrait inset panels of the same girl, stacked diagonally: 1 calm front-facing expression, 1 side-profile serious expression, and 1 smiling eyes-closed expression. At the lower left, place the large Japanese title "星紡ぐレガシア" with the English subtitle "— LEGACIA: Weave the Stars —" beneath it. At the bottom right, add the date text "2025. 夏" and one short Japanese tagline line below. At the very bottom edge, include 2 small social or website info blocks on the left and a tiny copyright line on the right. Render in high-end modern anime promotional illustration style, luminous pastel fantasy atmosphere, elegant composition, smooth linework and coloring, soft cel shading, delicate fabric movement, glossy highlights, intricate costume details, clean typography layout, and refined commercial poster finish.
+```
+
+</details>
+
+<a id="gpt-image-personalized-travel-magazine-page"></a>
+### Personalized vertical travel magazine page with attached person
+
+<a href="https://x.com/minchoi/status/2097525572591136869"><img src="../../previews/gpt-image-personalized-travel-magazine-page.jpg" width="360"></a>
+
+A bracketed destination slot makes the template reusable, and the attached person is blended into the destination photography. Listing the page parts (headline, tips, recommendations, captions) and ending with a check of every visible word keeps the text readable.
+
+GPT Image 2.5 · Edit · Source: [@minchoi on X](https://x.com/minchoi/status/2097525572591136869) · found via [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
+
+[`travel-magazine`](tags.md#tag-travel-magazine) [`editorial-layout`](tags.md#tag-editorial-layout) [`personalized`](tags.md#tag-personalized) [`template`](tags.md#tag-template) [`vertical`](tags.md#tag-vertical)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a vertical 9:16 travel-magazine page about [DESTINATION]. Blend the attached person naturally into the destination photography. Include a clear headline, short travel tips, recommendations, and photo captions. Use the whole page with a readable editorial hierarchy. Check every visible word.
+```
+
+</details>
+
+<a id="gpt-image-phoenix-rebirth-typography-poster"></a>
+### Phoenix Rebirth Typography Poster with Burning Wings
+
+<a href="https://x.com/dotey/status/2048793351290327381"><img src="../../previews/gpt-image-phoenix-rebirth-typography-poster.jpg" width="360"></a>
+
+A single INPUT_TEXT placeholder makes the prompt reusable for any title. It asks for custom letterforms, one visual metaphor that interacts with the type, and a restrained 4 to 6 colour system with risograph grain.
+
+GPT Image 2 · Text-to-image · Source: [@dotey on X](https://x.com/dotey/status/2048793351290327381) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`typography`](tags.md#tag-typography) [`poster`](tags.md#tag-poster) [`conceptual`](tags.md#tag-conceptual) [`risograph`](tags.md#tag-risograph) [`template`](tags.md#tag-template)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create ONE finished premium conceptual typography poster for the exact title:
+
+“[INPUT_TEXT]”
+
+Single poster only. No moodboard, grid, presentation board, mockup, captions, prompt text, process sheet, or sample labels.
+
+The title “[INPUT_TEXT]” must be the dominant visual structure of the poster: huge, readable, powerful, and spelled exactly. Do not translate, shorten, replace, or misspell it. Do not add other large readable text. Optional micro catalog text is allowed only if it stays subtle and secondary.
+
+Silently interpret the title’s meaning, mood, cultural aura, symbolic associations, psychological tension, and visual rhythm. Turn that interpretation into one strong visual metaphor.
+
+Typography is the hero. Design custom-looking letterforms whose weight, width, contrast, spacing, rhythm, distortion, negative space, edge quality, and ink texture express the temperament of the title. The type should feel intentionally designed, not like a default font.
+
+If “[INPUT_TEXT]” refers to a widely known person, make a large editorial portrait or full / half-body figure a major visual presence, occupying roughly 40–70% of the composition. The figure should feel recognizable through aura, posture, styling, era, expression, lighting, and symbolic atmosphere, but should not copy a specific existing photograph, official poster, campaign image, logo, slogan, or copyrighted composition. The portrait must interact with the typography: overlapping the letters, emerging from them, being framed by them, casting shadows on them, breaking through them, or being partially hidden behind them.
+
+For all other titles, use a human figure, landscape, object, or atmospheric setting only when it strengthens the meaning. It must interact with the typography and deepen the concept, not decorate it.
+
+Use a rich but restrained 4–6 color system matched to the theme: dominant background color, primary typography color, figure / landscape tone, emotional accent color, muted support color, and subtle paper / ink texture tone. Avoid flat black-white-red defaults unless conceptually necessary.
+
+Composition style: high-end editorial poster, museum-quality graphic design, dramatic scale, strong hierarchy, few elements, intelligent whitespace, bold flat color areas, sharp cropping, silkscreen / lithograph / risograph grain, paper fibers, subtle ink imperfections, refined visual tension.
+
+The final image should feel like a complete visual sentence: the title, the figure or setting, the color, and the typography explain each other.
+
+Avoid generic word art, glossy 3D lettering, random icons, stock-photo realism, cluttered collage, excessive grunge, tourist clichés, official logos, copied slogans, copied campaign aesthetics, unrelated text, and misspelled typography.
+
+-----
+
+INPUT_TEXT：Phoenix Rebirth
+```
+
+</details>
+
+<a id="gpt-image-poster-redesign-male-perspective-lyric"></a>
+### Anime schoolboy with bouquet on blue lyric poster
+
+<a href="https://x.com/ponzponz15/status/2097513870969688188"><img src="../../previews/gpt-image-poster-redesign-male-perspective-lyric.jpg" width="360"></a>
+
+Anchors the edit to the original poster by asking to retain its composition and visual world, so the layout stays fixed while the concept changes. Asking for all visible text to be replaced with new copy forces the model to rewrite headlines, labels and captions to match the new perspective.
+
+GPT Image 2.5 · Edit · Source: [@ponzponz15 on X](https://x.com/ponzponz15/status/2097513870969688188) · found via [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
+
+[`poster-redesign`](tags.md#tag-poster-redesign) [`reference-edit`](tags.md#tag-reference-edit) [`text-replacement`](tags.md#tag-text-replacement) [`anime`](tags.md#tag-anime) [`typography`](tags.md#tag-typography)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Using the original poster as reference, retain its overall composition and visual world. Reinterpret it from a male perspective and replace all visible text with new copy that fits the revised concept.
+```
+
+</details>
+
+<a id="gpt-image-propaganda-poster-three-ai-leaders"></a>
+### 1980s propaganda poster of three AI leaders
+
+<a href="https://x.com/akokoi1/status/2046558658096738672"><img src="../../previews/gpt-image-propaganda-poster-three-ai-leaders.jpg" width="360"></a>
+
+Naming the era and genre sets the whole visual system: a red sunburst, banners, peony borders and painted realism. The slogan is quoted verbatim so the Chinese text renders exactly, and one concrete wardrobe detail, the red scarf, makes one figure identifiable.
+
+GPT Image 2 · Text-to-image · Source: [@akokoi1 on X](https://x.com/akokoi1/status/2046558658096738672) · found via [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image)
+
+[`propaganda`](tags.md#tag-propaganda) [`retro-poster`](tags.md#tag-retro-poster) [`chinese-text`](tags.md#tag-chinese-text)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Generate a 1980s propaganda poster. Use the exact slogan "热烈庆祝GPT-Image-2全量开放". Include Sam Altman, Dario Amodei, and Elon Musk, and give Dario Amodei a red scarf.
+```
+
+</details>
+
+<a id="gpt-image-rainy-night-cinema-noir-poster"></a>
+### Rainy Night Cinema Noir Poster with Giant Face
+
+<a href="https://x.com/xiaoxiaodong01/status/2064877952211489255"><img src="../../previews/gpt-image-rainy-night-cinema-noir-poster.jpg" width="360"></a>
+
+The prompt places each element by position (ear left, eye upper right, projector lower left, two silhouettes bottom center) and gives an exact silhouette count. It limits color to charcoal and ivory with one warm amber beam, and it specifies the Chinese title and the release line as exact text.
+
+GPT Image 2 · Text-to-image · Source: [@xiaoxiaodong01 on X](https://x.com/xiaoxiaodong01/status/2064877952211489255) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`movie-poster`](tags.md#tag-movie-poster) [`noir`](tags.md#tag-noir) [`monochrome`](tags.md#tag-monochrome) [`chinese-typography`](tags.md#tag-chinese-typography) [`calligraphy`](tags.md#tag-calligraphy)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a cinematic monochrome Chinese movie poster in a dark, rainy, nostalgic style. The canvas is a wide horizontal 3:2 poster. Show an enormous close-up profile of an elegant woman's face filling the entire background, cropped so her ear with a round pearl-like floral earring is on the left, her eye and eyelashes are near the upper right, and her nose and lips fade into shadow on the far right. Use soft black-and-white film grain, smoky haze, high contrast shadows, and a vintage 1930s melodrama mood. In the lower left, place an old film projector with visible reels, projecting a warm amber beam of light across the scene. In the bottom center foreground, show exactly 2 small human silhouettes sitting on a wet reflective floor facing the projection: 1 young man on the left and 1 young woman on the right, both seen from behind. Add subtle rainwater reflections and a thin horizon line at the floor. Across the middle-left to center, overlay large expressive handwritten Chinese calligraphy title text reading 雨夜放映, in off-white brush strokes with long sweeping lines. To the right of the title, add small spaced Chinese release information reading 社团开放夜 / 6月28日 / 教三 204. Keep the typography elegant, sparse, and integrated into the face. Color palette should be mostly charcoal black, muted gray, and ivory, with the projector beam as the only warm orange accent. No extra logos, no borders, no additional characters, no modern digital elements.
+```
+
+</details>
 
 <a id="gpt-image-raw-sketchy-portrait-poster-with-animal"></a>
 ### Raw sketchy ink portrait poster with dog

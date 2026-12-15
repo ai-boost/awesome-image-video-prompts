@@ -1,0 +1,42 @@
+id: seedance-mother-daughter-morning-routine
+title:
+  en: Toddler yawns on pink bed beside 07:00 clock
+  zh: 小女孩坐在粉色床上打哈欠，床头闹钟显示07:00
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- family
+- pixar-style
+- short-film
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2129175607296843964
+  credit: Zarnab_with_Ai
+  captured: '2026-12-15'
+  posted: '2026-12-05'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2129175607296843964
+notes:
+  en: The prompt fixes the setting and character look (pink bedroom, curly brown hair, warm golden lamp light) and then lists the story beats in chronological order, so the multi-shot film keeps one consistent cast. The closing visual style and format lines set the Pixar-style 3D look and the vertical 9:16 frame.
+  zh: 提示词先固定场景和角色外观（粉色卧室、棕色卷发、暖金色台灯光），再按时间顺序列出故事段落，使多镜头短片的角色形象保持一致。结尾的视觉风格和画幅说明限定了皮克斯风格的三维画面和竖屏9:16构图。
+prompt: |
+  Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.
+
+  The story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.
+
+  The mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.
+
+  Next, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.
+
+  The scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.
+
+  The mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.
+
+  Later, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says "I LOVE MOM."
+
+  The little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.
+
+  Visual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.
+
+  Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.

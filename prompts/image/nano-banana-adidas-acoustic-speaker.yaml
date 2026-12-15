@@ -1,0 +1,44 @@
+id: nano-banana-adidas-acoustic-speaker
+title:
+  en: Adidas speaker concept with sage lattice grille
+  zh: 阿迪达斯概念音箱，鼠尾草绿格栅网罩
+model: Nano Banana 3
+mode: text-to-image
+category: product
+tags:
+- adidas
+- concept-product
+- studio-photo
+source:
+  name: '@AmirMushich on X'
+  url: https://x.com/AmirMushich/status/2131158061243105457
+  credit: AmirMušić
+  likes: 241
+  captured: '2026-12-15'
+  posted: '2026-12-10'
+notes:
+  en: The prompt has the model invent a utility product from the brand's material vocabulary, then locks the look with a medium format macro lens, shallow depth of field and a pastel seamless backdrop. Fixed corner placement for the logo and a caption template keeps the editorial layout consistent.
+  zh: 提示词先让模型根据品牌的材质语汇发明一件实用产品，再用中画幅百毫米微距镜头、极浅景深和柔和的浅色无缝背景锁定画面质感。固定的右下角标志与左下角说明文字模板，让版式保持统一的杂志编辑风格。
+prompt: |
+  (free & pro tools from me:
+  https://
+  amirmushich.gumroad.com)
+
+  [BRAND NAME]:
+  A high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional object conceptualized and designed by the brand.
+
+  **1. The Concept & Object (AI Invention):**
+  Based on the design philosophy, heritage, and material vocabulary of the specified brand, the AI must invent a novel utility product (NOT standard clothing, shoes, or bags). Examples could be home goods, tech accessories, tools, or sporting equipment, reinterpretated through the brand's lens. The object should feel sculptural yet functional.
+
+  **2. Materials & Details (Hyper-Premium):**
+  The object is constructed from ultra-premium, highly tactile materials characteristic of the brand (e.g., patinated exotic leathers, brushed aerospace-grade titanium, sculpted matte ceramics, molded carbon fiber, or technical high-fashion textiles). Every detail is hyper-realistic: visible stitching, microscopic material grain, precision engravings, and complex texture contrasts.
+
+  **3. Photography & Lighting (Cinematic Studio):**
+  Shot on a medium format Phase One camera with a 100mm macro lens. Extremely shallow depth of field, with sharp focus on the hero details of the object and a creamy, smooth bokeh background. The lighting is sophisticated studio softbox lighting: gentle, enveloping fill light with precise rim lighting to accentuate contours and material textures.
+
+  **4. Environment:**
+  A seamless, impeccably clean studio cyclorama background in a pure, ultra-light pastel tone (e.g., desaturated mint, pale blush, or off-white), free of shadows.
+
+  **5. Layout & UI Elements (Strict Placement):**
+  **Bottom Right Corner:** A small, understated, monochrome gray logo of the brand.
+  **Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: "CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25."

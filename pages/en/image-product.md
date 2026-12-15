@@ -1,6 +1,6 @@
 # Product shots and e-commerce
 
-[Back to the list](../../README.md) · All 80 entries
+[Back to the list](../../README.md) · All 81 entries
 
 <a id="gpt-image-giant-pepsi-can-seated-model-ad"></a>
 ### Woman leaning on giant Pepsi can ad
@@ -178,6 +178,46 @@ Nano Banana 2 · Text-to-image · Source: [@mr_farman_ai on X](https://x.com/mr_
 
 ```text
 First-person perspective, one hand holding a surreal ice cream bar with a transparent blue shell revealing an underwater scene inside, featuring a small diver, a few small fish, floating bubbles, and churning waves. A green ice stick runs through the center. The ice bar is slightly melted, with a wooden stick at the bottom, which the hand is holding. The background is a blurred New York cityscape street, captured in a high-end product photography style.
+```
+
+</details>
+
+<a id="nano-banana-adidas-acoustic-speaker"></a>
+### Adidas speaker concept with sage lattice grille
+
+<a href="https://x.com/AmirMushich/status/2131158061243105457"><img src="../../previews/nano-banana-adidas-acoustic-speaker.jpg" width="360"></a>
+
+The prompt has the model invent a utility product from the brand's material vocabulary, then locks the look with a medium format macro lens, shallow depth of field and a pastel seamless backdrop. Fixed corner placement for the logo and a caption template keeps the editorial layout consistent.
+
+Nano Banana 3 · Text-to-image · Source: [@AmirMushich on X](https://x.com/AmirMushich/status/2131158061243105457) · 241 likes on 2026-12-15
+
+[`adidas`](tags.md#tag-adidas) [`concept-product`](tags.md#tag-concept-product) [`studio-photo`](tags.md#tag-studio-photo)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+(free & pro tools from me:
+https://
+amirmushich.gumroad.com)
+
+[BRAND NAME]:
+A high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional object conceptualized and designed by the brand.
+
+**1. The Concept & Object (AI Invention):**
+Based on the design philosophy, heritage, and material vocabulary of the specified brand, the AI must invent a novel utility product (NOT standard clothing, shoes, or bags). Examples could be home goods, tech accessories, tools, or sporting equipment, reinterpretated through the brand's lens. The object should feel sculptural yet functional.
+
+**2. Materials & Details (Hyper-Premium):**
+The object is constructed from ultra-premium, highly tactile materials characteristic of the brand (e.g., patinated exotic leathers, brushed aerospace-grade titanium, sculpted matte ceramics, molded carbon fiber, or technical high-fashion textiles). Every detail is hyper-realistic: visible stitching, microscopic material grain, precision engravings, and complex texture contrasts.
+
+**3. Photography & Lighting (Cinematic Studio):**
+Shot on a medium format Phase One camera with a 100mm macro lens. Extremely shallow depth of field, with sharp focus on the hero details of the object and a creamy, smooth bokeh background. The lighting is sophisticated studio softbox lighting: gentle, enveloping fill light with precise rim lighting to accentuate contours and material textures.
+
+**4. Environment:**
+A seamless, impeccably clean studio cyclorama background in a pure, ultra-light pastel tone (e.g., desaturated mint, pale blush, or off-white), free of shadows.
+
+**5. Layout & UI Elements (Strict Placement):**
+**Bottom Right Corner:** A small, understated, monochrome gray logo of the brand.
+**Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: "CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25."
 ```
 
 </details>

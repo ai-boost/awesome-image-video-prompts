@@ -1,0 +1,196 @@
+id: seedance-pink-hair-zombie-rooftop-chase
+title:
+  en: Woman with pink hair flees zombies on scaffolding bridge
+  zh: 粉发女子在脚手架天桥上逃离丧尸
+model: Seedance 2.5
+mode: reference-to-video
+category: action
+tags:
+- zombie
+- chase
+- korean-action
+- stunt
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2118368667708871112
+  credit: Just_sharon7
+  captured: '2026-12-15'
+  posted: '2026-11-05'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Just_sharon7/status/2118368667708871112
+notes:
+  en: A reference image locks the character, and the prompt repeats her hair colour, outfit and footwear in every scene so the pink hair stays identical across cuts. Each beat gets its own timestamp and camera move, which turns the chase into a readable sequence.
+  zh: 用参考图锁定角色，并在每个场景重复发色、服装和鞋子，让粉色头发在各镜头间保持一致。每个动作段都标注时间码和镜头运动，使追逐戏的节奏清晰可读。
+prompt: |
+  Create an extremely intense, ultra-realistic 30-second cinematic Korean zombie action sequence.
+  Recreate the dramatic nighttime rooftop setting, elevated metal scaffolding, dangerous acrobatic movements, zombie attacks, emotional close-ups, and desperate rooftop escape.
+
+  The entire sequence must feel like a high-budget Korean action movie, featuring realistic human physics, breathtaking stunt choreography, seamless camera tracking, terrifying zombie performances, and explosive cinematic sound design.
+  MAIN FEMALE CHARACTER — IDENTITY AND APPEARANCE
+  Character Reference: grok-image-688158f7-dc0f-4f08-ab55-283f7681f1a8
+  A beautiful, athletic Korean woman with a short, chin-length pastel pink bob haircut, soft feathered layers, a side part, and naturally flowing hair.
+  Her pastel pink hair must remain clearly visible throughout the entire video, even in dark nighttime lighting.
+  Individual strands move realistically during running, jumping, falling, and fighting.
+  Her face is expressive, with intense eyes, natural skin texture, light sweat, and a determined survival instinct.
+
+  Character Consistency:
+
+  Maintain identical facial features, pastel pink hair color, haircut, clothing, body proportions, and footwear across every shot.
+
+  ENVIRONMENT
+
+  A massive residential apartment complex at night, surrounded by tall concrete buildings.
+
+  A narrow temporary metal scaffolding bridge connects two rooftops high above the ground.
+
+  The scaffolding features silver steel poles, horizontal railings, metal grating, unstable platforms, and exposed structural beams.
+
+  Cold blue-gray moonlight illuminates the scene, while distant fires, orange emergency lights, smoke, and glowing apartment windows create a terrifying atmosphere.
+
+  Dozens of infected zombies are chasing the protagonist through the scaffolding.
+
+  SCENE 01 — THE CHASE (0:00–0:04)
+
+  Open with a dramatic wide-angle tracking shot of the pastel-pink-haired woman grok-image-688158f7-dc0f-4f08-ab55-283f7681f1a8 sprinting across a narrow metal scaffolding platform suspended between apartment buildings.
+
+  A terrifying crowd of infected zombies charges behind her, reaching out with their hands.
+
+  The platform vibrates violently beneath their footsteps.
+
+  Her pastel pink hair whips backward as she runs at full speed, breathing heavily.
+
+  Camera: Fast backward tracking shot transitioning into a dynamic side profile. Slight handheld shake.
+
+  Sound: Rapid footsteps on metal, zombie screams, heavy breathing, distant explosions.
+
+  SCENE 02 — THE IMPOSSIBLE FLIP (0:04–0:08)
+
+  The woman reaches a vertical scaffolding support pole as zombies close in.
+
+  Without stopping, she grabs the metal pole with both hands, swings her body upward, and performs a spectacular inverted acrobatic rotation.
+
+  Her legs extend high into the air while her torso twists around the pole.
+
+  Her pastel pink hair falls toward the ground due to gravity.
+
+  A zombie lunges beneath her, narrowly missing her body.
+
+  Camera: Dramatic low-angle tracking shot following the complete rotation, with a brief slow-motion moment at the highest point.
+
+  Physics: Realistic momentum, believable grip strength, natural hair movement, and accurate body mechanics.
+
+  SCENE 03 — THE METAL WALKWAY (0:08–0:12)
+
+  She releases the pole and lands on the narrow scaffolding walkway.
+
+  Immediately, she sprints toward the camera as several zombies emerge behind her.
+
+  Her expression shifts from determination to panic when she notices the walkway ending ahead.
+
+  The metal structure rattles under the approaching horde.
+
+  Camera: Rapid dolly backward, close-up of her face, followed by an overhead view revealing the enormous drop beneath the platform.
+
+  SCENE 04 — THE LAST HAND (0:12–0:17)
+
+  A terrifying infected woman suddenly grabs the protagonist's wrist near the edge of the scaffolding.
+
+  The pastel-pink-haired woman loses her balance and drops onto the metal walkway.
+
+  The infected woman leans over her, gripping her arm tightly.
+
+  Extreme Close-Up:
+
+  The protagonist's frightened eyes, trembling lips, sweat-covered skin, and strands of pastel pink hair falling across her face.
+
+  The zombie's gray, damaged skin, dark veins, and unnatural eyes are visible inches from her face.
+
+  The protagonist desperately twists her body and pulls her arm free.
+
+  Camera: Tight handheld close-ups alternating between their faces and hands.
+
+  SCENE 05 — THE HORDE BREAKS THROUGH (0:17–0:21)
+
+  More zombies suddenly burst onto the scaffolding.
+
+  The woman scrambles to her feet as infected bodies collide with the metal railings.
+
+  She ducks beneath a lunging zombie, spins around a support beam, and pushes herself toward the edge.
+
+  The scaffolding shakes violently.
+
+  A section of the metal railing collapses behind her.
+
+  Camera: Fast lateral tracking, whip pans, aggressive close-ups, and a wide shot revealing the enormous zombie crowd.
+
+  Sound: Metal crashing, frantic footsteps, terrifying screams, escalating orchestral percussion.
+
+  SCENE 06 — THE ROOFTOP LEAP (0:21–0:26)
+
+  The woman reaches the very end of the scaffolding.
+
+  Across a dangerous gap lies the rooftop of another apartment building.
+
+  She looks down for a fraction of a second, then accelerates into one final sprint.
+
+  With a powerful push from her right foot, she launches herself across the gap.
+
+  Her body stretches through the air, arms extended forward, legs trailing behind.
+
+  Her pastel pink hair flies dramatically in the wind.
+
+  Camera: Epic side-profile wide shot showing her airborne between two rooftops, followed by a dynamic tracking camera moving alongside her.
+
+  Use a brief cinematic slow-motion effect during the peak of the jump.
+
+  SCENE 07 — SURVIVAL (0:26–0:30)
+
+  She reaches the opposite rooftop and lands hard, stumbling forward before catching herself.
+
+  She immediately turns around.
+
+  Behind her, dozens of zombies gather at the broken scaffolding edge, reaching toward her across the gap.
+
+  Close-up of her face as she gasps for air.
+
+  Her pastel pink hair is disheveled, her face covered in sweat, and her eyes widen with fear.
+
+  Suddenly, a terrifying zombie scream echoes from somewhere behind her on the new rooftop.
+
+  She freezes.
+
+  Camera: Slowly pushes toward her shocked expression.
+
+  Final Shot: Hard cut to black.
+
+  CINEMATOGRAPHY AND TECHNICAL DIRECTION
+
+  Use physically realistic action choreography, cinematic 35mm and 50mm lens compositions, dramatic high-angle shots, intense handheld tracking, realistic motion blur, and selective slow motion during major acrobatic movements.
+
+  Maintain consistent rooftop geography and believable distances between buildings.
+
+  The character's movements must connect naturally between shots.
+
+  Color Grade:
+
+  Cold steel-blue nighttime shadows, muted gray concrete, subtle orange firelight, and the protagonist's distinctive pastel pink hair.
+
+  MUSIC AND SOUND DESIGN
+
+  Aggressive cinematic percussion, metallic impacts, rapid breathing, zombie growls, distant sirens, wind, and a dramatic bass impact during the final jump.
+
+  The soundtrack must intensify throughout the rooftop chase, become terrifyingly intimate during the infected woman's attack, and reach its maximum intensity during the final rooftop leap.
+
+  End with a sudden zombie scream followed by complete silence and a hard cut to black.
+
+  NEGATIVE PROMPT
+
+  Cartoon animation, anime appearance, unrealistic floating, broken anatomy, extra limbs, distorted faces, inconsistent character identity, changing hair color, blonde hair, brown hair, unnatural jumping physics, teleportation, duplicated zombies, random outfit changes, excessive motion blur, subtitles, watermarks, logos, and low-quality CGI.
+
+  FINAL CREATIVE DIRECTION
+
+  The female protagonist must have pastel pink hair in every single shot, never blonde.
+
+  Prioritize extreme action intensity, realistic stunt choreography, seamless movement, terrifying zombie encounters, and a suspenseful cinematic ending.
+
+  The final result must feel like a breathtaking 30-second sequence from a premium Korean zombie survival blockbuster, with relentless tension, spectacular rooftop action, terrifying infected enemies, and an unforgettable cliffhanger ending.

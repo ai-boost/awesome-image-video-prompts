@@ -1,6 +1,81 @@
 # Portraits
 
-[Back to the list](../../README.md) · All 300 entries · [1](image-portrait.md) · **2** · [3](image-portrait-3.md)
+[Back to the list](../../README.md) · All 306 entries · [1](image-portrait.md) · **2** · [3](image-portrait-3.md)
+
+<a id="gpt-image-1998-coastal-summer-travel-editorial"></a>
+### Late 1990s coastal summer travel portrait
+
+<a href="https://x.com/AIwithWania/status/2098773641303310647"><img src="../../previews/gpt-image-1998-coastal-summer-travel-editorial.jpg" width="360"></a>
+
+Fixes an era, a real-world location mood and a film look (Kodak grain, faded highlights, golden light) so the whole frame reads as one period magazine shoot. Detailed outfit, pose and setting lists plus a negative list keep the result candid and realistic.
+
+GPT Image 2.5 · Text-to-image · Source: [@AIwithWania on X](https://x.com/AIwithWania/status/2098773641303310647) · 118 likes on 2026-10-28
+
+[`travel-editorial`](tags.md#tag-travel-editorial) [`film-photography`](tags.md#tag-film-photography) [`1990s`](tags.md#tag-1990s) [`coastal`](tags.md#tag-coastal) [`fashion`](tags.md#tag-fashion)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create an ultra-realistic late-1990s summer travel editorial featuring a stylish young woman and a stylish young man in two separate portrait frames with the exact same visual theme and color grading.
+
+The setting is a dreamy coastal destination inspired by Jeju Island and the Greek islands, with crystal-blue sea, rocky coastline, white seaside cafés, flowering plants, distant mountains, small boats, warm wooden furniture, and bright clear summer skies.
+
+The woman is seated naturally at a charming seaside café. She wears a modest but fashionable pastel-blue puff-sleeve blouse with a flowing cream floral midi skirt, elegant minimal jewelry, and a relaxed straw hat. Her outfit must be tasteful and not revealing. Give her soft, slightly wavy shoulder-length hair with natural movement. Her pose should feel spontaneous and stylish—one hand resting lightly near her hat or hair, the other relaxed beside her, with a gentle natural smile.
+
+The man is seated casually in the same coastal atmosphere, wearing a cream linen shirt, relaxed beige trousers, classic sunglasses, minimal wristwatch, and clean white sneakers. Give him naturally messy wavy hair and an effortless vintage European summer look. One arm rests casually on the chair while the other hand is near his face, creating a relaxed editorial pose.
+
+Use warm 1990s film photography, subtle Kodak-style grain, slightly faded highlights, soft golden sunlight, realistic skin texture, gentle shadows, natural imperfections, rich ocean blues, creamy whites, muted pastels, and nostalgic analog color grading.
+
+Make both portraits look like they were photographed for a rare 1998 international summer travel magazine, candid rather than posed, sophisticated but effortless, cinematic yet completely realistic.
+
+No modern influencer look, no heavy makeup, no bold/revealing clothes, no artificial CGI appearance, no plastic skin, no excessive blur, no text or logos.
+
+Vibe: “A forgotten summer somewhere by the sea — 1998.”
+```
+
+</details>
+
+<a id="gpt-image-low-angle-selfie-bucket-hat-sky"></a>
+### Low angle selfie in frayed bucket hat against blue sky
+
+<a href="https://x.com/Zoyavelle/status/2096105094425240028"><img src="../../previews/gpt-image-low-angle-selfie-bucket-hat-sky.jpg" width="360"></a>
+
+A low camera angle, backlit sun for rim light and clouds grouped on one side give the frame a clear direction. Naming smartphone photography and no beauty filter pushes the result toward a candid phone snapshot look.
+
+GPT Image 2 · Text-to-image · Source: [@Zoyavelle on X](https://x.com/Zoyavelle/status/2096105094425240028) · 118 likes on 2026-10-29
+
+[`selfie`](tags.md#tag-selfie) [`portrait`](tags.md#tag-portrait) [`backlight`](tags.md#tag-backlight) [`outdoor`](tags.md#tag-outdoor)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Ultra-realistic high-resolution outdoor selfie portrait of a young adult woman, shot from a low-angle perspective with a smartphone camera. She has long, straight, dark brown hair flowing naturally in the wind, soft natural facial features, smooth realistic skin, subtle pink lips, and a calm neutral expression. She is wearing a black distressed/frayed bucket hat with a small white Nike-style logo on the front, narrow black oval sunglasses with dark reflective lenses, and a light pastel sage-green ribbed tank top with wide straps. Bright sunlight is positioned behind her head, creating a natural glowing rim light and subtle lens flare around her hair and hat. The background is a vivid deep blue summer sky filled with large fluffy white cumulus clouds, with dramatic cloud formations mainly on the right side and scattered clouds near the lower edges. Natural outdoor daylight, realistic skin texture, detailed individual hair strands, authentic smartphone photography, sharp facial details, high dynamic range, balanced exposure, cinematic sunlight, realistic shadows, vibrant but natural colors, slight wide-angle perspective, shallow atmospheric depth, photorealistic, 8K detail, no artificial beauty filter, candid Instagram-style aesthetic. Vertical composition, subject centered and filling most of the frame, low-angle close-up selfie.
+```
+
+</details>
+
+<a id="nano-banana-neon-cyberpunk-bearded-man-portrait"></a>
+### Bearded man in pink sunglasses, neon portrait
+
+<a href="https://x.com/Sheldon056/status/2033335996889379057"><img src="../../previews/nano-banana-neon-cyberpunk-bearded-man-portrait.jpg" width="360"></a>
+
+Names the subject, expression and wardrobe, then sets teal and magenta lighting to cast bold shadows across the face. A closing style line (cyberpunk-inspired studio photography) fixes the mood, and the reflective lenses add neon detail.
+
+Nano Banana 2 · Text-to-image · Source: [@Sheldon056 on X](https://x.com/Sheldon056/status/2033335996889379057) · 117 likes on 2026-10-28
+
+[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`boys-photo`](tags.md#tag-boys-photo)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Generated with Nano Banana 2 on
+@yapper_so
+.
+
+Prompt: Create a bold, cinematic portrait 8k ultra HD high details resulation of a confident young man a well groomed beard, looking upward with purpose. He wears vibrant pink sunglasses reflecting neon lights, He wears a black t-shirts. Dramatic lighting in teal and magenta casts bold shadows and highlights across his face. Style: edgy, modern, cyberpunk-inspired studio photography.
+```
+
+</details>
 
 <a id="nano-banana-venice-lagoon-suited-man-balustrade"></a>
 ### Man in suit by Venice lagoon balustrade
@@ -1770,6 +1845,126 @@ Nano Banana 2 · Text-to-image · Source: [@Zarlish_Shahid on X](https://x.com/Z
 
 ```text
 A breathtakingly beautiful young woman with long silky black hair, mesmerizing large crystal-blue eyes, flawless fair glowing skin, soft rosy pink lips, naturally defined eyebrows, and a gentle heartwarming smile. She is wearing a stylish green and white T-shirt. Ultra-realistic face, perfect symmetrical features, soft natural makeup, cinematic lighting, shallow depth of field, elegant pose, luxurious hair, photorealistic, DSLR portrait, 85mm lens, soft sunlight, highly detailed skin texture, masterpiece, 8K, ultra HD, realistic photography.
+```
+
+</details>
+
+<a id="gpt-image-2-6-car-selfie-eyes-closed-smile"></a>
+### Woman smiling with eyes closed in car selfie
+
+<a href="https://x.com/sammgrowth/status/2130431435408584844"><img src="../../previews/gpt-image-2-6-car-selfie-eyes-closed-smile.jpg" width="360"></a>
+
+The prompt anchors identity to a reference photo, then lists each change as a separate recolor or preserve instruction, so the pink top, rhinestone lettering and necklaces stay faithful to the source. Its negative prompt also blocks common selfie failures such as open eyes, visible phone and studio lighting.
+
+GPT Image 2.6 · Edit · Source: [@sammgrowth on X](https://x.com/sammgrowth/status/2130431435408584844) · 79 likes on 2026-12-15
+
+[`selfie`](tags.md#tag-selfie) [`portrait`](tags.md#tag-portrait) [`reference-image`](tags.md#tag-reference-image) [`car-interior`](tags.md#tag-car-interior)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic candid smartphone selfie of one adult woman smiling with her eyes closed in a dark car interior. Use x5.jpg as the reference for her face, glossy black ringlets, layered necklaces, and tight crop. Recolor the white ribbed top to light blush pink while preserving the fabric texture, neckline, straps, and visible silver rhinestone design. Render a full-bleed photograph with no on-screen text, buttons, or overlays.",
+  "aspect_ratio": "9:16",
+  "subject": {
+    "description": "One adult woman with warm medium-brown skin, long glossy black spiral curls, and a broad natural smile with both eyes squeezed closed. She reclines lightly against dark car upholstery, with the fuller section of hair cascading down image right. She wears a light blush-pink ribbed tank and several layered necklaces, including a fine chain with a small round pendant.",
+    "face": {
+      "shape": "Soft oval face with rounded cheekbones, a gently tapered jaw, and a rounded chin. Let the cheeks lift naturally with the broad smile and preserve the slight asymmetry around the closed eyes.",
+      "eyes": "Both eyes are closed in a smile, with the eyelid at image left squeezed a little more tightly. Keep the dark lashes and thin black winged eyeliner visible along the closed lids, especially the small outward wing at image right.",
+      "eyebrows": "Full dark brows with a gentle arch, soft feathered inner ends, and individually visible hairs. Preserve their natural thickness above the closed eyes.",
+      "nose": "Softly defined bridge and rounded tip. Keep the natural crease beside the nose as the cheeks rise and retain the fine freckles across the bridge and upper cheeks.",
+      "lips": "Full lips with warm rose-brown gloss and a defined darker outline. Open them into the reference's wide smile, showing a bright, naturally shaped upper row of teeth. Preserve the small glossy highlight on the lower lip.",
+      "expression": "A broad, cheerful smile with both eyes squeezed shut, cheeks lifted, and the head leaning back slightly. Keep the teeth and the natural smile lines visible.",
+      "makeup": "Soft warm makeup with thin black winged liner, dark lashes, natural full brows, rosy-peach cheek color, and glossy rose-brown lips. Keep skin texture and freckles visible.",
+      "skin": "Warm medium-brown skin with golden undertones, fine freckles around the nose, and subtle natural skin marks. Preserve the soft daylight sheen on the cheeks and forehead and gentle shadow under the chin."
+    },
+    "hair": {
+      "color": "Deep natural black with charcoal and soft silver highlights where daylight catches the glossy curls.",
+      "length": "Long curls reach well below the shoulders, with several ringlets continuing through the bottom edge on image right.",
+      "texture": "Dense, defined spiral ringlets with a natural glossy sheen, varied curl sizes, and a few soft flyaways. Keep individual loops distinct against the dark cabin.",
+      "hairstyle": "Worn loose with a soft near-center part and full rounded volume at the crown. Allow the curls to frame the face and gather more heavily over the shoulder at image right.",
+      "placement": "Spread a smaller mass of curls across the image-left shoulder, with a few ringlets overlapping the edge of the headrest. Let the heavier curtain of curls cover much of the image-right shoulder and tank strap, with several loose spirals curving inward across the chest.",
+      "details": "Show a few wisps around the crown and temples, individual glossy edges, and irregular curl spacing. Preserve one long, narrow ringlet hanging near the center of the chest beside the necklaces."
+    },
+    "clothing": {
+      "garment": "Fitted sleeveless ribbed tank in light pastel blush pink. Recolor the original white fabric, broad neckline binding, and visible shoulder straps to the same soft pink. Keep the deep rounded-square neckline and original cut.",
+      "pattern": "Solid light blush-pink knit with fine vertical ribs and the original silver rhinestone motif across the lower front. Retain the visible curved, lettering-like beadwork as physical garment decoration and let it run out of the bottom crop. Keep its scale and placement faithful to the reference.",
+      "fabric": "Soft matte ribbed stretch knit with fine vertical channels, thick matching pink binding, and slight tension across the chest. Render the rhinestones as individual small silver glints embedded in the fabric.",
+      "fit": "Keep the visible strap at image left broad and in the original position. Let the curls conceal most of the opposite strap. Preserve the low neckline and tight crop through the front of the tank."
+    },
+    "accessories": {
+      "earrings": "Both ears are largely hidden by the dense curls. Keep any visible earring detail minimal.",
+      "necklace": "Layer several delicate necklaces at different lengths. Closest to the neck, place a short gold-toned strand with small spaced jewel accents in dark, red, and blue tones. Below it, add a short linked chain and a finer draped chain. Let the longest fine chain form a V with a small round disc pendant, its darker reflective center edged in warm metal.",
+      "right_wrist": "The wrist on image left is outside the crop. Only the upper arm and shoulder appear near the left edge.",
+      "left_wrist": "The wrist on image right is outside the crop. Let the curls cover most of that shoulder."
+    },
+    "pose": {
+      "body_position": "Seated and leaning lightly back against the car seat, with the torso angled slightly across the frame. Keep both shoulders relaxed and let the lower crop cross the front of the tank.",
+      "head_position": "Lean the head back a touch and turn it almost straight toward the camera. Keep the smiling cheeks lifted and the head framed closely by the curls.",
+      "arms": "Keep the visible upper arm low along the image-left edge, with the opposite upper arm mostly hidden by hair and the right crop. The forearms remain out of view.",
+      "hands": "Both hands are outside the frame. Keep the shoulders and hair in a natural seated position.",
+      "gaze": "Face the nearby phone with both eyes closed in the smile."
+    }
+  },
+  "environment": {
+    "location": "Dark car cabin with charcoal headliner, black leather seating, and a softly bright side window.",
+    "walls": "Charcoal interior trim along the sides with a curved pale window surround at image right. Keep the interior subdued behind the subject.",
+    "ceiling": "A dark gray headliner fills the upper background. At upper left, include a small rectangular ceiling vent with a light gray frame and dark central grille, angled by the camera perspective.",
+    "ceiling_lights": "A smaller square pale-gray ceiling fixture sits below and to the left of the vent. Keep it unlit, with its edges visible in reflected daylight.",
+    "left_background": "A broad black leather headrest with rounded corners, subtle stitching, and small exposed metal supports below it. Let the adjacent seatback continue down behind the subject's shoulder.",
+    "right_background": "A small curved patch of daylight through the vehicle window behind the curls, with indistinct pale exterior detail and the edge of a dark seatback below.",
+    "floor": "The car floor is outside the tight crop. The lower frame is filled by the pink tank, layered curls, and hints of black upholstery near the edges.",
+    "background_character": "Close, subdued car interior with dark upholstery, simple overhead fixtures, and a narrow strip of window light. Preserve the recognizable car details while keeping attention on the smile."
+  },
+  "composition": {
+    "framing": "Full-bleed 9:16 close selfie from the dark headliner above the crown through the upper torso. Adapt the side framing while keeping the upper-left vent, closed-eye smile, layered necklaces, and curls running out at the bottom. Crop the rhinestone design at the lower edge as in the reference.",
+    "subject_placement": "Set the face slightly right of center, with the eyes about a quarter to a third down and the smile just above mid-frame. The necklaces occupy the lower middle. Let the fuller mass of black curls fill the right side and overlap the light pink top.",
+    "camera_angle": "Close front-facing selfie angle from slightly below eye height, with a small upward view of the headliner. Preserve the subtle diagonal alignment of the torso, ceiling vent, and headrest.",
+    "camera_distance": "Close handheld selfie distance, large enough to show the smile, eyebrows, and freckles clearly, with upper-torso context and no hands or phone in frame.",
+    "perspective": "Natural smartphone perspective with believable facial proportions and slight perspective in the cabin fixtures. Keep both the hair volume and the rounded headrest shape.",
+    "depth_of_field": "Keep the smile, closed lashes, nearest ringlets, layered necklaces, and fine ribbing clear. Let the cabin and exterior glimpse soften slightly while keeping the vent and headrest recognizable.",
+    "headroom": "Leave a small dark area above the highest curls, with enough space on image left for the rectangular vent and smaller ceiling fixture."
+  },
+  "lighting": {
+    "source": "Soft natural daylight entering through the vehicle windows, with gentle reflected fill from the front of the cabin.",
+    "direction": "Broad light from the front and image right, illuminating the smile, upper cheeks, necklaces, and glossy edges of the right-side curls.",
+    "quality": "Diffuse daylight with soft transitions on the face and enough contrast to distinguish black hair from dark leather. Keep the cabin behind her noticeably dimmer.",
+    "highlights": "Small natural highlights on the nose, upper cheeks, glossy lips, and teeth. Add scattered reflections on individual curls, warm metal chains, and the silver rhinestones on the blush-pink top.",
+    "shadows": "Soft shade beneath the chin and between the curl clusters, with deeper tones in the headliner, headrest seams, and gaps between the curls and tank.",
+    "white_balance": "Neutral to slightly warm daylight on the skin, pale blush-pink knit, dark charcoal cabin, and cool pale light at the side window.",
+    "exposure": "Expose for the smiling face and colored tank. Preserve natural detail in the bright teeth, soft pink ribbing, reflective curls, and shaded black upholstery."
+  },
+  "camera_settings": {
+    "device": "Modern smartphone front-facing camera look.",
+    "focal_length_equivalent": "Approximately 24–28mm equivalent as a visual estimate for the close selfie perspective.",
+    "capture_style": "Casual handheld car selfie that catches an eyes-closed smile, with a tight crop and a recognizable dark cabin.",
+    "sharpness": "Natural smartphone detail in eyelashes, freckles, teeth, individual ringlets, fine chains, and ribbed knit.",
+    "dynamic_range": "Moderate indoor daylight dynamic range with a bright face, detailed dark curls, and visible cabin contours.",
+    "image_texture": "Fine natural digital texture with soft shadow transitions and realistic detail in skin, hair, metal, and fabric."
+  },
+  "color_grading": {
+    "style": "Natural, minimally processed smartphone selfie with soft daylight and warm skin tones.",
+    "palette": "Light blush-pink knit, glossy black hair, charcoal headliner, black leather, warm golden-brown skin, rose-brown lips, warm metal chains, silver rhinestones, and small jewel-color accents.",
+    "contrast": "Moderate contrast between the soft pink top and dark cabin, with visible separation between glossy curls and matte upholstery.",
+    "saturation": "Keep the top a soft pastel pink with enough color to read distinctly from white. Preserve natural skin warmth and restrained jewel accents.",
+    "processing": "Preserve natural skin texture, clean teeth highlights, and the original gloss on the curls and lips. Avoid heavy filters, artificial whitening, excessive HDR, and beauty smoothing."
+  },
+  "negative_prompt": [
+    "On-screen text, captions, subtitles, watermarks, buttons, icons, borders, interface overlays",
+    "CGI, 3D render, illustration, cartoon, anime",
+    "Plastic skin, waxy skin, erased freckles, excessive airbrushing",
+    "Unnaturally symmetrical expression, mirrored curl placement, centered studio headshot, changed head tilt",
+    "Open eyes, closed-mouth smile, artificial teeth, exaggerated makeup, beauty filters",
+    "Distorted anatomy, extreme fisheye, stretched face, warped cabin fixtures",
+    "Visible hands, extra fingers, duplicate limbs, visible camera or phone",
+    "Straight hair, loose waves replacing ringlets, tight updo, wig appearance, uniformly repeated curls",
+    "Studio lighting, direct flash, sunset, harsh rim lighting, cinematic color grading",
+    "Excessive background blur, artificial bokeh, bright replacement interior, missing car headrest",
+    "Oversharpening, excessive HDR, oversaturation, heavy film grain",
+    "Wide body crop, full torso, cropped-out necklaces, missing overhead vent, missing side window",
+    "White tank fabric, hot pink or purple tank, altered neckline, missing vertical ribbing, missing rhinestone beadwork, added garment lettering beyond the visible crop"
+  ]
+}
 ```
 
 </details>
@@ -3601,6 +3796,33 @@ Resolution = "HDR_Ultra_HD_crystal_clear_textures"
 
 </details>
 
+<a id="gpt-image-2-6-navy-cap-sheer-knit-portrait"></a>
+### Woman in sheer knit top and navy cap
+
+<a href="https://x.com/johnAGI168/status/2132807176695509460"><img src="../../previews/gpt-image-2-6-navy-cap-sheer-knit-portrait.jpg" width="360"></a>
+
+The prompt fixes the scene with specific objects (a floor lamp, a wall cross, a sectional sofa, plush toys, a patterned rug) so each lands where the text places it. Film wording (35mm, tungsten negative, fine grain) plus an explicit no CGI and no plastic skin clause keeps skin and fabric detail realistic.
+
+GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2132807176695509460) · 33 likes on 2026-12-15
+
+[`portrait`](tags.md#tag-portrait) [`indoor`](tags.md#tag-indoor) [`film-look`](tags.md#tag-film-look)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A crisp, candid nighttime indoor still photograph captured in a cozy modern apartment living room — a slightly low-angle vertical medium-three-quarter composition of an East Asian woman standing centered in the room facing straight toward camera, framed from mid-thigh to the off-white ceiling fixture above her head, completely sharp and still with an effortless, flattering real-life presence.
+
+The East Asian woman has a slender toned waist, full bust, and naturally curvy silhouette, with a delicate dark black-ink botanical tattoo curving along her right ribcage and side waist. Wearing shoulder-length straight silky jet-black hair framing both sides of her face, she looks directly into the camera with refined East Asian features — fair velvety matte skin with soft cool-pink blush across her cheeks, defined dark almond eyes with delicate lashes and a subtle glint at the inner corners, a slender straight nose, and full natural rose-tinted lips softly parted in a confident, subtly playful expression. On her head sits a slightly worn dark navy baseball cap featuring ornate metallic silver gothic-style script embroidery across the front crown. She wears an ultra-cropped, sheer taupe-grey open-knit mesh long-sleeve top slipping naturally off her right shoulder to show her collarbone, with softly ruched flared cuffs and an asymmetrical high hem exposing her bare midriff, while a soft pastel-pink and white fitted bralette reads subtly through the translucent knit. Below, she wears low-rise cozy cream-white plush fleece lounge pants patterned with tiny muted multicolor speckles, tied at her left hip with a pale satin ribbon bow and trailing drawstrings. Standing relaxed and poised, both elbows bend lightly outward with her forearms raised to the sides and her slender hands turned palms-up in a breezy, playful shrug-like gesture.
+
+Behind her stretches a dimly lit, intimate apartment living room at night. A glowing warm amber-yellow globe floor lamp tucked behind the left side of the room casts a rich golden halo across the off-white paneled wall and wraps a cozy warm rim around her hair and right shoulder, while a small dark cross hangs high on the wall behind her right shoulder. A low modern charcoal-grey fabric L-shaped sectional sofa spans the lower background, accented with a few plush cushions, a reddish-pink teddy bear plush, and a small orange plush resting near the right corner. Above her hangs a square brushed-chrome flush-mount ceiling fixture with recessed glass accents switched off in the ambient glow, a slim mirror frame edge sits at far camera-right, and a dark charcoal rug with ornate cream scroll patterns covers the floor beneath her.
+
+Clean, soft, flattering neutral-warm frontal room light illuminates her face, eyes, cap embroidery, sheer knit weave, midriff tattoo, and dotted fleece pants evenly and clearly, balancing naturally against the deeper amber glow of the background floor lamp with gentle anatomical shadow falloff along her jawline, collarbones, and waist.
+
+Captured cleanly on a real full-frame cinema camera with a fast 35mm-equivalent prime lens at a crisp shutter speed — completely sharp and frozen across her face, eyes, hands, and fabric with gentle natural background falloff, wide-latitude dynamic range, subtle warm-amber indoor tungsten color-negative film rendition, fine organic 35mm grain across skin, knitwear, and walls, lifted open shadows, and soft highlight roll-off around the glowing floor lamp, in an M1 cinematic narrative register. Fine, flattering, even matte skin texture with subtle natural pores, faint peach fuzz at the jawline, warm subsurface scattering, strand-by-strand hair, and crisp tactile knit and plush fabric detail. Real photographic frame captured on a real camera in a real apartment — tack-sharp, zero motion blur, zero shutter smear, no CGI, no plastic skin, no waxy AI smoothness, no digital oversharpening.
+```
+
+</details>
+
 <a id="nano-banana-christmas-santa-grinch-selfie-group"></a>
 ### Christmas selfie with Santa and the Grinch
 
@@ -3884,366 +4106,6 @@ Clean photograph only. No text, watermarks, logos, or interface elements.
 NEGATIVE PROMPT
 
 different woman in each panel, inconsistent identity, altered facial proportions, different eye color, brown hair, chestnut hair, copper hair, auburn hair, blonde hair, gray hair, blue hair, flat hair, short hair, missing hair volume, different clothing, missing necklace, oversized earrings, flat lighting, excessive orange lighting, blown-out face, blurry eyes, blurry lips, plastic skin, excessive airbrushing, artificial glow, overprocessed makeup, distorted face, extra fingers, deformed hands, cartoon, anime, illustration, digital painting, 3D render, CGI, low resolution, pixelation, excessive sharpening, text, watermark, logo, uneven grid, unequal panels, extra panels, overlapping panels, 4:5 aspect ratio
-```
-
-</details>
-
-<a id="nano-banana-snowy-street-umbrella-christmas"></a>
-### Woman under umbrella on snowy Christmas street
-
-<a href="https://x.com/dreamydigiarts/status/2115760563150053583"><img src="../../previews/nano-banana-snowy-street-umbrella-christmas.jpg" width="360"></a>
-
-Shallow depth of field keeps the subject sharp while city lights dissolve into soft bokeh circles. The cool blue shadow grade against warm streetlights and tree lights gives the high-contrast cinematic look, and the over-the-shoulder pose with direct eye contact anchors the portrait.
-
-Nano Banana 2 · Text-to-image · Source: [@dreamydigiarts on X](https://x.com/dreamydigiarts/status/2115760563150053583) · 24 likes on 2026-10-29
-
-[`christmas`](tags.md#tag-christmas) [`winter`](tags.md#tag-winter) [`portrait`](tags.md#tag-portrait) [`cinematic`](tags.md#tag-cinematic) [`bokeh`](tags.md#tag-bokeh)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-{
-
-"subject_id": "fit_female_01",
-
-"biometrics": {
-
-"physique": "Athletic, voluptuous, slim waist, prominent glutes, visible back muscle",
-
-"skin": "Fair, natural texture, realistic pores",
-
-"hair": "Dark brown, messy high bun, wispy bangs"
-
-},
-
-"attire": {
-
-"top": "Black racerback sports bra",
-
-"bottom": "Tight black booty shorts, orange jack-o'-lantern & purple star pattern",
-
-"accessories": ["Gold ring", "Small earrings", "Gold iPhone with puffer case"]
-
-},
-
-"composition": {
-
-"shot_type": "Mirror selfie, medium shot (knees up), vertical 9:16",
-
-"pose": "Back to mirror, torso twisted left, head turned over shoulder",
-
-"focal_length": "26mm smartphone lens",
-
-"depth": "Deep focus, clear subject-background separation"
-
-},
-
-"environment": {
-
-"interior": "Modern apartment, living room background, white door frame",
-
-"exterior_view": "Floor-to-ceiling window, city skyline, blue sky",
-
-"lighting": {
-
-"primary": "Strong natural daylight from left",
-
-"effects": "Directional highlights, high-contrast side lighting"
-
-}
-
-},
-
-"style_profile": {
-
-"aesthetic": "Raw social media snapshot, influencer lifestyle",
-
-"quality": "8k photorealistic, digital sensor noise, no filters",
-
-"mood": "Confident, casual, sultry"
-
-},
-
-"control_params": {
-
-"dw_pose": "Weight 1.0 (lock spine/hips/limbs)",
-
-"zoe_depth": "Weight 0.8 (preserve glute volume/depth)"
-
-},
-
-"negatives": "airbrushed, plastic skin, flattened curves, anatomy normalization, slimmed torso, low-res"
-
-}
-```
-
-</details>
-
-<a id="gpt-image-2-6-santa-suit-reindeer-editorial"></a>
-### Woman in velvet Santa suit beside reindeer
-
-<a href="https://x.com/Goodmanprotocol/status/2127658354726346846"><img src="../../previews/gpt-image-2-6-santa-suit-reindeer-editorial.jpg" width="360"></a>
-
-A reference photo locks the person's identity, then the prompt fixes outfit, pose, props and studio in numbered sections so the same face can be placed in any holiday look. A low camera angle, full body framing and a red seamless backdrop with silver confetti keep the palette to one colour family.
-
-GPT Image 2.6 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2127658354726346846) · 23 likes on 2026-12-01
-
-[`christmas`](tags.md#tag-christmas) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`reindeer`](tags.md#tag-reindeer)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION
-
-Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.
-
-1. SUBJECT & IDENTITY PRESERVATION
-
-Use the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.
-
-2. CHRISTMAS OUTFIT & STYLING
-
-Dress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.
-
-3. POSE & EXPRESSION
-
-Position the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a powerful fashion-editorial attitude with natural body language.
-
-4. REINDEER COMPANION
-
-Place a majestic, photorealistic brown reindeer beside the subject, featuring detailed natural fur, impressive antlers, and a festive knitted scarf with traditional red, green, and white Christmas patterns.
-
-5. ENVIRONMENT & COMPOSITION
-
-Create a seamless crimson-red photography studio with a matching red floor and background. Add floating metallic silver confetti throughout the scene for a festive atmosphere. Use dramatic low-angle photography, full-body framing, and a slightly exaggerated foreground perspective.
-
-6. LIGHTING & PHOTOGRAPHY
-
-Professional cinematic studio lighting, soft frontal illumination, subtle rim lighting, realistic shadows, rich velvet textures, detailed fabric rendering, and natural skin tones. Capture the scene like a luxury international Christmas advertising campaign.
-
-7. FINAL VISUAL STYLE
-
-Ultra-photorealistic luxury fashion photography, modern Christmas streetwear editorial, bold cinematic composition, premium commercial photography, realistic anatomy, exceptional detail, sharp focus, and sophisticated festive styling.
-
-IMPORTANT: Use the uploaded photograph strictly as the identity reference. Preserve the person's recognizable appearance while recreating the entire outfit, pose, environment, and Christmas concept. No text, no logos, no watermark, no cartoon effects, or artificial CGI appearance.
-```
-
-</details>
-
-<a id="nano-banana-1960s-car-mirror-fashion-reflection"></a>
-### 1960s Fashion Portrait Reflected in Car Mirror
-
-<a href="https://x.com/mehvishs25/status/2107858748882690121"><img src="../../previews/nano-banana-1960s-car-mirror-fashion-reflection.jpg" width="360"></a>
-
-The whole scene is framed as a reflection in a curved chrome side mirror, with the camera position and walking pose spelled out so the reflection stays physically believable. A fixed four colour palette and 35mm film grain and scratch cues give an authentic aged editorial look, and the reference identity is locked with an explicit do not alter her face line.
-
-Nano Banana 2.1 · Edit · Source: [@mehvishs25 on X](https://x.com/mehvishs25/status/2107858748882690121) · 23 likes on 2026-10-28
-
-[`vintage`](tags.md#tag-vintage) [`fashion`](tags.md#tag-fashion) [`mirror-reflection`](tags.md#tag-mirror-reflection) [`film-grain`](tags.md#tag-film-grain) [`identity-preservation`](tags.md#tag-identity-preservation)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a hyper-realistic 1960s vintage editorial fashion photograph in a vertical 9:16 composition, featuring the girl from the reference image. Preserve her identity and appearance exactly as shown in the reference — including her facial structure, proportions, distinctive features, skin tone, hairstyle characteristics, and overall natural appearance. Do not alter or reinterpret her face.
-
-The scene is captured as a full-body fashion portrait reflected inside a small, oval chrome side mirror of a vintage car. The mirror has naturally curved, slightly distorted edges and realistic reflections. The camera is positioned close to the driver's window, angled toward the side mirror.
-
-Inside the mirror reflection, the girl is fully visible with generous background space. She is walking toward the rear of the car while slightly turning her head toward the mirror, creating a subtle candid moment. She has a calm, confident expression with a soft, understated smile.
-
-She wears a beautifully tailored powder-blue midi dress with a slim waist belt, paired with a burgundy silk scarf, elegant cat-eye sunglasses, a small ivory handbag, and classic white pointed heels. Her styling has an authentic polished 1960s fashion aesthetic.
-
-The environment is a retro Mediterranean-American street with a palm-lined road, pastel-colored storefronts, a vintage station wagon, and distant mountains. Bright golden morning sunlight creates warm, natural highlights and soft shadows across the scene.
-
-Use a refined color palette of powder blue, ivory, burgundy, and warm beige. The image should look like an authentic aged 35mm film photograph, with natural analog grain, subtle film imperfections, tiny scratches, realistic exposure, authentic skin texture, and physically accurate mirror reflections.
-
-The overall mood should feel chic, nostalgic, elegant, and slightly mysterious — like a genuine fashion editorial photograph captured in the 1960s rather than an AI-generated image. Photorealistic, cinematic, highly detailed, natural proportions, realistic fabric texture, authentic vintage photography aesthetics.
-```
-
-</details>
-
-<a id="nano-banana-blonde-creator-vanity-portrait"></a>
-### Blonde creator speaking to camera at bedroom vanity
-
-<a href="https://x.com/purrdoom/status/2115216612030865415"><img src="../../previews/nano-banana-blonde-creator-vanity-portrait.jpg" width="360"></a>
-
-The prompt describes the subject in layers: age, hair, makeup, skin flaws such as pores and a mole, jewelry and clothing, then a mood line. A separate setting and light block follows, with a negative line banning logos and text. The imperfection details and the soft front light give a believable phone-video look.
-
-Nano Banana 2.1 · Text-to-image · Source: [@purrdoom on X](https://x.com/purrdoom/status/2115216612030865415) · 22 likes on 2026-10-29
-
-[`creator-portrait`](tags.md#tag-creator-portrait) [`talking-head`](tags.md#tag-talking-head) [`skin-texture`](tags.md#tag-skin-texture) [`natural-light`](tags.md#tag-natural-light) [`realistic-person`](tags.md#tag-realistic-person)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A white woman, 34, a glamorous social media creator with the polished look of a pro athlete's wife. Very long, straight, sleek golden-blonde hair with a center part and slightly darker roots. A natural sun-kissed tan. Full glam makeup with a soft matte finish: voluminous lashes, sculpted arched brows, soft contour, satin peachy-nude overlined lips. Real skin texture: visible pores, faint lines under her eyes, a small mole on her left jaw. Small gold hoop earrings, a thin gold chain necklace, a large oval diamond engagement ring. A fitted ribbed heather-grey scoop-neck tank top. Confident, direct, a little urgent, like a friend about to tell you something you need to hear.
-
-She sits at a white vanity in her bedroom in the late afternoon. Behind her: a muted sage-grey wall, a dark doorway on the left edge of the frame, and a white ceiling at the top. Warm, soft natural light on her face from the front, with soft catchlights in her eyes. No makeup products in frame. No logos or readable text anywhere in frame.
-```
-
-</details>
-
-<a id="gpt-image-2-6-golden-sequin-glance-portrait"></a>
-### Golden sequin portrait looking back over shoulder
-
-<a href="https://x.com/mehvishs25/status/2127771926378742095"><img src="../../previews/gpt-image-2-6-golden-sequin-glance-portrait.jpg" width="360"></a>
-
-A identity-lock sentence that keeps facial structure and forbids reinterpreting the face, combined with a fixed layout that puts the face in the upper frame and the sequin outfit across the lower frame, keeps the result predictable. Warm backlight, lens flares and bokeh are named as separate lighting cues so the glow lands on the hair and shoulders.
-
-GPT Image 2.6 · Edit · Source: [@mehvishs25 on X](https://x.com/mehvishs25/status/2127771926378742095) · 21 likes on 2026-12-01
-
-[`portrait`](tags.md#tag-portrait) [`fashion`](tags.md#tag-fashion) [`golden-hour`](tags.md#tag-golden-hour)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a luxurious, high-fashion beauty editorial portrait of the same woman from the provided reference image. Preserve her exact facial identity, facial structure, eyes, nose, lips, skin tone, and natural proportions. Do not change or reinterpret her face.
-
-Give her a short, tousled dark espresso-brown bob with soft, wispy bangs falling naturally across her forehead and partially framing her eyes. Her expression is intense, mysterious, and effortlessly glamorous, with deep expressive eyes, softly smoked eye makeup, subtle eyeliner, luminous realistic skin, and glossy deep rose-red lips slightly parted.
-
-She wears an extravagant golden-bronze sequin outfit with a high neckline and long sleeves, densely covered in shimmering metallic embellishments. Her upper body faces slightly away from the camera while she looks back directly over her shoulder.
-
-A few wet-look strands of hair fall naturally across her face, creating a dramatic editorial effect. Frame the image as an intimate vertical close-up, with her face dominating the upper portion and the sparkling golden outfit filling the lower frame.
-
-Use dramatic warm golden backlighting, glowing highlights around her hair and shoulders, beautiful circular golden lens flares, and dreamy golden bokeh against a dark, softly blurred studio background.
-
-Photography style: Ultra-realistic luxury fashion magazine photography, cinematic golden-hour lighting, sophisticated retro glamour, shallow depth of field, rich warm tones, natural skin pores, realistic hair strands, intricate sequin reflections, professional editorial photography, exceptionally detailed face, sharp focus, 8K quality, vertical 9:16 composition.
-
-Negative prompt: Cartoon, anime, illustration, CGI, 3D render, doll-like face, artificial skin, plastic texture, excessive beauty filters, distorted facial features, altered identity, blurry face, unnatural eyes, extra limbs, text, logos, watermarks.
-```
-
-</details>
-
-<a id="gpt-image-2-6-cinematic-dressing-room-reach"></a>
-### Woman reaching toward camera in walk-in closet
-
-<a href="https://x.com/johnAGI168/status/2127799697054027825"><img src="../../previews/gpt-image-2-6-cinematic-dressing-room-reach.jpg" width="360"></a>
-
-Long paragraphs lock the wardrobe, hair, and pose, and each arm is assigned to a side of the frame so the reach does not flip. The camera block (50mm equivalent prime, wide aperture, film grain) plus an explicit no CGI, no plastic skin clause pushes the output toward a real cinema still.
-
-GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2127799697054027825) · 13 likes on 2026-12-01
-
-[`cinematic-still`](tags.md#tag-cinematic-still) [`warm-lighting`](tags.md#tag-warm-lighting) [`fashion`](tags.md#tag-fashion)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-An intimate, luminous thigh-up cinema still photograph captured at eye level inside a warmly glowing luxury walk-in dressing room, framing a breathtakingly beautiful young East Asian woman standing centered in soft golden vanity light, reaching one hand gracefully toward the camera in a captivating, dreamy invitation.
-
-She has a delicate, youthful oval-heart face with harmonious short midface proportions, softly rounded cheeks with a tender peachy-rose blush, a small dainty nose, soft plump rose-pink lips slightly parted, and large, bright, captivating almond-shaped lavender-violet eyes with vivid catchlights and a tiny dark beauty mark beneath the outer corner of her left eye. Her rich, silky deep indigo-violet hair shines softly under the warm overhead light, styled with airy wispy bangs, soft face-framing strands, and a thick loose braid resting forward over her shoulder on the left side of the frame, finished with a small antique gold hairpin clasp. On the left side of the frame her right arm hangs relaxed by her hip, while on the right side of the frame her left arm extends forward toward the lens, palm up with slender fingers gracefully curled.
-
-She wears a fitted powder-blue fine-gauge cashmere-ribbed cropped cardigan with long sleeves, a deep plunging V-neckline, and three antique brass buttons down the front, softly parted above her bare waist. On her hips sits a crisp pearl-ivory satin-twill pleated mini skirt with brass snap tabs at the waist and double side slits laced through brass eyelets with crisscrossed ivory ribbons and tiny brass tips.
-
-Behind her stretches a warm, richly atmospheric dark walnut walk-in closet with shallow depth separation — warm interior shelf lighting illuminating rows of white and black tailored shirts on wooden hangers, white storage boxes above, black leather boots on the lower left, a tufted deep emerald-teal velvet ottoman with a brass base on the lower right, and a soft woven rug underfoot. Warm golden-amber cove lighting from the ornate cream coffered ceiling wraps gently over her crown, shoulders, and hair strands, creating a luminous halo and rich warm contrast against the shadowy walnut wood.
-
-Captured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, rendering creamy optical bokeh across the softly glowing closet racks, delicate highlight halation, warm radiant subsurface scattering on her fair skin, fine natural pores and subtle peach fuzz catching the golden light, silky hair sheen, tactile cashmere and satin-twill weaves, and fine 35mm film grain. Real photographic frame captured on a real cinema camera, real human subject, real luxury wardrobe and warm interior atmosphere — no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy or dull skin.
-```
-
-</details>
-
-<a id="gpt-image-2-6-street-snap-woman-denim-jacket"></a>
-### Woman in cap and headphones on sunlit street
-
-<a href="https://x.com/johnAGI168/status/2118581030781382805"><img src="../../previews/gpt-image-2-6-street-snap-woman-denim-jacket.jpg" width="360"></a>
-
-A 35mm prime at f/2.2 with highlight halation and film grain sets the candid street-snap look. The explicit skin-pore and anti-CGI clauses keep the skin and heavy denim weave natural instead of waxy.
-
-GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2118581030781382805) · 13 likes on 2026-11-06
-
-[`street-style`](tags.md#tag-street-style) [`film-photography`](tags.md#tag-film-photography) [`fashion`](tags.md#tag-fashion) [`portrait`](tags.md#tag-portrait)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A cinematic 35mm street-snap photograph captured at eye level — a three-quarter medium portrait of a cool, stylish young East Asian woman on a sunlit urban sidewalk, turning in profile toward camera-left.
-
-She possesses top-tier model beauty with sharp facial features, defined cheekbones, amber-tinted eyes, and dark hair falling from beneath a clean white baseball cap as her right hand lifts the brim. She wears retro green metallic over-ear wired headphones, a silver dog-tag necklace, and a fitted white cropped tank top displaying athletic toned abs. An oversized light-wash blue denim trucker jacket drapes loosely off her shoulders, paired with low-rise baggy jeans and a black belt, her left hand casually tucked into her pocket.
-
-The setting is a vibrant metropolitan avenue in bright daylight. Natural afternoon sun creates soft rim lighting along her hair strands and denim fabric, with the bustling street and modern architecture softly blurred into natural depth of field behind her.
-
-Shot on a 35mm prime lens at f/2.2 with gentle highlight halation and fine organic film grain in an M1 street narrative register. Real human skin with visible fine pores, subtle natural warmth, and authentic heavy cotton denim weave — strictly no CGI, no 3D render, no plastic skin, no artificial smoothing, no waxy AI look.
-```
-
-</details>
-
-<a id="gpt-image-2-6-japanese-woman-turn-wink-gif"></a>
-### Woman in floral dress turns on a street
-
-<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-japanese-woman-turn-wink-gif.gif" width="360"></a>
-
-Naming the GIF format and giving a two-step action in order, turning and then winking at the camera, gives the model a clear motion arc in one short clip. The wink is hard to see in the output, so the turn carries most of the motion.
-
-GPT Image 2.6 · Text-to-image · Source: [@koe_ai414 on X](https://x.com/koe_ai414/status/2118153765094351279) · 6 likes on 2026-11-05
-
-[`gif`](tags.md#tag-gif) [`animation`](tags.md#tag-animation) [`portrait`](tags.md#tag-portrait) [`street`](tags.md#tag-street) [`motion`](tags.md#tag-motion)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-日本人女性がくるっとターンして、カメラに向かってウィンクするGIF
-```
-
-</details>
-
-<a id="gpt-image-2-6-novel-character-gif"></a>
-### Woman in grey shirt in a sunlit courtyard
-
-<a href="https://x.com/MrGafish/status/2118147815008518564"><img src="../../previews/gpt-image-2-6-novel-character-gif.gif" width="360"></a>
-
-The prompt quotes a novel's character description, giving concrete traits (fair skin, long hair, light makeup, a cool confident gaze, rolled sleeves, jeans and sneakers) instead of a generic portrait request. Opening with the GIF framing tells the model to animate one scene from the text.
-
-GPT Image 2.6 · Text-to-image · Source: [@MrGafish on X](https://x.com/MrGafish/status/2118147815008518564) · 4 likes on 2026-11-05
-
-[`animated-gif`](tags.md#tag-animated-gif) [`novel`](tags.md#tag-novel) [`character`](tags.md#tag-character) [`portrait`](tags.md#tag-portrait)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-创建一个 GIF，内容是下面小说中的人物片断
-```
-
-</details>
-
-<a id="gpt-image-2-6-couple-face-to-face-hand-on-cheek"></a>
-### Couple face to face with hand on cheek
-
-<a href="https://x.com/johnAGI168/status/2120506337821917644"><img src="../../previews/gpt-image-2-6-couple-face-to-face-hand-on-cheek.jpg" width="360"></a>
-
-The prompt fixes each person's profile direction and outfit details, so the pose and wardrobe read clearly in the frame. The 50mm f/1.8 lens and fine film grain set the cinematic register, and the closing no CGI and no plastic skin line steers away from oversmoothed AI faces.
-
-GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2120506337821917644) · 3 likes on 2026-11-11
-
-[`k-drama`](tags.md#tag-k-drama) [`cinematic`](tags.md#tag-cinematic) [`film-grain`](tags.md#tag-film-grain) [`portrait`](tags.md#tag-portrait)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A cinematic vertical 3:4 romantic drama still photograph captured at eye level — a tight, emotional face-to-face side-profile close-up of a gorgeous young East Asian woman and an exceptionally handsome young East Asian man facing each other closely in a dimly lit room.
-
-On the left in right-facing profile, the woman possesses elite K-drama lead beauty with sleek dark brown hair tucked behind her ear, delicate features, slightly furrowed brows, and softly parted lips filled with tender concern. Dressed in a light cream-beige long-sleeve cardigan over a pastel floral top with a delicate silver heart necklace, she gently lifts her hand to cup the side of the man's cheek near his ear. On the right in left-facing profile, the strikingly handsome man features soft chestnut middle-parted hair with wispy fringe strands over his brow, a clean jawline, and vulnerable, intense eyes gazing back into hers, wearing a minimalist black crewneck t-shirt.
-
-The setting is a softly out-of-focus dark charcoal interior speckled with faint, luminous dust motes. Soft rim lighting gently illuminates the edges of their hair and facial profiles while casting deep, moody shadows behind them, evoking a bittersweet, heartfelt cinematic tension.
-
-Captured on a 50mm cinema prime at f/1.8 with shallow depth of field, delicate highlight bloom, and fine 35mm film grain in an M1 narrative drama register. Authentic human skin with fine pores, natural biological warmth, and tangible fabric folds — cinematic frame, strictly no CGI, no 3D render, no plastic skin, no artificial smoothing.
-```
-
-</details>
-
-<a id="gpt-image-2-6-lavender-garden-portrait"></a>
-### Lavender-dressed woman smiling in a garden
-
-<a href="https://x.com/PromptUniverse7/status/2127773728037900658"><img src="../../previews/gpt-image-2-6-lavender-garden-portrait.jpg" width="360"></a>
-
-Anchors the face to an uploaded reference photo, then sets the scene and camera (garden backdrop, 85mm lens, soft daylight, shallow depth of field) so the look changes while the person's features stay the same.
-
-GPT Image 2.6 · Edit · Source: [@PromptUniverse7 on X](https://x.com/PromptUniverse7/status/2127773728037900658) · 3 likes on 2026-12-01
-
-[`portrait`](tags.md#tag-portrait) [`reference-image`](tags.md#tag-reference-image) [`natural-light`](tags.md#tag-natural-light) [`bokeh`](tags.md#tag-bokeh)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Background: Beautiful outdoor garden with soft green foliage, pink flowers, and creamy blurred background.
-Photography: Professional DSLR portrait, soft natural daylight, cinematic depth of field, realistic skin texture, dreamy aesthetic, 85mm lens, high detail, 4K quality.
 ```
 
 </details>

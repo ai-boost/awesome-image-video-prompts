@@ -1,0 +1,42 @@
+id: gpt-image-2-6-cairo-minarets-geometric-poster
+title:
+  en: Cairo minarets split into photo and geometric poster
+  zh: 开罗宣礼塔，上半张照片，下半几何海报
+model: GPT Image 2.6
+mode: image-edit
+category: poster
+tags:
+- poster
+- swiss-design
+- geometric-art
+- architecture
+source:
+  name: '@ZaraIrahh on X'
+  url: https://x.com/ZaraIrahh/status/2124087683983257695
+  credit: Zara
+  likes: 398
+  captured: '2026-12-15'
+  posted: '2026-11-21'
+notes:
+  en: The prompt locks the layout first, a 3:4 canvas split exactly 50/50, and tells the model to keep the top half as an untouched photograph while the bottom half is rebuilt only from the photo's own subjects. Sampling the palette from the image and naming design schools such as Deconstructed Swiss Design keeps the lower half restrained and tied to the upper one.
+  zh: 提示词先锁定版式：3:4 画布严格二等分，并要求上半部分保持原照片不变，下半部分只用照片中的主体特征重新构成几何图形。配色直接取自原图，并指定解构瑞士设计等设计流派，使下半部分克制且与上半部分呼应。
+prompt: |
+  From the image I uploaded, create a premium artistic poster in a vertical 3:4 aspect ratio, divided precisely into two equal halves (50/50).
+
+  Top Half: Preserve the original subject, composition, textures, and natural lighting of the uploaded image. Apply only subtle color adjustments to achieve an artistic photographic aesthetic. Do not distort, modify, or alter the subject in any way.
+
+  Bottom Half: Transform the most distinctive features of the image into an abstract, minimalist geometric symbol system that still makes the original subject recognizable. Use modular geometric shapes, curves, negative space, technical grids, fine lines, and small graphic symbols inspired by Deconstructed Swiss Design, Post-digital Graphic Design, and Generative Symbol Systems.
+
+  Use a color palette sampled directly from the original image, with a lightly textured warm ivory paper background. Maintain a spacious, refined, and sophisticated layout.
+
+  Both halves must be visually connected through shapes, colors, and concepts, creating the impression of a contemporary art exhibition poster.
+
+  Mandatory Requirements:
+
+  * The poster must be divided into exactly two equal halves (50/50).
+
+  * The top half must retain the original photograph.
+
+  * The bottom half must feature abstract graphics developed directly from the subject.
+
+  * Do not use random decorative shapes or unrelated graphic elements.

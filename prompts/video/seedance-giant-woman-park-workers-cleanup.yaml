@@ -1,0 +1,49 @@
+id: seedance-giant-woman-park-workers-cleanup
+title:
+  en: Giant woman lying in park, workers cleaning her face
+  zh: 巨人女子躺在草地上 工人清洗她的脸
+model: Seedance 2.5
+mode: text-to-video
+category: vfx
+tags:
+- giantess
+- scale-illusion
+- handheld
+- documentary-style
+source:
+  name: '@devgetsit on X'
+  url: https://x.com/devgetsit/status/2131404233379353037
+  credit: devgetsit
+  captured: '2026-12-15'
+  posted: '2026-12-11'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/devgetsit/status/2131404233379353037
+notes:
+  en: A timed shot list with hard cuts sets the structure, and the real documentary phone footage block with explicit not CGI anchors pushes the realism. The scale sells because the tiny workers are framed against the giant's shoulder and eyelashes, and the sealed mouth and always-alive face rules keep the character consistent across cuts.
+  zh: 用带时间轴的分镜和硬切来组织结构，再用真实纪录片手机拍摄、非CGI等锚定词强化写实感。巨大感来自把小小的工人放在巨人肩膀和睫毛旁边取景，嘴唇闭合和面部持续表情的约束则让各镜头里的人物保持一致。
+prompt: |
+  Horizontal 16:9 video, 20 seconds, a series of handheld close-up shots with hard cuts, filmed on a bright sunny day in a city park. Real documentary phone footage: slight shake, natural sunlight, real shadows, slight video compression, everything sharp, photorealistic, like real footage, not CGI, not a 3D render, not cartoon, not stylized, no music, only real sound: water hissing from hoses, foam spraying, squeaky brushes, workers shouting, birds.
+
+  The scene: a giant woman, a real living giantess as tall as a ten-story building, lies flat on her back on the huge green grass lawn of the park, relaxed, her whole body stretched out on the grass, her head resting on the grass, turned slightly to one side: her left cheek lies on the muddy wet grass and is hidden from view, her right cheek and her face point up at the sky. She wears a simple light summer tank top and denim shorts, barefoot. Her head alone is as big as a house. She is a gorgeous woman with hugely overfilled, giant, plump rosy-red lips, three times the size of normal lips, the most striking thing on her face, long lashes, light glam makeup, long hair spread out on the grass. Her mouth is sealed shut the entire video: her lips are pressed tightly together with no gap, her teeth are never visible, not even for a moment.
+
+  Her face is fully alive in every single shot, never frozen for even a second: she blinks, her eyes move and follow the workers, her eyebrows move, her nostrils flare, her cheeks twitch, and she reacts to every touch instantly with a new facial expression.
+
+  Her skin is real human skin in extreme close-up, not rubber, not plastic, not smooth: visible pores, fine lines, fine vertical lip creases, soft peach fuzz on her cheeks, slightly uneven natural skin tone, real water droplets beading and running down her skin. The soft skin dents under the workers' boots and tools and springs back.
+
+  The same giant woman with the same face in every shot. The workers: three real adult men over 25 with normal human proportions, in crinkled yellow raincoats and rubber boots, real people, not toy figurines. Three clearly different men: a tall bald guy with a black beard, a short stocky redhead, a skinny guy in a backwards cap. They use ladders, hoses, a foam cannon, push brooms, mops, a pressure washer and a window squeegee. The foam is light pink car wash suds, airy bubbles that pop and run off with the water.
+
+  Shot 1 (0-2.5s), low handheld shot from the grass right behind the running workers: the three tiny workers in yellow raincoats sprint along her giant bare shoulder and the strap of her tank top toward her face, dragging hoses and carrying ladders and a foam cannon, like a rescue crew rushing to help. Her shoulder in the foreground, her neck rising from it, her giant face above seen from the side; next to her the workers are no bigger than her eyelashes. Her eye turns toward them and she raises one eyebrow suspiciously, lips pressed closed.
+
+  Shot 2 (2.5-5s), over the shoulder of a worker, close-up of her forehead: the foam cannon covers her forehead in suds. She frowns, her eyebrows pull together, her forehead wrinkles into folds and the worker standing on it sways on the wrinkles. She rolls her eyes.
+
+  Shot 3 (5-7.5s), extreme macro close-up of one eye: a push broom sweeps through her long lashes. Her eye blinks fast and gets watery, her pupil darts after the broom, her lashes flap and push the worker back.
+
+  Shot 4 (7.5-10s), three-quarter side close-up of her nose: a pressure washer jet hits the tip of her nose. She wrinkles her nose, her nostrils flare, her whole face scrunches up like she is about to sneeze; instead she blows out hard through her nose and the worker's cap flies off.
+
+  Shot 5 (10-12s), side profile close-up of her lips: two workers scrub her lips with mops, the lip skin dents under the mops. Her lips twitch and the corners curl down in annoyance, her lips stay pressed flat together, never puckered; her eyes glance down at the workers.
+
+  Shot 6 (12-14.5s), close-up of her right cheek and eye: a worker drags a squeegee down her wet right cheek. It tickles: her eye squints with a held-back laugh, her cheek lifts into a smile while her lips stay pressed shut, and the worker slides down her rising cheek.
+
+  Shot 7 (14.5-20s), medium shot from above of her whole face: her face is clean and glistening, the workers next to her head high-five, proud. Then she slowly turns her head the other way, and the left side of her face that was lying on the ground comes into view: her left cheek, temple and jaw are covered in thick brown mud, dirt and stuck blades of grass, while her lips stay clean. The workers freeze and drop their mops. She looks straight into the camera and flutters her lashes innocently.
+
+  Realistic physics: real water, real mud, real body weight, people slip and fall naturally. Never gross: no spitting, no drool, no snot, her mouth never opens, nobody goes into her mouth or nostrils.

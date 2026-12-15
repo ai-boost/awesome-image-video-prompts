@@ -1,0 +1,26 @@
+id: seedance-cars24-ex-boyfriend-suv-sale
+title:
+  en: Woman leans on SUV as Cars24 inspectors check it
+  zh: 女子靠在SUV旁，Cars24检测人员检查车辆
+model: Seedance 2.5
+mode: text-to-video
+category: commercial
+tags:
+- cars24
+- comedy
+- dialogue
+source:
+  name: '@aniyaintel on X'
+  url: https://x.com/aniyaintel/status/2131037048337559717
+  credit: aniyaintel
+  captured: '2026-12-15'
+  posted: '2026-12-10'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/aniyaintel/status/2131037048337559717
+notes:
+  en: The prompt is a timed story beat sheet in plain order with each spoken line written out verbatim, so the model keeps the dialogue and the inspection steps in sequence. Naming the navy uniforms, the inspection vehicle and the black SUV up front keeps the characters and the car consistent across cuts.
+  zh: 提示词按时间顺序写成分镜式的故事节拍，并逐字写出每句台词，模型因此能按顺序完成对白和检测流程。开头就点明制服、检测车和黑色SUV，让角色和车辆在各个镜头中保持一致。
+prompt: |
+  A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars24-branded inspection vehicle arrives, and two inspectors wearing navy uniforms with clearly visible CARS24 logos inspect the SUV, check its engine, tyres, interior, documents, and vehicle condition using tablets and diagnostic equipment. They present the valuation, she accepts the offer, completes the digital paperwork, and receives payment confirmation. Just then, her ex-boyfriend arrives and shouts, "That's MY car!" She smiles and replies, "You remembered it six months too late!" The Cars24 team completes the handover and drives the SUV away while he stands speechless. End with: "Don't let your old car sit around. Sell it with Cars24!"
+
+  Hyper-realistic live-action comedy advertisement, expressive acting, natural dialogue, consistent characters and vehicle, prominent Cars24 branding on uniforms and inspection vehicle. Focus on storytelling, character interactions, and the complete inspection process rather than repetitive cinematic car close-ups.

@@ -1,6 +1,6 @@
 # Phone footage and vlogs
 
-[Back to the list](../../README.md) · All 201 entries · **1** · [2](video-vlog-2.md) · [3](video-vlog-3.md)
+[Back to the list](../../README.md) · All 203 entries · **1** · [2](video-vlog-2.md) · [3](video-vlog-3.md)
 
 <a id="seedance-balcony-pool-phone-video-collapse"></a>
 ### Bald man in kiddie pool beside balcony grill
@@ -3820,6 +3820,71 @@ Use only natural fairground audio and live music with short, synchronized Americ
 
 </details>
 
+<a id="seedance-couple-pizza-sofa-pan-bonk-comedy"></a>
+### Couple on sofa with pizza, one annoyed
+
+<a href="https://x.com/YourAlphaMom/status/2131142850716762126"><img src="../../previews/seedance-couple-pizza-sofa-pan-bonk-comedy.jpg" width="360"></a>
+
+Nine timed beats with clean cuts, a fixed frontal two-shot and locked late-afternoon sidelight keep the room geography the same in every shot. The prompt names screen sides, hand assignments and object positions, so the pizza slices and plate stay consistent through the whole sequence.
+
+Seedance 2.5 · Text-to-video · Source: [@YourAlphaMom on X](https://x.com/YourAlphaMom/status/2131142850716762126) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`comedy`](tags.md#tag-comedy) [`domestic`](tags.md#tag-domestic) [`pizza`](tags.md#tag-pizza) [`couple`](tags.md#tag-couple)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+15 seconds. Nine shots with clean cuts. Photorealistic live-action domestic comedy with two adult actors. No reference images needed. No dialogue, music, captions or logos.
+
+CAMERA AND LOOK
+
+Handheld DV 16mm tape camcorder feel. Film the scene as if a friend standing near the television caught a private joke between a couple. Tiny natural hand tremors, slightly imperfect framing, soft tape texture, restrained highlights. The first frame already shows both faces and both pizza slices. It starts just a touch soft; focus settles on his eyes as he glances sideways. Keep the pinch, her reaction and the final gag clearly in focus.
+
+Late-afternoon light comes through one window beside the sofa. Soft shadows under their chins, fine facial hair visible in the sidelight, natural skin texture, a few loose hairs, real fabric creases. The same light and skin tones carry across every cut. Their expressions are small enough to feel private. The close-ups let us catch them.
+
+THE COUPLE
+
+MILA is a striking 20-year-old American brunette. Long dark-brown hair in a high, slightly messy ponytail, expressive brown eyes, softly defined lashes, natural matte skin and tiny stud earrings. She has a slim athletic figure with a very large, full bust, very full rounded buttocks, a narrow waist, a flat stomach and lean arms and legs. Preserve these proportions in every shot, seated and standing.
+
+She wears a fitted pale-pink cropped camisole with thin lavender straps, a low scoop neckline and tiny purple hearts. Matching short pajama shorts with lavender piping, a small bow at the waistband and cream fluffy slippers. A strip of bare waist is visible between her top and shorts. When she sits leaning slightly toward him, her skin makes a small natural crease on the side where her waist bends.
+
+Her husband is in his twenties, with wavy dark-brown hair, thick eyebrows, brown eyes, light stubble and an athletic build. Black ribbed tank top, navy lounge shorts with white piping and a white drawstring, gray slippers. His sense of humor is written all over his face. He thinks this is going to be funny.
+
+ROOM AND POSITIONS
+
+A beige sofa faces an offscreen television. From the television side, he sits on screen left and Mila sits close beside him on screen right. His RIGHT hand holds his pizza. His free LEFT hand rests between them, beside Mila’s RIGHT hip. Mila holds her own pizza in her LEFT hand. A small oval coffee table and one empty white plate sit in front of her. The kitchen doorway is just beyond her end of the sofa on screen right. Keep this geography consistent.
+
+THE 15 SECONDS
+
+0.0–0.8 — THE GLANCE. Frontal medium two-shot at seated eye level. They are already eating pepperoni pizza and watching television. Mila chews, absorbed in the show. He looks sideways at her, then drops his gaze to the little crease above her waistband. Only his eyes move. Cut on that downward glance.
+
+0.8–2.8 — THE PINCH. Close-up of Mila’s bare right side, with the lavender waistband at the bottom of frame. His left hand enters from screen left. Thumb and fingertips gently catch a small fold of skin, give it one short sideways tug toward him, then release it. Show the whole gesture in one take. Her side flinches at the touch. His fingers open and withdraw. The little crease settles immediately. Her clothes stay where they are.
+
+2.8–4.0 — THE INSULT LANDS. Tight two-shot. Mila turns toward him, still holding her slice. He deliberately looks at the pizza in HER hand, then straight into her eyes. One eyebrow lifts. The corner of his mouth curls into a smug little grin. His own piece is still plainly visible in his right hand. Let that pointed look carry the entire joke.
+
+4.0–5.4 — MILA GETS IT. Close on her face with the tip of her pizza low in frame. She follows his glance down to her slice. Her chewing stops halfway through. She looks back up at him from under her brows, lips pressed together. Hold on her genuinely offended stare for half a beat. She stays silent.
+
+5.4–7.9 — SHE LEAVES. Back to the frontal two-shot. Without taking another bite, Mila leans forward, sets her slice on the white plate, lets go, then stands. Two brisk steps take her out through the kitchen doorway on screen right. Her ponytail swings with the turn. He watches her leave. His grin lingers.
+
+7.9–10.2 — HIS BITE. Stay with him alone. He settles deeper into the cushion, closes his eyes and takes a particularly generous bite of HIS OWN pizza. He pulls the slice away, leaving a clear bite mark. A blissful little smile as he chews. Give him one full, unhurried beat to enjoy it. A faint metallic clink comes from the kitchen. He keeps chewing.
+
+10.2–12.0 — SHE’S BACK. Wider frontal shot. Mila steps back in from screen right holding a black frying pan low beside her right thigh. She stops next to his left knee. He opens his eyes. First he sees her face, then his gaze drops to the pan. His chewing slows to a stop. One audible gulp. His bitten slice hangs halfway to his mouth.
+
+12.0–13.0 — HIS VIEW. From his seated eye level, look up at Mila. The edge of his bitten pizza is visible in the lower-right foreground. She looks him straight in the eye with the same offended expression, puts her other hand on the handle and lifts the pan overhead. Cut at the top of the lift.
+
+13.0–15.0 — THE BONK. Three-quarter two-shot from the television side. He is seated left, Mila stands right, the pan already raised. One quick, playful stage bonk with a lightweight foam prop that looks like a black frying pan. From this angle the base briefly overlaps his curls. One hollow metallic CLONK lands exactly as he flinches and his shoulders jump. The pan immediately bounces clear. Mila lowers it to her side.
+
+He sits perfectly still, eyes open, suddenly very serious. He still has the pizza in his hand. As the metallic ring dies away, the soft tip of his slice slowly droops. Mila watches him, still annoyed. Hold both faces and the drooping pizza in the final frame.
+
+SOUND AND CONTINUITY
+
+Quiet room tone, faint indistinct television ambience, chewing, the little tap of her plate, slippers on the floor, kitchen clink, gulp, then the single comic bonk. Exactly two pizza slices throughout. Hers stays on the plate after she leaves. His stays in his right hand and keeps its bite mark. Mila’s expression stays offended through the ending. The only smile after the pinch belongs to him, right up until he sees the pan.
+
+#AIVideo
+```
+
+</details>
+
 <a id="seedance-couple-pov-bedroom-teasing-pinch"></a>
 ### Boyfriend POV bedroom banter ending in laughter
 
@@ -4667,175 +4732,6 @@ Seedance 2.5 · Reference-to-video · Source: [@johnAGI168 on X](https://x.com/j
 
 [00:27-00:30] 收尾：巨手互动（Final Touch）
 巨手从画面左上方伸下来，伸出一根食指轻轻勾住主角举起的右手食指——像巨人和娃娃牵手。主角抬头仰望巨手方向（看向画面左上角），脸上露出精致的塑料微笑，微微歪头。画面定格在这个"巨人与娃娃"的互动瞬间。
-```
-
-</details>
-
-<a id="seedance-grwm-bedroom-routine-red-reveal"></a>
-### Woman films a bedroom get ready routine
-
-<a href="https://x.com/CaliraVal/status/2105534258932781142"><img src="../../previews/seedance-grwm-bedroom-routine-red-reveal.jpg" width="360"></a>
-
-A reference image locks the character identity, and the same consistency rule is repeated for every shot. A numbered shot list with a casual opening look and a red outfit reveal gives the model a clear sequence to follow.
-
-Seedance 2.5 · Reference-to-video · Source: [@CaliraVal on X](https://x.com/CaliraVal/status/2105534258932781142) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`get-ready-with-me`](tags.md#tag-get-ready-with-me) [`beauty`](tags.md#tag-beauty) [`consistent-character`](tags.md#tag-consistent-character) [`vlog-style`](tags.md#tag-vlog-style)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A young woman matching the exact facial features, hairstyle, and identity of the reference image (consistent character throughout all shots) is filming a "Get Ready With Me" style video in a softly lit, modern bedroom with a vanity mirror and warm ambient lighting.
-
-Opening scene (casual look):
-
-She is wearing comfortable knee-length fitted shorts (extending just over the knees) and a simple sleeveless crop top. Natural look, no makeup. She smiles at the camera and casually greets, creating a relaxed, vlog-style tone.
-
-Sequence of shots (fast-paced, smooth cuts, ~10–15 shots total):
-
-Close-up of her tying her hair into a loose bun
-
-Applying face wash at the sink, soft water splashes, natural lighting
-
-Gently patting her face dry with a towel
-
-Skincare routine (serum, moisturizer) in front of mirror
-
-Sitting at vanity applying makeup step-by-step (foundation, eyeliner, lipstick)
-
-She occasionally looks into the camera and subtly explains each step (natural lip movement, expressive gestures)
-
-Insert aesthetic close-ups: makeup brushes, mirror reflections, soft bokeh lighting
-
-Tone & style:
-
-Cinematic but vlog-inspired, smooth camera motion, shallow depth of field, soft highlights, natural skin texture, realistic lighting. Maintain facial consistency across all shots.
-
-Transition:
-
-Quick montage with rhythmic cuts as she completes her look.
-
-Final reveal scene:
-
-She steps back into frame fully dressed in an attractive yet modest red outfit (elegant, tasteful, non-revealing, flattering silhouette). Hair styled neatly, confident posture.
-
-She does a subtle twirl or pose, smiles warmly at the camera, and gives a final confident look.
-
-Ending shot:
-
-Soft close-up with warm lighting, slight camera push-in, she looks directly into the lens with a satisfied expression.
-
-Technical tags:
-
-1080p, cinematic lighting, consistent character identity, smooth transitions, natural motion, realistic skin tones, high detail, depth of field, vlog + cinematic hybrid style.
-```
-
-</details>
-
-<a id="seedance-gym-day-selfie-vlog-60-seconds"></a>
-### Sixty second selfie vlog of a gym day
-
-<a href="https://x.com/ZaraIrahh/status/2089569072526823464"><img src="../../previews/seedance-gym-day-selfie-vlog-60-seconds.jpg" width="360"></a>
-
-The prompt splits sixty seconds into timed scenes, each with its own action, spoken line and diegetic sound. A fixed selfie viewpoint, authentic phone imperfections and a ban on music and captions keep the footage realistic and the face consistent.
-
-Seedance 2.5 · Text-to-video · Source: [@ZaraIrahh on X](https://x.com/ZaraIrahh/status/2089569072526823464) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`vlog`](tags.md#tag-vlog) [`selfie`](tags.md#tag-selfie) [`day-in-the-life`](tags.md#tag-day-in-the-life) [`timed-scenes`](tags.md#tag-timed-scenes) [`diegetic-sound`](tags.md#tag-diegetic-sound)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a 60-second realistic day-in-the-life gym vlog following the same young Korean woman in her early twenties from waking up at home, getting ready, going to the gym, working out, and returning home.
-
-Overall visual style
-
-One continuous handheld front-facing smartphone selfie vlog perspective. She always films herself with the phone in her own hand at arm’s length. No third-person camera, tripod, cinematic camera movements, drones, or external filming.
-
-Make everything look like authentic modern smartphone footage:
-
-- Natural handheld shake and small framing imperfections
-- Realistic walking movement and occasional autofocus hunting
-- Minor exposure changes
-- Natural front-camera lens distortion
-- Soft natural morning light indoors and outdoors
-- Realistic, unfiltered smartphone colors
-- No beauty filter, skin smoothing, or cinematic color grading
-- Same face and hair throughout the entire vlog
-- Natural expressions, movements, and body language
-- No subtitles, captions, logos, watermarks, or on-screen text
-- No background music; use only natural diegetic sound
-
-0–10 sec — Waking up
-
-She wakes up in her cozy bedroom wearing a cute, loose casual night suit. She grabs her phone from beside the bed and immediately starts filming herself selfie-style. She looks sleepy, messy-haired, and slightly tired, gives a small yawn, stretches, and smiles at the camera.
-
-She quietly says:
-
-“Good morning… I really don’t feel like going to the gym today.”
-
-She gets out of bed and walks toward the bathroom while holding the phone herself.
-
-10–18 sec — Brushing teeth
-
-In the bathroom, she films herself in the mirror/selfie view while brushing her teeth. Keep it casual and imperfect, with realistic bathroom ambience and running-water sounds.
-
-She briefly looks into the camera with a sleepy expression, then rinses her mouth and smiles.
-
-She says:
-
-“But I promised myself I’d go, so… let’s do it.”
-
-18–27 sec — Getting ready
-
-Quick natural transition back to her bedroom. She changes from her night suit into a stylish but realistic gym outfit: fitted athletic top, high-waisted leggings or comfortable athletic bottoms, clean sneakers, and minimal accessories.
-
-Show short selfie moments of her fixing her hair, adjusting her gym outfit, grabbing a water bottle and gym bag.
-
-She looks into the phone and says:
-
-“Okay, now I actually look ready.”
-
-27–35 sec — Going to the gym
-
-She leaves home with the phone in her hand. Film brief selfie moments while walking outside and naturally bouncing with her steps. Show quick glimpses of the street, morning traffic, buildings, and her gym bag.
-
-She arrives at the gym and turns the phone slightly to show the entrance before bringing it back to her face.
-
-Natural street and gym ambience only.
-
-35–52 sec — Workout
-
-Inside the gym, she starts with a short warm-up on a treadmill, then moves through a few exercises such as light strength training, squats, dumbbell exercises, and stretching.
-
-Keep the camera mostly front-facing and handheld, occasionally tilting naturally toward the equipment before returning to her face.
-
-She becomes slightly sweaty and out of breath but stays cheerful. She laughs and says:
-
-“Okay… this is harder than I remembered.”
-
-She takes a quick drink of water, catches her breath, then gives the camera a satisfied smile and continues her workout.
-
-Include realistic sounds of footsteps, treadmill movement, weights clanking, machines, distant conversations, and gym room tone.
-
-52–60 sec — Returning home
-
-After finishing her workout, she leaves the gym and walks home. She looks pleasantly exhausted but happy.
-
-Cut naturally to her back at home, still holding the phone. She drops her gym bag down, takes a drink of water, relaxes on the couch or bed, and looks into the camera with a tired smile.
-
-She gives a small wave and says:
-
-“Workout done. I’m exhausted… but I’m glad I went.”
-
-She smiles, gives one final sleepy wave, and lowers the phone for a natural ending.
-
-Final requirements
-
-Keep the entire vlog fast, spontaneous, cozy, and realistic, with natural transitions between locations. The woman must remain visually consistent throughout: same facial identity, same hair, and realistic appearance. Her outfit changes only once, from the casual night suit to the gym outfit.
-
-All dialogue must be naturally spoken with visible lip movement. Use only diegetic audio—bedroom ambience, bathroom sounds, footsteps, street noise, gym sounds, water bottle sounds, and home ambience. No music, captions, subtitles, logos, watermarks, or cinematic effects.
-#Flovaai #Flovacpp
 ```
 
 </details>

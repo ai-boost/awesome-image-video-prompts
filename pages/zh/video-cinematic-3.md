@@ -1,6 +1,157 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 197 条 · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+[返回目录](../../README_zh.md) · 全部 201 条 · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+
+<a id="seedance-tsunami-rescue-quake-village"></a>
+### 女子穿过地震中摇晃的渔村民居
+
+<a href="https://x.com/Aqsahere_/status/2118187360525414673"><img src="../../previews/seedance-tsunami-rescue-quake-village.jpg" width="360"></a>
+
+用编号的分镜列表，逐段标注时间点，为30秒视频固定镜头顺序；连续性段落重复人物、服装、船只和地点，保证各镜头一致。手持纪实镜头加上明确的声音清单（警报、风声、引擎声），营造真实感，并禁止配乐和字幕。
+
+Seedance 2.5 · 文生视频 · 出处: [@Aqsahere_ on X](https://x.com/Aqsahere_/status/2118187360525414673) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`disaster`](tags.md#tag-disaster) [`rescue`](tags.md#tag-rescue) [`tsunami`](tags.md#tag-tsunami) [`handheld-camera`](tags.md#tag-handheld-camera)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+THE FINAL WAVE | A DESPERATE TSUNAMI RESCUE
+
+Create a 30-second ultra-realistic live-action cinematic disaster video set in a Japanese coastal fishing village. A massive tsunami approaches after a powerful earthquake. A brave young woman risks her life to rescue stranded people.
+
+CHARACTER & LOCATION:
+A young Japanese woman with dark hair in a ponytail, wearing a dark waterproof jacket, black trousers and rubber boots. Three adult fishermen, one small child and one elderly woman. Keep all characters, outfits, faces, rescue boat and village consistent.
+
+EXACT SCENE SEQUENCE:
+
+1. EARTHQUAKE (0–3s):
+The village shakes violently. Objects fall, houses rattle and villagers rush outside.
+
+2. TSUNAMI WARNING (3–5s):
+Emergency sirens sound. The girl looks towards the ocean as the water suddenly retreats from the harbor.
+
+3. FISHERMEN IN DANGER (5–8s):
+She spots three fishermen stranded near a damaged fishing boat, desperately waving for help.
+
+4. RESCUE BOAT (8–11s):
+She runs to a small motorboat, unties it and starts the engine.
+
+5. ROUGH SEA (11–15s):
+She navigates through violent waves, avoiding floating debris as water splashes over the boat.
+
+6. FISHERMEN RESCUE (15–19s):
+She reaches the damaged boat and helps all three fishermen climb safely aboard, catching one as he nearly slips.
+
+7. CHILD AND ELDERLY WOMAN (19–22s):
+She spots a frightened child and elderly woman trapped on a flooded rooftop and steers towards them.
+
+8. MASSIVE TSUNAMI (22–26s):
+A gigantic dark wave appears behind the harbor. The fishermen help bring the child and elderly woman aboard from a reachable flooded platform.
+
+9. ESCAPE (26–28s):
+The boat reaches elevated ground. She helps everyone climb to safety as floodwater crashes through the harbor.
+
+10. FINAL SHOT (28–30s):
+The rescued child holds her hand. She watches in shock as the massive wave engulfs the distant village.
+
+VISUAL STYLE:
+Ultra-photorealistic live-action disaster film, realistic tsunami physics, powerful water movement, natural handheld documentary camera, stormy daylight, wet clothing, emotional expressions and believable boat movement.
+
+Natural audio: earthquake rumbling, emergency sirens, wind, engine, shouting and crashing waves. No music, subtitles or voiceover.
+
+STRICT CONTINUITY:
+Same characters, outfits, boat and location throughout. Show every rescue physically, with logical movement between scenes. No teleportation, superhero powers, cartoon water or unrealistic CGI.
+
+The final video must feel like real disaster footage, full of tension, urgency and emotion.
+```
+
+</details>
+
+<a id="seedance-universe-to-humanity-documentary"></a>
+### 发光的宇宙爆发，粒子向外放射拖出光痕
+
+<a href="https://x.com/RuzainaMeer/status/2096837494000308685"><img src="../../previews/seedance-universe-to-humanity-documentary.jpg" width="360"></a>
+
+提示词把整段从宇宙到人类的历程写成一个连续镜头，用时间和尺度之间的转场串起各个阶段，结尾是从地球拉远到银河的镜头回拉。光照、HDR 和真实物理作为风格约束，排除项（无文字、无旁白、无霓虹）保持画面干净。
+
+Seedance 2.5 · 文生视频 · 出处: [@RuzainaMeer on X](https://x.com/RuzainaMeer/status/2096837494000308685) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`documentary`](tags.md#tag-documentary) [`cosmos`](tags.md#tag-cosmos) [`evolution`](tags.md#tag-evolution) [`long-take`](tags.md#tag-long-take)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second ultra-photorealistic cinematic documentary showing the evolution of the universe and life on Earth in one seamless journey.
+
+Begin with the Big Bang and the expansion of space, then show matter forming, the first stars, galaxies, supernovae, and the birth of the Solar System and Earth. Transition to volcanic early Earth, cooling oceans, primitive single-celled life, complex marine organisms, life moving onto land, prehistoric forests, dinosaurs, early mammals, primates, hominins, and finally modern Homo sapiens.
+
+End with a modern human looking toward the horizon as the camera rapidly pulls back from Earth to the Moon, Solar System, and Milky Way, connecting humanity to the universe.
+
+Use continuous cinematic camera movement, seamless transitions through time and scale, realistic physics, scientifically inspired environments, natural motion, detailed animal anatomy, realistic lighting, HDR, and premium documentary cinematography.
+
+16:9, ultra-realistic, photorealistic, emotionally powerful, scientifically grounded. No text, labels, narration, fantasy, cyberpunk, neon, or futuristic elements.
+```
+
+</details>
+
+<a id="seedance-upside-down-seesaw-water-ritual"></a>
+### 薄荷绿跷跷板上倒悬入水的女子
+
+<a href="https://x.com/Just_sharon7/status/2104544058471502330"><img src="../../previews/seedance-upside-down-seesaw-water-ritual.jpg" width="360"></a>
+
+单镜头连续拍摄加轻微手持晃动，画面始终锁定人物与水桶。跷跷板有节奏地起落带动重复入水，表情从惊讶到微笑再到镇定的变化，让画面保持优雅而超现实的基调。
+
+Seedance 2.5 · 文生视频 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2104544058471502330) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`performance-art`](tags.md#tag-performance-art) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`handheld-camera`](tags.md#tag-handheld-camera) [`water`](tags.md#tag-water)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A cinematic indoor performance-art / fashion editorial video, shot in a single continuous take inside a slightly worn historic room with cracked plaster walls, dark wood floors, a vintage wooden bed with rumpled beige linens, beige curtains over a tall window, and a soft abstract pink painting on the wall.
+
+A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick beams, metal bolts, industrial-craft aesthetic) spans the room. On the high end, a woman hangs completely upside-down, knees hooked over the beam, wearing a short beige-and-black horizontal-striped dress. She clutches a dripping beige robe or cloth against her body. Long dark curly hair hangs toward a matching mint-green metal barrel filled with water.
+
+An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
+
+Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
+```
+
+</details>
+
+<a id="seedance-vaccination-father-panic-clinic"></a>
+### 父亲在3D诊所陪婴儿打针时惊慌失措
+
+<a href="https://x.com/Zarnab_with_Ai/status/2111280639295275309"><img src="../../previews/seedance-vaccination-father-panic-clinic.jpg" width="360"></a>
+
+节拍按紧张、惊恐、打针、松一口气、婴儿大笑的顺序递进，让10秒内的喜剧节奏清晰可读。护士的平静与父亲夸张的反应形成对比，笑点由此产生。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2111280639295275309) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`pixar-style`](tags.md#tag-pixar-style) [`family-friendly`](tags.md#tag-family-friendly)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a high-quality, ultra-detailed 3D animated comedy video set inside a bright, modern pediatric clinic. A cute, chubby baby wearing a light green floral romper sits on her father's lap. The father is a heavyset man with messy brown hair, an orange T-shirt, and blue jeans. A blonde female nurse wearing a white uniform, surgical mask, and gloves prepares to give the baby a vaccination.
+
+As the nurse approaches with the syringe, the father becomes increasingly terrified, his eyes widening and his hair standing straight up in exaggerated cartoon fashion. The baby initially looks confused and nervous. When the nurse gives the injection, the father screams dramatically with his mouth wide open, tears streaming down his cheeks, while the baby watches him in surprise.
+
+The nurse calmly continues the procedure, showing a funny contrast between her professional attitude and the father's over-the-top reaction. Finally, the father realizes the injection is over, relaxes, and smiles with relief. The baby bursts into laughter at her father's ridiculous reaction.
+
+Visual Style: Premium 3D animated movie quality, Pixar-inspired character design, expressive facial animations, realistic skin shading, detailed clothing textures, cinematic lighting, soft shadows, vibrant colors, vertical 9:16 composition.
+
+Camera: Medium shot transitioning into close-ups of the father's terrified expressions, the baby's reactions, and the nurse's calm movements. Smooth camera motion and consistent character designs throughout.
+
+Duration: 10 seconds.
+
+Audio: Funny cartoon sound effects, exaggerated scream, subtle clinic ambience, and joyful baby laughter. No dialogue or subtitles.
+
+Important: Maintain consistent character appearances, natural body movements, accurate hand anatomy, and smooth facial expressions. Make the scene humorous, family-friendly, and visually engaging.
+```
+
+</details>
 
 <a id="seedance-vampire-romance-castle-teaser"></a>
 ### 三十秒哥特吸血鬼古堡爱情预告片

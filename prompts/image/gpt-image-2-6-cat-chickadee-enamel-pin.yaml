@@ -1,0 +1,35 @@
+id: gpt-image-2-6-cat-chickadee-enamel-pin
+title:
+  en: Cat and chickadee photo beside gold enamel pin
+  zh: 猫与山雀照片及金色珐琅徽章
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- enamel-pin
+- photo-to-art
+- split-view
+- winter
+source:
+  name: '@Ziha_ai on X'
+  url: https://x.com/Ziha_ai/status/2131052806853611969
+  credit: Ziha
+  likes: 150
+  captured: '2026-12-15'
+  posted: '2026-12-10'
+notes:
+  en: Exact pixel sizes for each half and a fixed label string make the split layout and text reproducible. Naming the gold outline, glossy enamel fills, and a macro shot on a cream backing card gives the pin a catalog look.
+  zh: 精确给出上下两段的像素尺寸和固定的标签文字，使分栏版式与文字可以复现。描述金色描边、光泽珐琅填色以及奶油色底卡上的微距拍摄，让徽章呈现商品目录的质感。
+prompt: |
+  create a vertical, split-view image (top and bottom) with dimensions of 1086 × 1448 pixels (a 3:4 aspect ratio), based on the photo I have uploaded. Both visuals should be combined into a single final image, positioned flush against each other vertically and extending fully across the width.
+
+  【Top Section | Original Photo】
+  Place the original photo in the upper 1086 × 707 pixel area. Retain the subject's original pose, orientation, proportions, colors, and identifying features. If the original photo is in a vertical format, please extend the background naturally to the sides; ensure the subject remains intact, avoiding any stretching, distortion, or the cropping of important details.
+
+  【Bottom Section | Enamel Pin】
+  In the lower 1086 × 741 pixel area, depict a collectible hard enamel pin based on the same subject. Maintain the subject's orientation, pose, and the relative positioning of key elements from the original photo, while simplifying the design into a cute, clean, flat-style illustration that allows for an immediate visual comparison with the top section.
+
+  Create a custom-shaped metal outline following the subject's contours, using slightly raised, polished gold lines to separate the color blocks. Select 4 to 5 dominant colors from the original photo, complemented by white, black, and gold. Fill each section with smooth, glossy enamel, ensuring soft highlights appear on the enameled surfaces and the metal edges. Incorporate one or two small details from the original photo as decorative elements—for instance, transforming snowflakes into gold dots, using engraved lines to depict leaf veins, or outlining ripples in water with fine gold wire.
+
+  【Display and Lighting】
+  Position the pin flat on a soft, cream-colored backing card. Place a small gold butterfly clutch nearby, with a portion of the metal pin post visible where the edge of the pin is slightly raised. Use a macro product photography style, featuring soft, diffused lighting and natural shadows. Ensure the pin, accessories, and backing card are fully captured within the frame, with an appropriate amount of negative space around the edges.  The text on the paper label must be written exactly as "LIMITED EDITION No. 07," preserving the capitalization, spaces, and periods. This line of text should be the only text in the image; do not include titles, watermarks, or "before-and-after" comparison labels.

@@ -1,6 +1,401 @@
 # Portraits
 
-[Back to the list](../../README.md) · All 300 entries · [1](image-portrait.md) · [2](image-portrait-2.md) · **3**
+[Back to the list](../../README.md) · All 306 entries · [1](image-portrait.md) · [2](image-portrait-2.md) · **3**
+
+<a id="nano-banana-snowy-street-umbrella-christmas"></a>
+### Woman under umbrella on snowy Christmas street
+
+<a href="https://x.com/dreamydigiarts/status/2115760563150053583"><img src="../../previews/nano-banana-snowy-street-umbrella-christmas.jpg" width="360"></a>
+
+Shallow depth of field keeps the subject sharp while city lights dissolve into soft bokeh circles. The cool blue shadow grade against warm streetlights and tree lights gives the high-contrast cinematic look, and the over-the-shoulder pose with direct eye contact anchors the portrait.
+
+Nano Banana 2 · Text-to-image · Source: [@dreamydigiarts on X](https://x.com/dreamydigiarts/status/2115760563150053583) · 24 likes on 2026-10-29
+
+[`christmas`](tags.md#tag-christmas) [`winter`](tags.md#tag-winter) [`portrait`](tags.md#tag-portrait) [`cinematic`](tags.md#tag-cinematic) [`bokeh`](tags.md#tag-bokeh)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+
+"subject_id": "fit_female_01",
+
+"biometrics": {
+
+"physique": "Athletic, voluptuous, slim waist, prominent glutes, visible back muscle",
+
+"skin": "Fair, natural texture, realistic pores",
+
+"hair": "Dark brown, messy high bun, wispy bangs"
+
+},
+
+"attire": {
+
+"top": "Black racerback sports bra",
+
+"bottom": "Tight black booty shorts, orange jack-o'-lantern & purple star pattern",
+
+"accessories": ["Gold ring", "Small earrings", "Gold iPhone with puffer case"]
+
+},
+
+"composition": {
+
+"shot_type": "Mirror selfie, medium shot (knees up), vertical 9:16",
+
+"pose": "Back to mirror, torso twisted left, head turned over shoulder",
+
+"focal_length": "26mm smartphone lens",
+
+"depth": "Deep focus, clear subject-background separation"
+
+},
+
+"environment": {
+
+"interior": "Modern apartment, living room background, white door frame",
+
+"exterior_view": "Floor-to-ceiling window, city skyline, blue sky",
+
+"lighting": {
+
+"primary": "Strong natural daylight from left",
+
+"effects": "Directional highlights, high-contrast side lighting"
+
+}
+
+},
+
+"style_profile": {
+
+"aesthetic": "Raw social media snapshot, influencer lifestyle",
+
+"quality": "8k photorealistic, digital sensor noise, no filters",
+
+"mood": "Confident, casual, sultry"
+
+},
+
+"control_params": {
+
+"dw_pose": "Weight 1.0 (lock spine/hips/limbs)",
+
+"zoe_depth": "Weight 0.8 (preserve glute volume/depth)"
+
+},
+
+"negatives": "airbrushed, plastic skin, flattened curves, anatomy normalization, slimmed torso, low-res"
+
+}
+```
+
+</details>
+
+<a id="gpt-image-2-6-santa-suit-reindeer-editorial"></a>
+### Woman in velvet Santa suit beside reindeer
+
+<a href="https://x.com/Goodmanprotocol/status/2127658354726346846"><img src="../../previews/gpt-image-2-6-santa-suit-reindeer-editorial.jpg" width="360"></a>
+
+A reference photo locks the person's identity, then the prompt fixes outfit, pose, props and studio in numbered sections so the same face can be placed in any holiday look. A low camera angle, full body framing and a red seamless backdrop with silver confetti keep the palette to one colour family.
+
+GPT Image 2.6 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2127658354726346846) · 23 likes on 2026-12-01
+
+[`christmas`](tags.md#tag-christmas) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`reindeer`](tags.md#tag-reindeer)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION
+
+Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.
+
+1. SUBJECT & IDENTITY PRESERVATION
+
+Use the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.
+
+2. CHRISTMAS OUTFIT & STYLING
+
+Dress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.
+
+3. POSE & EXPRESSION
+
+Position the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a powerful fashion-editorial attitude with natural body language.
+
+4. REINDEER COMPANION
+
+Place a majestic, photorealistic brown reindeer beside the subject, featuring detailed natural fur, impressive antlers, and a festive knitted scarf with traditional red, green, and white Christmas patterns.
+
+5. ENVIRONMENT & COMPOSITION
+
+Create a seamless crimson-red photography studio with a matching red floor and background. Add floating metallic silver confetti throughout the scene for a festive atmosphere. Use dramatic low-angle photography, full-body framing, and a slightly exaggerated foreground perspective.
+
+6. LIGHTING & PHOTOGRAPHY
+
+Professional cinematic studio lighting, soft frontal illumination, subtle rim lighting, realistic shadows, rich velvet textures, detailed fabric rendering, and natural skin tones. Capture the scene like a luxury international Christmas advertising campaign.
+
+7. FINAL VISUAL STYLE
+
+Ultra-photorealistic luxury fashion photography, modern Christmas streetwear editorial, bold cinematic composition, premium commercial photography, realistic anatomy, exceptional detail, sharp focus, and sophisticated festive styling.
+
+IMPORTANT: Use the uploaded photograph strictly as the identity reference. Preserve the person's recognizable appearance while recreating the entire outfit, pose, environment, and Christmas concept. No text, no logos, no watermark, no cartoon effects, or artificial CGI appearance.
+```
+
+</details>
+
+<a id="nano-banana-1960s-car-mirror-fashion-reflection"></a>
+### 1960s Fashion Portrait Reflected in Car Mirror
+
+<a href="https://x.com/mehvishs25/status/2107858748882690121"><img src="../../previews/nano-banana-1960s-car-mirror-fashion-reflection.jpg" width="360"></a>
+
+The whole scene is framed as a reflection in a curved chrome side mirror, with the camera position and walking pose spelled out so the reflection stays physically believable. A fixed four colour palette and 35mm film grain and scratch cues give an authentic aged editorial look, and the reference identity is locked with an explicit do not alter her face line.
+
+Nano Banana 2.1 · Edit · Source: [@mehvishs25 on X](https://x.com/mehvishs25/status/2107858748882690121) · 23 likes on 2026-10-28
+
+[`vintage`](tags.md#tag-vintage) [`fashion`](tags.md#tag-fashion) [`mirror-reflection`](tags.md#tag-mirror-reflection) [`film-grain`](tags.md#tag-film-grain) [`identity-preservation`](tags.md#tag-identity-preservation)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a hyper-realistic 1960s vintage editorial fashion photograph in a vertical 9:16 composition, featuring the girl from the reference image. Preserve her identity and appearance exactly as shown in the reference — including her facial structure, proportions, distinctive features, skin tone, hairstyle characteristics, and overall natural appearance. Do not alter or reinterpret her face.
+
+The scene is captured as a full-body fashion portrait reflected inside a small, oval chrome side mirror of a vintage car. The mirror has naturally curved, slightly distorted edges and realistic reflections. The camera is positioned close to the driver's window, angled toward the side mirror.
+
+Inside the mirror reflection, the girl is fully visible with generous background space. She is walking toward the rear of the car while slightly turning her head toward the mirror, creating a subtle candid moment. She has a calm, confident expression with a soft, understated smile.
+
+She wears a beautifully tailored powder-blue midi dress with a slim waist belt, paired with a burgundy silk scarf, elegant cat-eye sunglasses, a small ivory handbag, and classic white pointed heels. Her styling has an authentic polished 1960s fashion aesthetic.
+
+The environment is a retro Mediterranean-American street with a palm-lined road, pastel-colored storefronts, a vintage station wagon, and distant mountains. Bright golden morning sunlight creates warm, natural highlights and soft shadows across the scene.
+
+Use a refined color palette of powder blue, ivory, burgundy, and warm beige. The image should look like an authentic aged 35mm film photograph, with natural analog grain, subtle film imperfections, tiny scratches, realistic exposure, authentic skin texture, and physically accurate mirror reflections.
+
+The overall mood should feel chic, nostalgic, elegant, and slightly mysterious — like a genuine fashion editorial photograph captured in the 1960s rather than an AI-generated image. Photorealistic, cinematic, highly detailed, natural proportions, realistic fabric texture, authentic vintage photography aesthetics.
+```
+
+</details>
+
+<a id="nano-banana-blonde-creator-vanity-portrait"></a>
+### Blonde creator speaking to camera at bedroom vanity
+
+<a href="https://x.com/purrdoom/status/2115216612030865415"><img src="../../previews/nano-banana-blonde-creator-vanity-portrait.jpg" width="360"></a>
+
+The prompt describes the subject in layers: age, hair, makeup, skin flaws such as pores and a mole, jewelry and clothing, then a mood line. A separate setting and light block follows, with a negative line banning logos and text. The imperfection details and the soft front light give a believable phone-video look.
+
+Nano Banana 2.1 · Text-to-image · Source: [@purrdoom on X](https://x.com/purrdoom/status/2115216612030865415) · 22 likes on 2026-10-29
+
+[`creator-portrait`](tags.md#tag-creator-portrait) [`talking-head`](tags.md#tag-talking-head) [`skin-texture`](tags.md#tag-skin-texture) [`natural-light`](tags.md#tag-natural-light) [`realistic-person`](tags.md#tag-realistic-person)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A white woman, 34, a glamorous social media creator with the polished look of a pro athlete's wife. Very long, straight, sleek golden-blonde hair with a center part and slightly darker roots. A natural sun-kissed tan. Full glam makeup with a soft matte finish: voluminous lashes, sculpted arched brows, soft contour, satin peachy-nude overlined lips. Real skin texture: visible pores, faint lines under her eyes, a small mole on her left jaw. Small gold hoop earrings, a thin gold chain necklace, a large oval diamond engagement ring. A fitted ribbed heather-grey scoop-neck tank top. Confident, direct, a little urgent, like a friend about to tell you something you need to hear.
+
+She sits at a white vanity in her bedroom in the late afternoon. Behind her: a muted sage-grey wall, a dark doorway on the left edge of the frame, and a white ceiling at the top. Warm, soft natural light on her face from the front, with soft catchlights in her eyes. No makeup products in frame. No logos or readable text anywhere in frame.
+```
+
+</details>
+
+<a id="gpt-image-2-6-golden-sequin-glance-portrait"></a>
+### Golden sequin portrait looking back over shoulder
+
+<a href="https://x.com/mehvishs25/status/2127771926378742095"><img src="../../previews/gpt-image-2-6-golden-sequin-glance-portrait.jpg" width="360"></a>
+
+A identity-lock sentence that keeps facial structure and forbids reinterpreting the face, combined with a fixed layout that puts the face in the upper frame and the sequin outfit across the lower frame, keeps the result predictable. Warm backlight, lens flares and bokeh are named as separate lighting cues so the glow lands on the hair and shoulders.
+
+GPT Image 2.6 · Edit · Source: [@mehvishs25 on X](https://x.com/mehvishs25/status/2127771926378742095) · 21 likes on 2026-12-01
+
+[`portrait`](tags.md#tag-portrait) [`fashion`](tags.md#tag-fashion) [`golden-hour`](tags.md#tag-golden-hour)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a luxurious, high-fashion beauty editorial portrait of the same woman from the provided reference image. Preserve her exact facial identity, facial structure, eyes, nose, lips, skin tone, and natural proportions. Do not change or reinterpret her face.
+
+Give her a short, tousled dark espresso-brown bob with soft, wispy bangs falling naturally across her forehead and partially framing her eyes. Her expression is intense, mysterious, and effortlessly glamorous, with deep expressive eyes, softly smoked eye makeup, subtle eyeliner, luminous realistic skin, and glossy deep rose-red lips slightly parted.
+
+She wears an extravagant golden-bronze sequin outfit with a high neckline and long sleeves, densely covered in shimmering metallic embellishments. Her upper body faces slightly away from the camera while she looks back directly over her shoulder.
+
+A few wet-look strands of hair fall naturally across her face, creating a dramatic editorial effect. Frame the image as an intimate vertical close-up, with her face dominating the upper portion and the sparkling golden outfit filling the lower frame.
+
+Use dramatic warm golden backlighting, glowing highlights around her hair and shoulders, beautiful circular golden lens flares, and dreamy golden bokeh against a dark, softly blurred studio background.
+
+Photography style: Ultra-realistic luxury fashion magazine photography, cinematic golden-hour lighting, sophisticated retro glamour, shallow depth of field, rich warm tones, natural skin pores, realistic hair strands, intricate sequin reflections, professional editorial photography, exceptionally detailed face, sharp focus, 8K quality, vertical 9:16 composition.
+
+Negative prompt: Cartoon, anime, illustration, CGI, 3D render, doll-like face, artificial skin, plastic texture, excessive beauty filters, distorted facial features, altered identity, blurry face, unnatural eyes, extra limbs, text, logos, watermarks.
+```
+
+</details>
+
+<a id="gpt-image-2-6-cinematic-dressing-room-reach"></a>
+### Woman reaching toward camera in walk-in closet
+
+<a href="https://x.com/johnAGI168/status/2127799697054027825"><img src="../../previews/gpt-image-2-6-cinematic-dressing-room-reach.jpg" width="360"></a>
+
+Long paragraphs lock the wardrobe, hair, and pose, and each arm is assigned to a side of the frame so the reach does not flip. The camera block (50mm equivalent prime, wide aperture, film grain) plus an explicit no CGI, no plastic skin clause pushes the output toward a real cinema still.
+
+GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2127799697054027825) · 13 likes on 2026-12-01
+
+[`cinematic-still`](tags.md#tag-cinematic-still) [`warm-lighting`](tags.md#tag-warm-lighting) [`fashion`](tags.md#tag-fashion)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+An intimate, luminous thigh-up cinema still photograph captured at eye level inside a warmly glowing luxury walk-in dressing room, framing a breathtakingly beautiful young East Asian woman standing centered in soft golden vanity light, reaching one hand gracefully toward the camera in a captivating, dreamy invitation.
+
+She has a delicate, youthful oval-heart face with harmonious short midface proportions, softly rounded cheeks with a tender peachy-rose blush, a small dainty nose, soft plump rose-pink lips slightly parted, and large, bright, captivating almond-shaped lavender-violet eyes with vivid catchlights and a tiny dark beauty mark beneath the outer corner of her left eye. Her rich, silky deep indigo-violet hair shines softly under the warm overhead light, styled with airy wispy bangs, soft face-framing strands, and a thick loose braid resting forward over her shoulder on the left side of the frame, finished with a small antique gold hairpin clasp. On the left side of the frame her right arm hangs relaxed by her hip, while on the right side of the frame her left arm extends forward toward the lens, palm up with slender fingers gracefully curled.
+
+She wears a fitted powder-blue fine-gauge cashmere-ribbed cropped cardigan with long sleeves, a deep plunging V-neckline, and three antique brass buttons down the front, softly parted above her bare waist. On her hips sits a crisp pearl-ivory satin-twill pleated mini skirt with brass snap tabs at the waist and double side slits laced through brass eyelets with crisscrossed ivory ribbons and tiny brass tips.
+
+Behind her stretches a warm, richly atmospheric dark walnut walk-in closet with shallow depth separation — warm interior shelf lighting illuminating rows of white and black tailored shirts on wooden hangers, white storage boxes above, black leather boots on the lower left, a tufted deep emerald-teal velvet ottoman with a brass base on the lower right, and a soft woven rug underfoot. Warm golden-amber cove lighting from the ornate cream coffered ceiling wraps gently over her crown, shoulders, and hair strands, creating a luminous halo and rich warm contrast against the shadowy walnut wood.
+
+Captured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, rendering creamy optical bokeh across the softly glowing closet racks, delicate highlight halation, warm radiant subsurface scattering on her fair skin, fine natural pores and subtle peach fuzz catching the golden light, silky hair sheen, tactile cashmere and satin-twill weaves, and fine 35mm film grain. Real photographic frame captured on a real cinema camera, real human subject, real luxury wardrobe and warm interior atmosphere — no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy or dull skin.
+```
+
+</details>
+
+<a id="gpt-image-2-6-street-snap-woman-denim-jacket"></a>
+### Woman in cap and headphones on sunlit street
+
+<a href="https://x.com/johnAGI168/status/2118581030781382805"><img src="../../previews/gpt-image-2-6-street-snap-woman-denim-jacket.jpg" width="360"></a>
+
+A 35mm prime at f/2.2 with highlight halation and film grain sets the candid street-snap look. The explicit skin-pore and anti-CGI clauses keep the skin and heavy denim weave natural instead of waxy.
+
+GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2118581030781382805) · 13 likes on 2026-11-06
+
+[`street-style`](tags.md#tag-street-style) [`film-photography`](tags.md#tag-film-photography) [`fashion`](tags.md#tag-fashion) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A cinematic 35mm street-snap photograph captured at eye level — a three-quarter medium portrait of a cool, stylish young East Asian woman on a sunlit urban sidewalk, turning in profile toward camera-left.
+
+She possesses top-tier model beauty with sharp facial features, defined cheekbones, amber-tinted eyes, and dark hair falling from beneath a clean white baseball cap as her right hand lifts the brim. She wears retro green metallic over-ear wired headphones, a silver dog-tag necklace, and a fitted white cropped tank top displaying athletic toned abs. An oversized light-wash blue denim trucker jacket drapes loosely off her shoulders, paired with low-rise baggy jeans and a black belt, her left hand casually tucked into her pocket.
+
+The setting is a vibrant metropolitan avenue in bright daylight. Natural afternoon sun creates soft rim lighting along her hair strands and denim fabric, with the bustling street and modern architecture softly blurred into natural depth of field behind her.
+
+Shot on a 35mm prime lens at f/2.2 with gentle highlight halation and fine organic film grain in an M1 street narrative register. Real human skin with visible fine pores, subtle natural warmth, and authentic heavy cotton denim weave — strictly no CGI, no 3D render, no plastic skin, no artificial smoothing, no waxy AI look.
+```
+
+</details>
+
+<a id="gpt-image-2-6-aerith-prism-greenhouse"></a>
+### Realistic Aerith behind prism glass in greenhouse
+
+<a href="https://x.com/DeepBlueX0/status/2132785549182464511"><img src="../../previews/gpt-image-2-6-aerith-prism-greenhouse.jpg" width="360"></a>
+
+A prism and cut-glass foreground refracts the greenhouse into rainbow streaks around the subject. Changing focal length during exposure stretches the light radially along the optical centre, and a soft flash at the end freezes the face and outfit sharp.
+
+GPT Image 2.6 · Text-to-image · Source: [@DeepBlueX0 on X](https://x.com/DeepBlueX0/status/2132785549182464511) · 8 likes on 2026-12-15
+
+[`prism-photography`](tags.md#tag-prism-photography) [`zoom-burst`](tags.md#tag-zoom-burst) [`anime-to-real`](tags.md#tag-anime-to-real) [`optical-abstraction`](tags.md#tag-optical-abstraction)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+真人化動漫遊戲女角色 × Zoom Burst 變焦爆炸攝影 × Prism Photography 稜鏡攝影 × Optical Abstraction 光學抽象藝術。
+
+每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。
+
+透過鏡頭前的透明稜鏡與切面玻璃拍攝人物，使周圍景物產生具有晶體結構的折射、色散與局部影像重疊。
+
+曝光期間改變鏡頭焦距，使折射後的環境影像沿光學中心舒展為具有幾何美感的放射狀光帶。曝光結束前以柔和閃光凝固人物，保留主體面容與衣裝的清晰質感。
+
+依據角色特點設計光譜色彩、折射形態與空間構圖，使人物彷彿存在於一個正在解構的光學世界。
+
+克制的虹彩，通透的晶體質感，精妙的虛實關係，具有當代藝術攝影美感的抽象構圖。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=9
+```
+
+</details>
+
+<a id="gpt-image-2-6-japanese-woman-turn-wink-gif"></a>
+### Woman in floral dress turns on a street
+
+<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-japanese-woman-turn-wink-gif.gif" width="360"></a>
+
+Naming the GIF format and giving a two-step action in order, turning and then winking at the camera, gives the model a clear motion arc in one short clip. The wink is hard to see in the output, so the turn carries most of the motion.
+
+GPT Image 2.6 · Text-to-image · Source: [@koe_ai414 on X](https://x.com/koe_ai414/status/2118153765094351279) · 6 likes on 2026-11-05
+
+[`gif`](tags.md#tag-gif) [`animation`](tags.md#tag-animation) [`portrait`](tags.md#tag-portrait) [`street`](tags.md#tag-street) [`motion`](tags.md#tag-motion)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+日本人女性がくるっとターンして、カメラに向かってウィンクするGIF
+```
+
+</details>
+
+<a id="gpt-image-2-6-novel-character-gif"></a>
+### Woman in grey shirt in a sunlit courtyard
+
+<a href="https://x.com/MrGafish/status/2118147815008518564"><img src="../../previews/gpt-image-2-6-novel-character-gif.gif" width="360"></a>
+
+The prompt quotes a novel's character description, giving concrete traits (fair skin, long hair, light makeup, a cool confident gaze, rolled sleeves, jeans and sneakers) instead of a generic portrait request. Opening with the GIF framing tells the model to animate one scene from the text.
+
+GPT Image 2.6 · Text-to-image · Source: [@MrGafish on X](https://x.com/MrGafish/status/2118147815008518564) · 4 likes on 2026-11-05
+
+[`animated-gif`](tags.md#tag-animated-gif) [`novel`](tags.md#tag-novel) [`character`](tags.md#tag-character) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+创建一个 GIF，内容是下面小说中的人物片断
+```
+
+</details>
+
+<a id="gpt-image-2-6-couple-face-to-face-hand-on-cheek"></a>
+### Couple face to face with hand on cheek
+
+<a href="https://x.com/johnAGI168/status/2120506337821917644"><img src="../../previews/gpt-image-2-6-couple-face-to-face-hand-on-cheek.jpg" width="360"></a>
+
+The prompt fixes each person's profile direction and outfit details, so the pose and wardrobe read clearly in the frame. The 50mm f/1.8 lens and fine film grain set the cinematic register, and the closing no CGI and no plastic skin line steers away from oversmoothed AI faces.
+
+GPT Image 2.6 · Text-to-image · Source: [@johnAGI168 on X](https://x.com/johnAGI168/status/2120506337821917644) · 3 likes on 2026-11-11
+
+[`k-drama`](tags.md#tag-k-drama) [`cinematic`](tags.md#tag-cinematic) [`film-grain`](tags.md#tag-film-grain) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A cinematic vertical 3:4 romantic drama still photograph captured at eye level — a tight, emotional face-to-face side-profile close-up of a gorgeous young East Asian woman and an exceptionally handsome young East Asian man facing each other closely in a dimly lit room.
+
+On the left in right-facing profile, the woman possesses elite K-drama lead beauty with sleek dark brown hair tucked behind her ear, delicate features, slightly furrowed brows, and softly parted lips filled with tender concern. Dressed in a light cream-beige long-sleeve cardigan over a pastel floral top with a delicate silver heart necklace, she gently lifts her hand to cup the side of the man's cheek near his ear. On the right in left-facing profile, the strikingly handsome man features soft chestnut middle-parted hair with wispy fringe strands over his brow, a clean jawline, and vulnerable, intense eyes gazing back into hers, wearing a minimalist black crewneck t-shirt.
+
+The setting is a softly out-of-focus dark charcoal interior speckled with faint, luminous dust motes. Soft rim lighting gently illuminates the edges of their hair and facial profiles while casting deep, moody shadows behind them, evoking a bittersweet, heartfelt cinematic tension.
+
+Captured on a 50mm cinema prime at f/1.8 with shallow depth of field, delicate highlight bloom, and fine 35mm film grain in an M1 narrative drama register. Authentic human skin with fine pores, natural biological warmth, and tangible fabric folds — cinematic frame, strictly no CGI, no 3D render, no plastic skin, no artificial smoothing.
+```
+
+</details>
+
+<a id="gpt-image-2-6-lavender-garden-portrait"></a>
+### Lavender-dressed woman smiling in a garden
+
+<a href="https://x.com/PromptUniverse7/status/2127773728037900658"><img src="../../previews/gpt-image-2-6-lavender-garden-portrait.jpg" width="360"></a>
+
+Anchors the face to an uploaded reference photo, then sets the scene and camera (garden backdrop, 85mm lens, soft daylight, shallow depth of field) so the look changes while the person's features stay the same.
+
+GPT Image 2.6 · Edit · Source: [@PromptUniverse7 on X](https://x.com/PromptUniverse7/status/2127773728037900658) · 3 likes on 2026-12-01
+
+[`portrait`](tags.md#tag-portrait) [`reference-image`](tags.md#tag-reference-image) [`natural-light`](tags.md#tag-natural-light) [`bokeh`](tags.md#tag-bokeh)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Background: Beautiful outdoor garden with soft green foliage, pink flowers, and creamy blurred background.
+Photography: Professional DSLR portrait, soft natural daylight, cinematic depth of field, realistic skin texture, dreamy aesthetic, 85mm lens, high detail, 4K quality.
+```
+
+</details>
 
 <a id="gpt-image-2-6-kneeling-lace-camisole-backlight"></a>
 ### Kneeling woman in lace camisole by backlit window

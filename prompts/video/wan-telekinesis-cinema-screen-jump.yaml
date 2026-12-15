@@ -1,0 +1,76 @@
+id: wan-telekinesis-cinema-screen-jump
+title:
+  en: Man floats from cinema seat into movie screen
+  zh: 男子从影院座位飘入银幕
+model: Wan 3.0
+mode: image-to-video
+category: scifi-fantasy
+tags:
+- telekinesis
+- comedy
+- cinema
+- supernatural
+source:
+  name: '@iam_mian7 on X'
+  url: https://x.com/iam_mian7/status/2111024524313706753
+  credit: Ai Arainz
+  likes: 223
+  captured: '2026-12-15'
+  posted: '2026-10-16'
+video: https://x.com/iam_mian7/status/2111024524313706753
+notes:
+  en: Timed beats from 0 to 30 seconds with a shot list and matching travel direction across cuts keep the sequence easy to follow. The lift is written as one continuous physical motion, and the explicit audio list adds the supernatural hum and rushing sound.
+  zh: 按 0 到 30 秒的时间段列出分镜，并保持跨镜头的运动方向一致，让整段读起来清楚。把飘起的动作写成一个连贯的身体运动，音效清单则补足超自然的嗡鸣与破风声。
+prompt: |
+  Generate a 30-second photorealistic supernatural comedy in 16:9landscape format, beginning from the supplied opening frame.
+
+  0–4 SECONDS — THE DISTURBANCE:
+  Continue directly from the opening frame. Dax shifts his sneakers on Lena’s seat back, causing a small jolt. Lena closes her eyes briefly, then opens them with restrained irritation.
+  Evan notices the shoes and turns slightly toward Dax. Keep the popcorn bucket upright on his lap.
+
+  4–8 SECONDS — THE WARNING:
+  Cut to a side three-quarter view showing the two rows. Evan turns back and quietly says, “Feet down.”
+  Dax responds with a dismissive half-smile and keeps his shoes in place.
+  Lena remains still, then slowly directs her attention toward him.
+
+  8–12 SECONDS — THE LIFT:
+  Cut to Lena’s face. Her irises develop a faint violet tint. She raises one hand beside her shoulder and turns her palm upward.
+
+  Cut wider. Dax’s shoes lift away from the seat back as his knees bend naturally. His torso rises from his chair, followed by his hips and legs, forming one continuous, physically coherent movement.
+  He looks down in surprise as he floats just above his seat. Nearby patrons glance upward.
+
+  12–17 SECONDS — THE LAUNCH:
+  Cut to a reverse wide shot from behind the audience, establishing the large cinema screen ahead. It shows a dusty, damaged city street with distant zombie-like figures.
+
+  Dax rises clear of the seat backs and turns to face the screen. Lena makes one sudden forward pushing gesture.
+  He accelerates straight toward the screen above the center aisle, without striking any patrons. His arms reach forward instinctively while his jacket and hair trail behind him.
+
+  Follow his movement with a controlled tracking shot. Keep the trajectory continuous and clearly directed toward the screen. Normal speed throughout.
+
+  17–20 SECONDS — THROUGH THE SCREEN:
+  Dax reaches the center of the screen. The projected surface ripples inward like a luminous membrane as he passes through it: head and shoulders, torso, then legs and sneakers.
+
+  The screen closes behind him. Cut on the same forward movement into the movie world.
+  He lands on his palms and knees on the dusty street, absorbs the movement with bent elbows, and immediately begins pushing himself upright.
+
+  20–25 SECONDS — INSIDE THE MOVIE:
+  Use a low medium-wide shot. Dax stands, looks behind him, and sees three zombie-like figures approaching. They have dusty torn clothing, pale faces, and stiff movements without graphic wounds.
+
+  He turns and runs down the street, glancing back in comic panic.
+  Briefly show the cinema screen from the audience’s perspective: Dax is now visibly running inside the projected film. This confirms where he has gone.
+
+  25–30 SECONDS — THE PAYOFF:
+  Return to Lena and Evan in their original seats. Lena’s eyes are dark brown again.
+  Evan looks at her with astonishment, then gently offers the popcorn bucket.
+
+  Lena takes one small pinch of popcorn with her right hand, raises it to her mouth, places it inside, withdraws her fingers, and chews naturally. The popcorn disappears only after entering her mouth.
+
+  She looks forward with a faint satisfied smile. Evan lets out a small amused breath. Hold their quiet two-shot as light from the movie flickers across their faces.
+
+  PHOTOGRAPHY:
+  Realistic cinema lighting, deep-red seats, cool screen illumination, natural skin texture, and readable facial expressions. Inside the movie, use dusty daylight, desaturated architecture, and grounded shadows.
+
+  Use clear close-ups, side coverage, and establishing wides. Match action and travel direction across cuts. Keep the supernatural event fast and decisive.
+
+  AUDIO:
+  Natural theater ambience, seat movement, Evan’s brief warning, a subtle supernatural hum, a sharp rushing sound during the launch, movie-world footsteps, and a quiet popcorn crunch at the end.

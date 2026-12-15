@@ -1,0 +1,49 @@
+id: seedance-girl-waves-goodbye-baby-brother
+title:
+  en: Girl waves goodbye to baby brother at doorway
+  zh: 女孩在门口向弟弟挥手告别
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- 3d-animation
+- family
+- baby
+- storytelling
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2129407213706097114
+  credit: Zarnab_with_Ai
+  captured: '2026-12-15'
+  posted: '2026-12-06'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2129407213706097114
+notes:
+  en: Eight numbered scene beats, each with a single action, keep the sequence readable for the model. Repeating the exact hair, bow, uniform and onesie details in every scene holds the characters consistent across cuts.
+  zh: 用编号分成八个场景，每个场景只写一个动作，模型更容易按顺序生成。每个场景都重复头发、发饰、校服和连体衣的细节，让角色在镜头切换后保持一致。
+prompt: |
+  Create a beautiful, ultra-realistic 3D animated cinematic video in a warm, cozy family living room.
+
+  A cute little girl with big expressive eyes, brown hair tied in a high bun with a red bow, wearing a red-and-blue checkered school uniform and a small red backpack, is playing with her adorable baby brother.
+
+  The baby has soft curly brown hair, big sparkling eyes, chubby cheeks, and wears a cream-colored onesie with tiny teddy bear prints.
+
+  Scene 1: The little girl happily waves goodbye to her baby brother while standing on a colorful puzzle play mat. Their mother sits nearby, smiling warmly.
+
+  Scene 2: The little girl turns around and walks toward the open doorway with her little red backpack. The baby watches her leave with curious eyes.
+
+  Scene 3: The baby starts crawling across the colorful floor mat toward the doorway, trying to follow his big sister. His mother notices him and looks surprised.
+
+  Scene 4: Show an emotional close-up of the baby with big teary eyes and trembling lips, looking sad because his sister has left.
+
+  Scene 5: The mother gently picks up the baby and comforts him with a loving smile.
+
+  Scene 6: The mother brings colorful toys and a small ball to cheer him up. The baby slowly becomes happy again.
+
+  Scene 7: The baby smiles, giggles, and crawls happily on the play mat while his mother watches lovingly.
+
+  Scene 8: The little girl returns home, sees her baby brother, runs toward him, and gives him a warm, adorable hug. Both children smile happily while their mother watches them with love.
+
+  Visual Style: Premium Pixar-inspired 3D animation, adorable character design, highly detailed facial expressions, realistic baby movements, soft natural sunlight, warm cinematic lighting, beautiful cozy home interior, smooth camera movements, emotional storytelling, expressive eyes, realistic fabric textures, depth of field, 4K quality.
+
+  Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the video.

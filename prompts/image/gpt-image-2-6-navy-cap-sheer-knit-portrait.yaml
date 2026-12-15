@@ -1,0 +1,31 @@
+id: gpt-image-2-6-navy-cap-sheer-knit-portrait
+title:
+  en: Woman in sheer knit top and navy cap
+  zh: 身穿透视针织上衣和藏青棒球帽的女子
+model: GPT Image 2.6
+mode: text-to-image
+category: portrait
+tags:
+- portrait
+- indoor
+- film-look
+source:
+  name: '@johnAGI168 on X'
+  url: https://x.com/johnAGI168/status/2132807176695509460
+  credit: John
+  likes: 33
+  captured: '2026-12-15'
+  posted: '2026-12-15'
+notes:
+  en: The prompt fixes the scene with specific objects (a floor lamp, a wall cross, a sectional sofa, plush toys, a patterned rug) so each lands where the text places it. Film wording (35mm, tungsten negative, fine grain) plus an explicit no CGI and no plastic skin clause keeps skin and fabric detail realistic.
+  zh: 提示词用落地灯、墙上的十字架、转角沙发、毛绒玩具和花纹地毯等具体物件固定场景，让每个物体都落在文字指定的位置。胶片术语（35mm、钨丝灯色负片、细颗粒）加上明确的禁止CGI和塑料皮肤要求，让皮肤与织物质感保持真实。
+prompt: |
+  A crisp, candid nighttime indoor still photograph captured in a cozy modern apartment living room — a slightly low-angle vertical medium-three-quarter composition of an East Asian woman standing centered in the room facing straight toward camera, framed from mid-thigh to the off-white ceiling fixture above her head, completely sharp and still with an effortless, flattering real-life presence.
+
+  The East Asian woman has a slender toned waist, full bust, and naturally curvy silhouette, with a delicate dark black-ink botanical tattoo curving along her right ribcage and side waist. Wearing shoulder-length straight silky jet-black hair framing both sides of her face, she looks directly into the camera with refined East Asian features — fair velvety matte skin with soft cool-pink blush across her cheeks, defined dark almond eyes with delicate lashes and a subtle glint at the inner corners, a slender straight nose, and full natural rose-tinted lips softly parted in a confident, subtly playful expression. On her head sits a slightly worn dark navy baseball cap featuring ornate metallic silver gothic-style script embroidery across the front crown. She wears an ultra-cropped, sheer taupe-grey open-knit mesh long-sleeve top slipping naturally off her right shoulder to show her collarbone, with softly ruched flared cuffs and an asymmetrical high hem exposing her bare midriff, while a soft pastel-pink and white fitted bralette reads subtly through the translucent knit. Below, she wears low-rise cozy cream-white plush fleece lounge pants patterned with tiny muted multicolor speckles, tied at her left hip with a pale satin ribbon bow and trailing drawstrings. Standing relaxed and poised, both elbows bend lightly outward with her forearms raised to the sides and her slender hands turned palms-up in a breezy, playful shrug-like gesture.
+
+  Behind her stretches a dimly lit, intimate apartment living room at night. A glowing warm amber-yellow globe floor lamp tucked behind the left side of the room casts a rich golden halo across the off-white paneled wall and wraps a cozy warm rim around her hair and right shoulder, while a small dark cross hangs high on the wall behind her right shoulder. A low modern charcoal-grey fabric L-shaped sectional sofa spans the lower background, accented with a few plush cushions, a reddish-pink teddy bear plush, and a small orange plush resting near the right corner. Above her hangs a square brushed-chrome flush-mount ceiling fixture with recessed glass accents switched off in the ambient glow, a slim mirror frame edge sits at far camera-right, and a dark charcoal rug with ornate cream scroll patterns covers the floor beneath her.
+
+  Clean, soft, flattering neutral-warm frontal room light illuminates her face, eyes, cap embroidery, sheer knit weave, midriff tattoo, and dotted fleece pants evenly and clearly, balancing naturally against the deeper amber glow of the background floor lamp with gentle anatomical shadow falloff along her jawline, collarbones, and waist.
+
+  Captured cleanly on a real full-frame cinema camera with a fast 35mm-equivalent prime lens at a crisp shutter speed — completely sharp and frozen across her face, eyes, hands, and fabric with gentle natural background falloff, wide-latitude dynamic range, subtle warm-amber indoor tungsten color-negative film rendition, fine organic 35mm grain across skin, knitwear, and walls, lifted open shadows, and soft highlight roll-off around the glowing floor lamp, in an M1 cinematic narrative register. Fine, flattering, even matte skin texture with subtle natural pores, faint peach fuzz at the jawline, warm subsurface scattering, strand-by-strand hair, and crisp tactile knit and plush fabric detail. Real photographic frame captured on a real camera in a real apartment — tack-sharp, zero motion blur, zero shutter smear, no CGI, no plastic skin, no waxy AI smoothness, no digital oversharpening.

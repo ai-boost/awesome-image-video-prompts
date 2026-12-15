@@ -1,6 +1,6 @@
 # 特效与变身转场
 
-[返回目录](../../README_zh.md) · 全部 103 条 · **1** · [2](video-vfx-2.md)
+[返回目录](../../README_zh.md) · 全部 104 条 · **1** · [2](video-vfx-2.md)
 
 <a id="veo-giant-girl-shibuya-crossing"></a>
 ### 巨型女孩跪在东京街口俯身触碰出租车
@@ -2806,6 +2806,49 @@ Photorealistic, ultra-detailed fluid and object physics, perfect volume and surf
 
 </details>
 
+<a id="seedance-giant-woman-park-workers-cleanup"></a>
+### 巨人女子躺在草地上 工人清洗她的脸
+
+<a href="https://x.com/devgetsit/status/2131404233379353037"><img src="../../previews/seedance-giant-woman-park-workers-cleanup.jpg" width="360"></a>
+
+用带时间轴的分镜和硬切来组织结构，再用真实纪录片手机拍摄、非CGI等锚定词强化写实感。巨大感来自把小小的工人放在巨人肩膀和睫毛旁边取景，嘴唇闭合和面部持续表情的约束则让各镜头里的人物保持一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@devgetsit on X](https://x.com/devgetsit/status/2131404233379353037) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`giantess`](tags.md#tag-giantess) [`scale-illusion`](tags.md#tag-scale-illusion) [`handheld`](tags.md#tag-handheld) [`documentary-style`](tags.md#tag-documentary-style)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Horizontal 16:9 video, 20 seconds, a series of handheld close-up shots with hard cuts, filmed on a bright sunny day in a city park. Real documentary phone footage: slight shake, natural sunlight, real shadows, slight video compression, everything sharp, photorealistic, like real footage, not CGI, not a 3D render, not cartoon, not stylized, no music, only real sound: water hissing from hoses, foam spraying, squeaky brushes, workers shouting, birds.
+
+The scene: a giant woman, a real living giantess as tall as a ten-story building, lies flat on her back on the huge green grass lawn of the park, relaxed, her whole body stretched out on the grass, her head resting on the grass, turned slightly to one side: her left cheek lies on the muddy wet grass and is hidden from view, her right cheek and her face point up at the sky. She wears a simple light summer tank top and denim shorts, barefoot. Her head alone is as big as a house. She is a gorgeous woman with hugely overfilled, giant, plump rosy-red lips, three times the size of normal lips, the most striking thing on her face, long lashes, light glam makeup, long hair spread out on the grass. Her mouth is sealed shut the entire video: her lips are pressed tightly together with no gap, her teeth are never visible, not even for a moment.
+
+Her face is fully alive in every single shot, never frozen for even a second: she blinks, her eyes move and follow the workers, her eyebrows move, her nostrils flare, her cheeks twitch, and she reacts to every touch instantly with a new facial expression.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not smooth: visible pores, fine lines, fine vertical lip creases, soft peach fuzz on her cheeks, slightly uneven natural skin tone, real water droplets beading and running down her skin. The soft skin dents under the workers' boots and tools and springs back.
+
+The same giant woman with the same face in every shot. The workers: three real adult men over 25 with normal human proportions, in crinkled yellow raincoats and rubber boots, real people, not toy figurines. Three clearly different men: a tall bald guy with a black beard, a short stocky redhead, a skinny guy in a backwards cap. They use ladders, hoses, a foam cannon, push brooms, mops, a pressure washer and a window squeegee. The foam is light pink car wash suds, airy bubbles that pop and run off with the water.
+
+Shot 1 (0-2.5s), low handheld shot from the grass right behind the running workers: the three tiny workers in yellow raincoats sprint along her giant bare shoulder and the strap of her tank top toward her face, dragging hoses and carrying ladders and a foam cannon, like a rescue crew rushing to help. Her shoulder in the foreground, her neck rising from it, her giant face above seen from the side; next to her the workers are no bigger than her eyelashes. Her eye turns toward them and she raises one eyebrow suspiciously, lips pressed closed.
+
+Shot 2 (2.5-5s), over the shoulder of a worker, close-up of her forehead: the foam cannon covers her forehead in suds. She frowns, her eyebrows pull together, her forehead wrinkles into folds and the worker standing on it sways on the wrinkles. She rolls her eyes.
+
+Shot 3 (5-7.5s), extreme macro close-up of one eye: a push broom sweeps through her long lashes. Her eye blinks fast and gets watery, her pupil darts after the broom, her lashes flap and push the worker back.
+
+Shot 4 (7.5-10s), three-quarter side close-up of her nose: a pressure washer jet hits the tip of her nose. She wrinkles her nose, her nostrils flare, her whole face scrunches up like she is about to sneeze; instead she blows out hard through her nose and the worker's cap flies off.
+
+Shot 5 (10-12s), side profile close-up of her lips: two workers scrub her lips with mops, the lip skin dents under the mops. Her lips twitch and the corners curl down in annoyance, her lips stay pressed flat together, never puckered; her eyes glance down at the workers.
+
+Shot 6 (12-14.5s), close-up of her right cheek and eye: a worker drags a squeegee down her wet right cheek. It tickles: her eye squints with a held-back laugh, her cheek lifts into a smile while her lips stay pressed shut, and the worker slides down her rising cheek.
+
+Shot 7 (14.5-20s), medium shot from above of her whole face: her face is clean and glistening, the workers next to her head high-five, proud. Then she slowly turns her head the other way, and the left side of her face that was lying on the ground comes into view: her left cheek, temple and jaw are covered in thick brown mud, dirt and stuck blades of grass, while her lips stay clean. The workers freeze and drop their mops. She looks straight into the camera and flutters her lashes innocently.
+
+Realistic physics: real water, real mud, real body weight, people slip and fall naturally. Never gross: no spitting, no drool, no snot, her mouth never opens, nobody goes into her mouth or nostrils.
+```
+
+</details>
+
 <a id="seedance-giant-woman-pool-comedy"></a>
 ### 巨人女子泳池中，小个子男人爬上梯子
 
@@ -4301,44 +4344,6 @@ Seedance 2.5 · 文生视频 · 出处: [@Zyrellix on X](https://x.com/Zyrellix/
 
 ```text
 A stylish young woman wearing a bright green bomber jacket, a colorful striped crop top, cargo pants, and pink sneakers walking on an open-air train station platform in Tokyo, Japan. Low-angle medium tracking shot following her as she walks towards the camera. She snaps her fingers, and with each snap, the environment and visual style instantly transform: first into a vibrant anime fantasy sky with clouds and a rainbow sunset, then into a black-and-white manga sketch art style with colored accents, and finally back to realistic live-action. She then laughs and covers her mouth with her hand. Cinematic lighting, smooth motion transitions, 8k resolution, photorealistic detail.
-```
-
-</details>
-
-<a id="seedance-tokyo-skyline-confetti-motion-graphics"></a>
-### 雨落几何图形拼成东京天际线
-
-<a href="https://x.com/noorwithwifi/status/2091194579689394463"><img src="../../previews/seedance-tokyo-skyline-confetti-motion-graphics.jpg" width="360"></a>
-
-提示词按时间顺序写出场景：先下雨，再拼成天际线，散开后围绕晴空塔重组，最后落成一排圆点。明确指定五种颜色和结束画面，让动效有可预期的收尾。
-
-Seedance 2.5 · 文生视频 · 出处: [@noorwithwifi on X](https://x.com/noorwithwifi/status/2091194579689394463)
-
-[`motion-graphics`](tags.md#tag-motion-graphics) [`3d-animation`](tags.md#tag-3d-animation) [`tokyo`](tags.md#tag-tokyo) [`abstract`](tags.md#tag-abstract)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a vibrant 3D motion graphics animation where colorful spheres, bars, and cylinders rain onto a neutral background and assemble into a stylized Tokyo skyline with Tokyo Tower, pagodas, and floating orbs. The cityscape scatters into geometric confetti, then rapidly reforms around Tokyo Skytree before dissolving again into five color groups red, dark blue, pink, teal, and yellow that settle into a clean row of flat circles. Smooth transitions, dynamic motion, polished 3D lighting, and a modern minimalist aesthetic.
-```
-
-</details>
-
-<a id="seedance-watercolor-chinese-girl-timelapse"></a>
-### 手绘延时中国风水彩少女插画
-
-<a href="https://x.com/leo_xiaolei/status/2100043047857729721"><img src="../../previews/seedance-watercolor-chinese-girl-timelapse.jpg" width="360"></a>
-
-按秒分段，依次完成轮廓、黑线分格、散点上色和最后金色点亮，让模型有清晰的时序。俯视镜头只拍双手，并以参考图锁定最终构图，画面更稳定。
-
-Seedance 2.5 · 参考生视频 · 出处: [@leo_xiaolei on X](https://x.com/leo_xiaolei/status/2100043047857729721)
-
-[`watercolor`](tags.md#tag-watercolor) [`timelapse`](tags.md#tag-timelapse) [`hand-drawn`](tags.md#tag-hand-drawn) [`illustration`](tags.md#tag-illustration)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-俯视镜头对准桌面上的一本白色水彩画册，纸张起初完全空白，侧上方照射着柔和自然光，桌面摆放铅笔、黑色代针笔、细水彩笔与调色盘。画面中仅出现一双女性纤细的手，无人脸出现。 前 2 秒，女性右手拿起铅笔以高节奏缩时画出轮廓：中央是粉红长发的国风少女，右手比出 V 字手势，左手持一把小团扇，身穿白色交领上衣搭配粉红马面裙，发间佩戴花簪，头顶有带缠枝莲纹的圆形彩窗光环；左侧描出中式牌楼轮廓，右侧勾出青瓦水榭与锦鲤池塘，远方浮现云雾缭绕的连绵青山，左右上角同步画出两朵如意形祥云，外围以中式圆拱花窗边框与海棠枝条环绕。 第 3 秒，手持黑色代针笔快速描绘，将所有轮廓收整成如彩色玻璃镶嵌般粗黑利落的分格线条，线条分割出头发、交领上衣、马面裙、团扇、光环、牌楼、水榭、池塘、远山、祥云与外框花朵等独立色块区域。 第 4 至 7 秒进入上色阶段，女性右手握着水彩笔进行跳跃式、不连续、多区域同时推进的分散上色：笔尖先落在中央少女的粉红头发涂抹渐层色块，随即跳至右上角祥云点上淡黄色；接着笔尖跳转到左侧牌楼刷上朱红，再跳至右下角池塘涂上湛蓝水色与橘白锦鲤；随后又跳回腰间系带染上金黄，跳至左上角祥云补色，再分散跳去外框海棠点上粉白，最后随机补上远山的灰蓝与天空的紫粉色洗色。整体上色过程刻意呈现东一块、西一块、无固定顺序的散点推进节奏，色彩在黑色分格线内自然晕染重叠。 最后 1 秒，女性的手在光环与花簪细节处点上金色亮部收尾，水彩笔放下并移出画面，镜头缓慢拉远，完整展示画册上精致完成、色彩斑斓、带有浓烈手绘温度的国风少女花窗玻璃水彩插画。人物位置、景物分布与画面层次参照参考图片，服饰、建筑、山景和装饰均以以上中国元素描述为准。
 ```
 
 </details>

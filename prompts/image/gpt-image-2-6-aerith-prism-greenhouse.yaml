@@ -1,0 +1,40 @@
+id: gpt-image-2-6-aerith-prism-greenhouse
+title:
+  en: Realistic Aerith behind prism glass in greenhouse
+  zh: 真人化艾莉絲立於稜鏡玻璃溫室窗前
+model: GPT Image 2.6
+mode: text-to-image
+category: portrait
+tags:
+- prism-photography
+- zoom-burst
+- anime-to-real
+- optical-abstraction
+source:
+  name: '@DeepBlueX0 on X'
+  url: https://x.com/DeepBlueX0/status/2132785549182464511
+  credit: DeepBlue深藍
+  likes: 8
+  captured: '2026-12-15'
+  posted: '2026-12-14'
+notes:
+  en: A prism and cut-glass foreground refracts the greenhouse into rainbow streaks around the subject. Changing focal length during exposure stretches the light radially along the optical centre, and a soft flash at the end freezes the face and outfit sharp.
+  zh: 以稜鏡與切面玻璃作前景，讓溫室景物折射成彩色光帶。曝光時變動焦距使光線沿光學中心放射，結尾以柔光閃光固定人物面容與衣裝。
+prompt: |
+  真人化動漫遊戲女角色 × Zoom Burst 變焦爆炸攝影 × Prism Photography 稜鏡攝影 × Optical Abstraction 光學抽象藝術。
+
+  每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。
+
+  透過鏡頭前的透明稜鏡與切面玻璃拍攝人物，使周圍景物產生具有晶體結構的折射、色散與局部影像重疊。
+
+  曝光期間改變鏡頭焦距，使折射後的環境影像沿光學中心舒展為具有幾何美感的放射狀光帶。曝光結束前以柔和閃光凝固人物，保留主體面容與衣裝的清晰質感。
+
+  依據角色特點設計光譜色彩、折射形態與空間構圖，使人物彷彿存在於一個正在解構的光學世界。
+
+  克制的虹彩，通透的晶體質感，精妙的虛實關係，具有當代藝術攝影美感的抽象構圖。
+
+  9:16 直式，逐張獨立單圖。
+
+  左下深藍小圓點，後接白色極細體 DeepBlue。
+
+  n=9

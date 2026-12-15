@@ -1,0 +1,75 @@
+id: seedance-grim-reaper-pasta-farmhouse-kitchen
+title:
+  en: Elderly woman rolls pasta dough beside hooded Grim Reaper
+  zh: 老妇人擀面团，身旁站着兜帽死神
+model: Seedance 2.5
+mode: text-to-video
+category: scifi-fantasy
+tags:
+- dark-fantasy
+- grim-reaper
+- cooking
+- multi-shot
+source:
+  name: '@SadiaMalik182 on X'
+  url: https://x.com/SadiaMalik182/status/2130956583073165475
+  credit: SadiaMalik182
+  captured: '2026-12-15'
+  posted: '2026-12-10'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/SadiaMalik182/status/2130956583073165475
+notes:
+  en: The prompt splits into timestamped beats, each with one main action, and repeats the fixed character and farmhouse description so the woman and the Reaper stay consistent across all 45 seconds. The closing Visual Quality block adds lighting and depth of field terms that anchor the realistic look.
+  zh: 提示词按时间段拆成多个分镜，每段只写一个主要动作，并重复固定的人物与农舍描述，让老妇人和死神在45秒内保持一致。结尾的视觉质量段加入光线与景深等用语，锁定写实质感。
+prompt: |
+  THE GRIM REAPER'S HOMEMADE PASTA – 45 SECOND CINEMATIC VIDEO
+
+  Duration: 45 seconds
+  Aspect Ratio: 9:16 (Vertical)
+  Style: Ultra-realistic cinematic AI video, surreal dark fantasy, rustic countryside storytelling
+
+  Scene Description:
+
+  An elderly European woman with short grey hair, wearing a simple black dress, is preparing homemade pasta inside a beautiful rustic stone farmhouse kitchen. A mysterious tall Grim Reaper wearing a long, dark, ragged hooded robe, with a completely hidden face, skeletal hands and a traditional scythe, appears beside her.
+
+  The farmhouse features exposed wooden ceiling beams, stone walls, hanging garlic, a traditional fireplace, wooden furniture and warm natural daylight. Outside, a beautiful courtyard has a wooden dining table beneath a lush grapevine pergola.
+
+  0–5 seconds: THE UNEXPECTED VISITOR
+
+  Inside the rustic farmhouse kitchen, the elderly woman stands beside a large wooden table covered with flour and fresh pasta dough. A mysterious Grim Reaper stands behind her holding a long wooden scythe. The woman continues preparing her food while the strange visitor watches.
+
+  5–10 seconds: A STRANGE COMPANION
+
+  The elderly woman sits beside the wooden table and works with the pasta dough. The Grim Reaper stands close behind her, holding his scythe horizontally. The woman looks toward him with a calm, friendly expression.
+
+  10–15 seconds: MAKING FRESH PASTA
+
+  The woman rolls the pasta dough using a long wooden rolling pin. Close-up shots show her hands working the dough across the flour-covered table. The Grim Reaper stands beside her, holding his scythe.
+
+  15–20 seconds: THE UNUSUAL PASTA DRYING RACK
+
+  The Grim Reaper holds his long scythe horizontally while the elderly woman carefully hangs long strips of freshly made pasta over its wooden handle. The skeletal hands of the mysterious figure hold the scythe steady as the pasta hangs naturally.
+
+  20–25 seconds: PREPARING THE SAUCE
+
+  The elderly woman stands beside a large black cooking pot filled with rich red tomato sauce. Fresh bread and garlic sit on the wooden table. The Grim Reaper watches as she prepares the meal. Show close-up shots of the steaming sauce and fresh ingredients.
+
+  25–30 seconds: DINNER IS READY
+
+  The scene transitions to the outdoor courtyard beneath a beautiful green grapevine pergola. The Grim Reaper sits at a rustic wooden dining table. A stack of white ceramic plates is placed in front of him. The elderly woman prepares to serve freshly cooked pasta.
+
+  30–35 seconds: SERVING THE FEAST
+
+  The woman uses wooden serving utensils to place freshly cooked pasta onto a white ceramic plate. The Grim Reaper reaches toward the food with his skeletal hand. A large bowl of red tomato pasta and freshly baked bread sit on the table.
+
+  35–40 seconds: THE GRIM REAPER ENJOYS HIS MEAL
+
+  The Grim Reaper sits at the outdoor table, holding a plate of pasta in his skeletal hands. The elderly woman stands beside him, smiling. Another black-robed figure appears nearby, holding a traditional scythe.
+
+  40–45 seconds: THE FINAL DINNER
+
+  Close-up cinematic shots show the Grim Reaper enjoying his pasta with a fork. The elderly woman sits beside him while another mysterious hooded figure joins the gathering. The final shot reveals the unusual dinner companions enjoying a peaceful meal beneath the grapevine-covered pergola.
+
+  Visual Quality:
+
+  Photorealistic details, realistic skeletal hands, natural human movements, detailed weathered black robes, authentic rustic stone farmhouse, wooden ceiling beams, hanging garlic, flour-covered table, fresh pasta, rich tomato sauce, freshly baked bread, green grapevines, natural daylight, cinematic depth of field and smooth camera movements.

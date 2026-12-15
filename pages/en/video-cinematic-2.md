@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 197 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 201 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-black-cat-halloween-horror"></a>
 ### Black cat walks a foggy Halloween village street
@@ -1027,6 +1027,49 @@ Audio: Gentle flowing water, soft splashes, cheerful baby giggles, cute animal s
 
 </details>
 
+<a id="seedance-girl-waves-goodbye-baby-brother"></a>
+### Girl waves goodbye to baby brother at doorway
+
+<a href="https://x.com/Zarnab_with_Ai/status/2129407213706097114"><img src="../../previews/seedance-girl-waves-goodbye-baby-brother.jpg" width="360"></a>
+
+Eight numbered scene beats, each with a single action, keep the sequence readable for the model. Repeating the exact hair, bow, uniform and onesie details in every scene holds the characters consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2129407213706097114) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`baby`](tags.md#tag-baby) [`storytelling`](tags.md#tag-storytelling)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a beautiful, ultra-realistic 3D animated cinematic video in a warm, cozy family living room.
+
+A cute little girl with big expressive eyes, brown hair tied in a high bun with a red bow, wearing a red-and-blue checkered school uniform and a small red backpack, is playing with her adorable baby brother.
+
+The baby has soft curly brown hair, big sparkling eyes, chubby cheeks, and wears a cream-colored onesie with tiny teddy bear prints.
+
+Scene 1: The little girl happily waves goodbye to her baby brother while standing on a colorful puzzle play mat. Their mother sits nearby, smiling warmly.
+
+Scene 2: The little girl turns around and walks toward the open doorway with her little red backpack. The baby watches her leave with curious eyes.
+
+Scene 3: The baby starts crawling across the colorful floor mat toward the doorway, trying to follow his big sister. His mother notices him and looks surprised.
+
+Scene 4: Show an emotional close-up of the baby with big teary eyes and trembling lips, looking sad because his sister has left.
+
+Scene 5: The mother gently picks up the baby and comforts him with a loving smile.
+
+Scene 6: The mother brings colorful toys and a small ball to cheer him up. The baby slowly becomes happy again.
+
+Scene 7: The baby smiles, giggles, and crawls happily on the play mat while his mother watches lovingly.
+
+Scene 8: The little girl returns home, sees her baby brother, runs toward him, and gives him a warm, adorable hug. Both children smile happily while their mother watches them with love.
+
+Visual Style: Premium Pixar-inspired 3D animation, adorable character design, highly detailed facial expressions, realistic baby movements, soft natural sunlight, warm cinematic lighting, beautiful cozy home interior, smooth camera movements, emotional storytelling, expressive eyes, realistic fabric textures, depth of field, 4K quality.
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the video.
+```
+
+</details>
+
 <a id="seedance-glass-mall-friends-emerald-skirt-film"></a>
 ### Three friends in a glass-roofed luxury mall
 
@@ -1918,6 +1961,51 @@ CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic t
 
 </details>
 
+<a id="seedance-mall-escalator-two-women"></a>
+### Two women pass on parallel mall escalators
+
+<a href="https://x.com/Zarnab_with_Ai/status/2130125401888547178"><img src="../../previews/seedance-mall-escalator-two-women.jpg" width="360"></a>
+
+Each scene is numbered with its shot type, and the wardrobe is spelled out (blue sweater, beige coat, black dress), which keeps the two characters recognisable across cuts. Sound cues are listed in their own section so the audio is generated alongside the picture.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2130125401888547178) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`pixar-style`](tags.md#tag-pixar-style) [`3d-animation`](tags.md#tag-3d-animation) [`short-film`](tags.md#tag-short-film) [`family`](tags.md#tag-family)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.
+
+Scene 1 – The Shopping Mall:
+Two women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.
+
+Scene 2 – The Humble Mother's Happiness:
+Show a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.
+
+Scene 3 – The Elegant Woman:
+Show the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.
+
+Scene 4 – A Loving Family Reunion:
+The modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.
+
+Scene 5 – A Lonely Return Home:
+Cut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.
+
+Scene 6 – The Emotional Ending:
+She slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.
+
+Visual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.
+
+Camera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.
+
+Audio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.
+
+Quality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.
+```
+
+</details>
+
 <a id="seedance-manhattan-gallery-diamond-heist"></a>
 ### Woman in black gown beside diamond under glass
 
@@ -2181,6 +2269,43 @@ Duration: 20 seconds.
 Aspect Ratio: 16:9.
 
 Important: Maintain identical character appearances, clothing, facial features, room design, lighting, and yoga mat throughout the entire video. No dialogue, no subtitles, no text, and no watermarks.
+```
+
+</details>
+
+<a id="seedance-mother-daughter-morning-routine"></a>
+### Toddler yawns on pink bed beside 07:00 clock
+
+<a href="https://x.com/Zarnab_with_Ai/status/2129175607296843964"><img src="../../previews/seedance-mother-daughter-morning-routine.jpg" width="360"></a>
+
+The prompt fixes the setting and character look (pink bedroom, curly brown hair, warm golden lamp light) and then lists the story beats in chronological order, so the multi-shot film keeps one consistent cast. The closing visual style and format lines set the Pixar-style 3D look and the vertical 9:16 frame.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2129175607296843964) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`family`](tags.md#tag-family) [`pixar-style`](tags.md#tag-pixar-style) [`short-film`](tags.md#tag-short-film)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.
+
+The story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.
+
+The mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.
+
+Next, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.
+
+The scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.
+
+The mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.
+
+Later, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says "I LOVE MOM."
+
+The little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.
+
+Visual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.
 ```
 
 </details>
@@ -4762,6 +4887,41 @@ Important Requirements: Maintain the same toddler's face, hairstyle, clothing, p
 
 </details>
 
+<a id="seedance-toddler-mall-3d-short-film"></a>
+### Toddler with hair buns walks past snack shelves
+
+<a href="https://x.com/Zarnab_with_Ai/status/2112502546770297161"><img src="../../previews/seedance-toddler-mall-3d-short-film.jpg" width="360"></a>
+
+Scene by scene structure with a fixed character description (face, two hair buns, pink outfit, shoes) and a Consistency Rules block keeps the same child across every cut. A single Visual Style line (Pixar quality 3D, shallow depth of field, warm colors, 9:16 vertical) sets the look for the whole clip.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2112502546770297161) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`pixar-style`](tags.md#tag-pixar-style) [`multi-scene`](tags.md#tag-multi-scene) [`shopping-mall`](tags.md#tag-shopping-mall)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 30-second high-quality, cinematic 3D animated short film featuring an adorable little toddler girl with big expressive eyes, rosy cheeks, and two tiny hair buns, wearing a cute pink outfit and white shoes.
+
+Scene 1: The little girl happily walks through a luxurious shopping mall, exploring colorful products and hugging a purple shopping item with an innocent smile.
+
+Scene 2: She discovers a giant, adorable teddy bear and hugs it excitedly, creating a heartwarming moment.
+
+Scene 3: A stylish, handsome man in an elegant black suit appears, holding a luxury shopping accessory. He notices the little girl and reacts with surprise and curiosity.
+
+Scene 4: A beautiful woman in a white blouse and elegant pink trousers admires a luxury pink handbag displayed in a glass storefront.
+
+Scene 5: The little girl accidentally falls while playing near the teddy bear. The man quickly kneels down to help her, showing kindness and concern.
+
+Scene 6: The little girl’s parents arrive, and everyone shares a sweet, emotional moment. The man gently takes the little girl’s hand as they walk together through the luxurious mall.
+
+Visual Style: Pixar-quality 3D animation, ultra-detailed character design, realistic fabric textures, expressive facial animations, cinematic lighting, luxury shopping mall environment, smooth camera movements, natural character motion, warm colors, shallow depth of field, 4K quality, vertical 9:16 aspect ratio.
+
+Consistency Rules: Keep all characters visually consistent throughout the video. Maintain the same faces, hairstyles, outfits, body proportions, and accessories in every scene. Use seamless transitions, believable movements, and no distorted faces or extra limbs.
+```
+
+</details>
+
 <a id="seedance-toddler-peeks-behind-curtain"></a>
 ### Toddler peeks behind sunlit curtain, father lifts her
 
@@ -4857,204 +5017,6 @@ Visual Style: Premium Pixar-inspired 3D animation, adorable character design, hi
 Technical Specifications: Vertical 9:16 aspect ratio, approximately 30 seconds, seamless scene transitions, consistent character appearance throughout, detailed suburban environment, cinematic motion, and high-quality 3D rendering.
 
 Important: Maintain the same character identity, clothing, hairstyle, backpack, and proportions in every scene. Ensure natural skateboard physics, coherent movements, and consistent lighting. Avoid character distortion, flickering, extra limbs, and visual inconsistencies.
-```
-
-</details>
-
-<a id="seedance-toddlers-mom-secret-snack-3d"></a>
-### Mom sneaks a snack while toddlers play with blocks
-
-<a href="https://x.com/Zarnab_with_Ai/status/2117442957347606909"><img src="../../previews/seedance-toddlers-mom-secret-snack-3d.jpg" width="360"></a>
-
-Pairs a fixed foreground play action with a background sneak so the joke reads in a single frame. Shot order, facial beats and camera moves are listed in sequence, which gives the model a clear shot-by-shot rhythm.
-
-Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2117442957347606909) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`family-comedy`](tags.md#tag-family-comedy) [`3d-animation`](tags.md#tag-3d-animation) [`kids`](tags.md#tag-kids)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home.
-
-Two cute toddler girls with oversized expressive eyes, chubby cheeks, soft skin, and beautifully detailed hairstyles are sitting on a cozy living-room rug, playing with a wooden stacking block tower. One toddler wears a purple outfit with a pink hair clip, while the other wears a cream-colored outfit with a knitted cardigan.
-
-In the background, their young mother, wearing a cozy cream-colored outfit, secretly sneaks into the kitchen pantry and grabs a packet of crunchy snacks. She carefully opens the packet, trying not to make any noise because she doesn't want the toddlers to notice.
-
-Show cinematic close-up shots of her hands opening the shiny red snack packet, followed by an extreme close-up of her secretly eating a crunchy snack. Her cheeks puff up adorably as she chews, and her eyes look around nervously.
-
-Suddenly, she realizes someone might be watching her. Show a hilarious close-up of her wide-open eyes, surprised facial expression, and puffed cheeks.
-
-Use expressive facial animation, adorable character movements, realistic snack packaging details, smooth cinematic camera transitions, warm golden indoor lighting, soft shadows, detailed textures, and polished Pixar-inspired 3D animation.
-
-Style: Cinematic 3D animated family comedy, adorable characters, humorous storytelling, ultra-detailed rendering, expressive facial emotions, professional animation.
-
-Format: Vertical 9:16, 4K quality, smooth 24 FPS animation.
-```
-
-</details>
-
-<a id="seedance-train-zombie-outbreak-horror"></a>
-### Woman coughing on train as passengers watch
-
-<a href="https://x.com/doctorwasif/status/2093550743945105687"><img src="../../previews/seedance-train-zombie-outbreak-horror.jpg" width="360"></a>
-
-A timestamped beat sheet with a camera or lighting cue in each segment controls the pacing of the 30 second sequence. One @ (Image) reference locks the face and outfit across every shot.
-
-Seedance 2.5 · Reference-to-video · Source: [@doctorwasif on X](https://x.com/doctorwasif/status/2093550743945105687)
-
-[`zombie`](tags.md#tag-zombie) [`horror`](tags.md#tag-horror) [`train`](tags.md#tag-train) [`reference-image`](tags.md#tag-reference-image)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-0–1.2s: @ (Image) matching reference face/outfit, sits on a train, pale, sweating, coughing weakly. Passengers glance over, concerned. Cinematic outbreak-horror realism.
-
-1.2–2.4s: Her breathing turns ragged; dark veins appear on her neck, eyes become glassy. Close-up, tense lighting.
-
-2.4–3.6s: She collapses and convulses as passengers rush to help. Handheld camera.
-
-3.6–4.8s: She suddenly snaps upright, bloodshot feral eyes, guttural snarl. Extreme close-up horror reveal.
-
-4.8–6s: She violently bites a helper’s forearm. Shock and panic. Slow-motion impact.
-
-6–7.2s: He stumbles back clutching the bloody bite. Passengers panic.
-
-7.2–8.5s: Dark veins rapidly spread from the wound up his arm and neck. Visceral transformation close-up.
-
-8.5–10s: He collapses, convulses, then rises as a zombie, eyes bloodshot and empty.
-
-10–12.5s: He lunges at another passenger. Screams erupt; the carriage descends into chaos.
-
-12.5–15.5s: Multiple passengers turn rapidly, spreading the infection through the car. Survivors flee toward the connecting door.
-
-15.5–18.5s: Survivors barricade the door with luggage and seat cushions as infected passengers claw and pound against it.
-
-18.5–21.5s: The door violently shudders; infected faces press against the glass. Cracks spread as panic intensifies.
-
-21.5–24.5s: Families retreat as the glass shatters and infected arms break through, grabbing at survivors.
-
-24.5–27.5s: Survivors race toward the front, dragging luggage behind them as a zombie horde crashes through the barricade.
-
-27.5–30s: Survivors slam the next door shut and stare in horror as the infected horde pounds against the glass. Dim flickering lights, heavy breathing, cinematic outbreak ending.
-```
-
-</details>
-
-<a id="seedance-tsunami-rescue-quake-village"></a>
-### Woman runs through quake-shaken fishing village home
-
-<a href="https://x.com/Aqsahere_/status/2118187360525414673"><img src="../../previews/seedance-tsunami-rescue-quake-village.jpg" width="360"></a>
-
-A numbered beat list with a timestamp for each moment fixes the shot order across the 30 second clip, and a continuity block that repeats the character, outfit, boat and location keeps them the same from cut to cut. A handheld documentary camera and an explicit list of sounds like sirens, wind and engine set the realism, with music and subtitles banned.
-
-Seedance 2.5 · Text-to-video · Source: [@Aqsahere_ on X](https://x.com/Aqsahere_/status/2118187360525414673) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`disaster`](tags.md#tag-disaster) [`rescue`](tags.md#tag-rescue) [`tsunami`](tags.md#tag-tsunami) [`handheld-camera`](tags.md#tag-handheld-camera)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-THE FINAL WAVE | A DESPERATE TSUNAMI RESCUE
-
-Create a 30-second ultra-realistic live-action cinematic disaster video set in a Japanese coastal fishing village. A massive tsunami approaches after a powerful earthquake. A brave young woman risks her life to rescue stranded people.
-
-CHARACTER & LOCATION:
-A young Japanese woman with dark hair in a ponytail, wearing a dark waterproof jacket, black trousers and rubber boots. Three adult fishermen, one small child and one elderly woman. Keep all characters, outfits, faces, rescue boat and village consistent.
-
-EXACT SCENE SEQUENCE:
-
-1. EARTHQUAKE (0–3s):
-The village shakes violently. Objects fall, houses rattle and villagers rush outside.
-
-2. TSUNAMI WARNING (3–5s):
-Emergency sirens sound. The girl looks towards the ocean as the water suddenly retreats from the harbor.
-
-3. FISHERMEN IN DANGER (5–8s):
-She spots three fishermen stranded near a damaged fishing boat, desperately waving for help.
-
-4. RESCUE BOAT (8–11s):
-She runs to a small motorboat, unties it and starts the engine.
-
-5. ROUGH SEA (11–15s):
-She navigates through violent waves, avoiding floating debris as water splashes over the boat.
-
-6. FISHERMEN RESCUE (15–19s):
-She reaches the damaged boat and helps all three fishermen climb safely aboard, catching one as he nearly slips.
-
-7. CHILD AND ELDERLY WOMAN (19–22s):
-She spots a frightened child and elderly woman trapped on a flooded rooftop and steers towards them.
-
-8. MASSIVE TSUNAMI (22–26s):
-A gigantic dark wave appears behind the harbor. The fishermen help bring the child and elderly woman aboard from a reachable flooded platform.
-
-9. ESCAPE (26–28s):
-The boat reaches elevated ground. She helps everyone climb to safety as floodwater crashes through the harbor.
-
-10. FINAL SHOT (28–30s):
-The rescued child holds her hand. She watches in shock as the massive wave engulfs the distant village.
-
-VISUAL STYLE:
-Ultra-photorealistic live-action disaster film, realistic tsunami physics, powerful water movement, natural handheld documentary camera, stormy daylight, wet clothing, emotional expressions and believable boat movement.
-
-Natural audio: earthquake rumbling, emergency sirens, wind, engine, shouting and crashing waves. No music, subtitles or voiceover.
-
-STRICT CONTINUITY:
-Same characters, outfits, boat and location throughout. Show every rescue physically, with logical movement between scenes. No teleportation, superhero powers, cartoon water or unrealistic CGI.
-
-The final video must feel like real disaster footage, full of tension, urgency and emotion.
-```
-
-</details>
-
-<a id="seedance-universe-to-humanity-documentary"></a>
-### Glowing cosmic burst with streaking particles expanding outward
-
-<a href="https://x.com/RuzainaMeer/status/2096837494000308685"><img src="../../previews/seedance-universe-to-humanity-documentary.jpg" width="360"></a>
-
-The prompt chains the whole story into one continuous shot, with named transitions through time and scale and a closing camera pullback from Earth to the Milky Way. Lighting, HDR and realistic physics act as style constraints, and the exclusion list (no text, narration or neon) keeps the frames clean.
-
-Seedance 2.5 · Text-to-video · Source: [@RuzainaMeer on X](https://x.com/RuzainaMeer/status/2096837494000308685) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`documentary`](tags.md#tag-documentary) [`cosmos`](tags.md#tag-cosmos) [`evolution`](tags.md#tag-evolution) [`long-take`](tags.md#tag-long-take)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a 30-second ultra-photorealistic cinematic documentary showing the evolution of the universe and life on Earth in one seamless journey.
-
-Begin with the Big Bang and the expansion of space, then show matter forming, the first stars, galaxies, supernovae, and the birth of the Solar System and Earth. Transition to volcanic early Earth, cooling oceans, primitive single-celled life, complex marine organisms, life moving onto land, prehistoric forests, dinosaurs, early mammals, primates, hominins, and finally modern Homo sapiens.
-
-End with a modern human looking toward the horizon as the camera rapidly pulls back from Earth to the Moon, Solar System, and Milky Way, connecting humanity to the universe.
-
-Use continuous cinematic camera movement, seamless transitions through time and scale, realistic physics, scientifically inspired environments, natural motion, detailed animal anatomy, realistic lighting, HDR, and premium documentary cinematography.
-
-16:9, ultra-realistic, photorealistic, emotionally powerful, scientifically grounded. No text, labels, narration, fantasy, cyberpunk, neon, or futuristic elements.
-```
-
-</details>
-
-<a id="seedance-upside-down-seesaw-water-ritual"></a>
-### Woman dunked into water barrel from mint seesaw
-
-<a href="https://x.com/Just_sharon7/status/2104544058471502330"><img src="../../previews/seedance-upside-down-seesaw-water-ritual.jpg" width="360"></a>
-
-A single continuous take with slight handheld movement and shallow depth of field keeps the frame locked on the woman and the barrel. The rhythmic seesaw tilt paces the repeated dunking, and the shift from surprise to a smile to composure gives the scene its surreal, elegant tone.
-
-Seedance 2.5 · Text-to-video · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2104544058471502330) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`performance-art`](tags.md#tag-performance-art) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`handheld-camera`](tags.md#tag-handheld-camera) [`water`](tags.md#tag-water)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A cinematic indoor performance-art / fashion editorial video, shot in a single continuous take inside a slightly worn historic room with cracked plaster walls, dark wood floors, a vintage wooden bed with rumpled beige linens, beige curtains over a tall window, and a soft abstract pink painting on the wall.
-
-A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick beams, metal bolts, industrial-craft aesthetic) spans the room. On the high end, a woman hangs completely upside-down, knees hooked over the beam, wearing a short beige-and-black horizontal-striped dress. She clutches a dripping beige robe or cloth against her body. Long dark curly hair hangs toward a matching mint-green metal barrel filled with water.
-
-An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
-
-Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
 ```
 
 </details>

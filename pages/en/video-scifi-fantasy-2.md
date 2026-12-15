@@ -1,6 +1,389 @@
 # Sci-fi and fantasy
 
-[Back to the list](../../README.md) · All 112 entries · [1](video-scifi-fantasy.md) · **2**
+[Back to the list](../../README.md) · All 116 entries · [1](video-scifi-fantasy.md) · **2**
+
+<a id="seedance-maglev-time-travel-history-pov"></a>
+### Smartphone view from maglev train over modern city
+
+<a href="https://x.com/noorlewisx/status/2093928767152701852"><img src="../../previews/seedance-maglev-time-travel-history-pov.jpg" width="360"></a>
+
+The prompt fixes one first person handheld phone camera, one carriage and one left window, so every era change comes only from announcements, mist tunnels and light shifts. Timed beats with exact dialogue and a rule that the train always moves forward keep the one take continuous.
+
+Seedance 2.5 · Text-to-video · Source: [@noorlewisx on X](https://x.com/noorlewisx/status/2093928767152701852)
+
+[`pov`](tags.md#tag-pov) [`time-travel`](tags.md#tag-time-travel) [`maglev-train`](tags.md#tag-maglev-train) [`mist-transition`](tags.md#tag-mist-transition)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+30s vertical 9:16 first-person smartphone video. One continuous take, no cuts. Cheap phone held chest-height inside a packed maglev train, looking out the left window. Shaky, crooked, blocked by shoulders, rolling shutter, noisy, unstabilized.
+
+Train always moves forward. Same carriage and passengers throughout.
+
+0–2s Present day city. Announcement: “Next stop: 1944.” Train jolts.
+
+2–4s Real silver-gray time-mist tunnel swallows the city. Papers and static fragments fly past.
+
+4–8s Emerges at Normandy, June 1944: gray dawn, ships, landing craft, smoke, distant soldiers. No graphic violence.
+
+8–9s Mist again. “Next stop: 1789.”
+
+9–13s Versailles: golden morning, gates, carriages, 1789 crowds.
+
+13–14s Mist. “Next stop: 1776.”
+
+14–18s Philadelphia: Independence Hall, crowd, proclamation. A passenger says “Look.”
+
+18–19s Dark mist. “Next stop: 1184 BC.”
+
+19–23s Troy at night: burning walls, wooden horse, ships. Silhouettes only.
+
+23–24s Sand mist. “Next stop: 2500 BC.”
+
+24–28s Giza: unfinished pyramid, thousands of workers hauling stones. Passenger whispers “Ohh.”
+
+28–30s Train keeps moving past the pyramid. Soft announcement: “Welcome to 2500 BC.” Ends naturally.
+
+Diegetic sound only. Light changes with each era through the left window. Every jump is a real 3D mist tunnel, not an edit.
+```
+
+</details>
+
+<a id="seedance-man-werewolf-transformation-forest"></a>
+### Man transforms into werewolf in foggy forest
+
+<a href="https://x.com/AIwithWania/status/2101908482073252349"><img src="../../previews/seedance-man-werewolf-transformation-forest.jpg" width="360"></a>
+
+A timed beat sheet with second ranges pins each stage of the change, and the instruction to keep the same face and identity holds the man constant. Explicit bans on cuts, morphing and gore keep the transformation continuous, and the closing count of exactly one man and one werewolf blocks duplicates.
+
+Seedance 2.5 · Text-to-video · Source: [@AIwithWania on X](https://x.com/AIwithWania/status/2101908482073252349) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`werewolf`](tags.md#tag-werewolf) [`transformation`](tags.md#tag-transformation) [`night-forest`](tags.md#tag-night-forest) [`identity-lock`](tags.md#tag-identity-lock)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+-
+
+Create a  cinematic dark-fantasy transformation in 16:9. A realistic adult man with short dark hair, light stubble and black clothes stands alone in a cold, foggy pine forest at night. Keep the SAME face, body, hairstyle and identity throughout.
+
+0–3s: Medium frontal shot. He bends forward slightly, holding both sides of his head, breathing heavily. Slow push-in. Blue-grey moonlight and drifting fog.
+
+3–6s: Tight close-up. His jaw clenches, expression intensifies and eyes gradually glow amber-orange. Fur appears around temples, cheeks and neck; ears slowly become pointed.
+
+6–10s: Continuous realistic transformation: face turns wolf-like, jaw extends, teeth sharpen, dark brown-grey fur spreads across head, shoulders, arms and torso. Body grows taller and more muscular. No instant morph, cuts, blood or gore.
+
+10–12s: Camera pulls back to reveal one fully transformed realistic werewolf with glowing amber eyes, thick fur, muscular body, clawed hands, wolf-like legs and a natural tail. Full moon behind the trees.
+
+12–15s: Dramatic full-body wide shot. The werewolf stands in fog, breathing heavily, fur moving in the wind, then slowly raises its head toward the moon.
+
+Style: ultra-realistic live-action, cinematic VFX, volumetric moonlight, deep shadows, realistic fur, natural anatomy, depth of field, subtle motion blur and film grain. Sound: forest wind, heavy breathing, low bass rumble, transformation sounds and deep growl. Exactly ONE man transforms into ONE werewolf. No duplicates, extra creatures, extra limbs, cartoon look or deformed anatomy.
+```
+
+</details>
+
+<a id="seedance-medieval-girl-dragon-pancakes"></a>
+### Medieval girl cooks pancakes beside a green dragon
+
+<a href="https://x.com/Arzoo12sh/status/2117089440489431112"><img src="../../previews/seedance-medieval-girl-dragon-pancakes.jpg" width="360"></a>
+
+The prompt lays out the scene as ordered beats (close-up cooking, a pancake tossed in the air, tasting, then the dragon lowering its head) and fixes the look with photorealistic and golden hour style terms, which keeps the characters consistent across cuts. Detailed descriptions of the dragon's emerald scales and glowing eyes anchor its appearance.
+
+Seedance 2.5 · Text-to-video · Source: [@Arzoo12sh on X](https://x.com/Arzoo12sh/status/2117089440489431112) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fantasy`](tags.md#tag-fantasy) [`dragon`](tags.md#tag-dragon) [`food`](tags.md#tag-food) [`golden`](tags.md#tag-golden)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a stunning 30-second cinematic fantasy video in ultra-realistic 4K quality.
+A beautiful young woman wearing a traditional medieval dress is preparing pancakes in a charming medieval village courtyard. A giant friendly green dragon with detailed emerald scales, glowing golden eyes, and expressive facial features stands beside her, curiously watching her cook.
+The woman prepares fresh pancakes on a hot outdoor cooking pan. Show close-up shots of the pancakes cooking, golden sunlight shining across the courtyard, and a pancake playfully flying through the air. She stacks the freshly cooked pancakes on a beautiful vintage plate and tastes one while the friendly dragon watches with excitement.
+In the final scene, the dragon happily lowers its enormous head toward the food while the woman smiles.
+Visual style: Photorealistic fantasy, cinematic storytelling, warm golden-hour lighting, detailed medieval environment, realistic character movements, expressive dragon animation, smooth camera transitions, professional filmmaking, shallow depth of field.
+Duration: 30 seconds.
+Aspect ratio: 9:16 vertical.
+Quality: 4K ultra-realistic.
+No text, no subtitles, no watermark.
+```
+
+</details>
+
+<a id="seedance-meteor-crash-armored-warrior"></a>
+### Armored warrior emerges from burning meteor crater
+
+<a href="https://x.com/NoOneIsHere2603/status/2106981270085656888"><img src="../../previews/seedance-meteor-crash-armored-warrior.jpg" width="360"></a>
+
+A repeated character lock clause fixes the face, hair, armor, colours and weapon, so the same man holds across all cuts. The 30 second action is split into timed 5 second beats, each with its own camera direction, which keeps a long fight readable.
+
+Seedance 2.5 · Text-to-video · Source: [@NoOneIsHere2603 on X](https://x.com/NoOneIsHere2603/status/2106981270085656888) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`meteor`](tags.md#tag-meteor) [`robots`](tags.md#tag-robots) [`character-lock`](tags.md#tag-character-lock) [`timed-beats`](tags.md#tag-timed-beats)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+VISUAL STYLE: Ultra-cinematic science fiction, photorealistic CGI, dark futuristic city at night, dramatic blue-orange lighting, realistic smoke, fire, sparks, debris, atmospheric rain, powerful camera movement, high-detail environments, blockbuster action-film quality.
+
+MAIN CHARACTER: One mysterious adult male warrior, athletic build, short dark hair, black futuristic armored suit with subtle glowing blue energy lines, metallic boots and gloves. His face, hairstyle, armor design, colors, body proportions, and weapon configuration must remain 100% identical throughout the entire video.
+
+0–5 SECONDS
+
+A gigantic burning meteor crashes into an abandoned futuristic city street at night. The camera follows the meteor from the sky as it impacts the exact center of the street, creating a powerful shockwave. Cars are pushed aside, windows shatter, smoke and sparks fill the air.
+
+5–10 SECONDS
+
+Without changing location, the camera moves closer to the smoking meteor. The cracked surface begins glowing blue from within and slowly splits apart. The same mysterious armored man steps out from inside the meteor and stands in the crater as smoke moves around him.
+
+10–15 SECONDS
+
+Before he can move, several hostile futuristic combat robots emerge from the surrounding smoke and buildings, forming a circle around him. He slowly looks around, raises his right hand, and blue energy begins traveling through the glowing lines of his armor.
+
+15–20 SECONDS
+
+His armor activates with mechanical components unfolding naturally over his arms and shoulders. He suddenly charges forward from the exact position where he was standing. He strikes the nearest robot, spins into another, and sends it crashing into a parked vehicle. The other robots immediately attack him.
+
+20–25 SECONDS
+
+The largest robot charges from directly behind him. The man turns at the last moment, catches its massive fist with both hands, and releases a concentrated blue energy shockwave. The robot is thrown backward through the same street, destroying several already-damaged vehicles and walls.
+
+25–30 SECONDS
+
+The dust slowly clears. The man remains standing in the crater, breathing heavily, with the same damaged-but-intact armor. He looks upward toward the sky. The camera follows his gaze and reveals a second gigantic meteor entering the atmosphere, far larger than the first.
+
+End on his face as blue light from the approaching meteor reflects across his armor.
+```
+
+</details>
+
+<a id="seedance-miniature-witch-halloween-pumpkin-chase"></a>
+### Tiny witch hugs glowing pumpkin on leaf boat
+
+<a href="https://x.com/ImaStudio_ai/status/2104881979485463035"><img src="../../previews/seedance-miniature-witch-halloween-pumpkin-chase.jpg" width="360"></a>
+
+Beat by beat timing (hook, chase, leaf boat, ghosts, hero shot) with a locked character block keeps the hat, raincoat and boots consistent across the clip. The low macro camera and explicit scale contrast make the tiny character read as a miniature set in a real rainy street.
+
+Seedance 2.5 · Text-to-video · Source: [@ImaStudio_ai on X](https://x.com/ImaStudio_ai/status/2104881979485463035)
+
+[`miniature`](tags.md#tag-miniature) [`stop-motion`](tags.md#tag-stop-motion) [`halloween`](tags.md#tag-halloween) [`character-consistency`](tags.md#tag-character-consistency)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 15-second, 16:9, 24fps high-quality miniature fantasy animation.
+Overall style: miniature stop-motion animation × photorealistic macro environment × cute Halloween fantasy.
+The world should feel like a handcrafted animated character placed inside a highly realistic macro environment: wet pavement, shallow depth of field, giant raindrops, oversized fallen leaves, and strong scale contrast between the tiny character and the real-world surroundings.
+The overall mood should be warm, cute, mysterious, and cinematic, never scary, bloody, or childish.
+Character Consistency
+Keep the exact same miniature witch girl throughout the entire video.
+She is palm-sized, with:
+short black hair
+a slightly crooked black pointed witch hat
+orange raincoat
+black tights
+small red rain boots
+Strictly preserve her:
+face
+hairstyle
+outfit
+body proportions
+scale
+overall identity
+She should have a refined handcrafted stop-motion look, while the environment remains highly photorealistic.
+0–2.5s | Hook
+Halloween night after the rain.
+Use an extremely low-angle macro shot close to the wet cobblestone street. Warm orange streetlights create large, soft bokeh in the distance.
+The tiny witch stands beside a puddle holding a miniature black umbrella.
+Suddenly, a small glowing jack-o’-lantern floats past her in the rainwater, emitting a warm orange glow.
+She pauses in surprise, looks up, and immediately starts chasing it.
+Use a subtle cinematic push-in.
+2.5–5.5s | Chase
+Low-angle lateral tracking shot.
+The tiny witch runs quickly along the wet street, chasing the drifting glowing pumpkin.
+Huge maple leaves, giant raindrops, and thin twigs pass around her like oversized obstacles.
+She jumps across a narrow stream of water.
+Her raincoat and short hair move naturally in the strong breeze.
+Keep the glowing pumpkin visible ahead of her, drifting continuously with the current.
+5.5–9s | Leaf Boat
+The pumpkin drifts into a deeper puddle.
+The witch jumps onto a giant orange-red maple leaf and uses it as a tiny boat.
+She holds a thin twig like a pole and gently pushes herself forward.
+The camera moves close to the water surface and follows the leaf boat.
+Show warm orange reflections, realistic water surface tension, ripples from raindrops, and the leaf softly rocking with the water.
+9–12s | Friendly Ghosts
+Two or three tiny translucent ghosts with warm white glow gently rise above the water.
+They must look cute and friendly, never frightening.
+They resemble soft floating light spirits.
+The ghosts circle around the witch once, then fly toward the glowing pumpkin as if guiding her.
+The witch smiles with surprise and reaches forward.
+12–15s | Final Hero
+The witch finally catches and hugs the glowing jack-o’-lantern.
+Its warm orange light illuminates her face, clothes, nearby raindrops, and the wet leaf.
+Slowly pull the camera back.
+She sits i
+```
+
+</details>
+
+<a id="seedance-orc-warlord-rallying-speech"></a>
+### Orc warlord rallies army in cinematic close-up
+
+<a href="https://x.com/Uncanny_Harry/status/2087589869354672222"><img src="../../previews/seedance-orc-warlord-rallying-speech.jpg" width="360"></a>
+
+A reference image fixes the character's look while a reference video supplies the performance, movement and speech, so the acting comes from the clip rather than the text. The explicit no music instruction keeps the audio to speech and ambient sound.
+
+Seedance 2.5 · Reference-to-video · Source: [@Uncanny_Harry on X](https://x.com/Uncanny_Harry/status/2087589869354672222)
+
+[`orc`](tags.md#tag-orc) [`performance-transfer`](tags.md#tag-performance-transfer) [`reference-video`](tags.md#tag-reference-video) [`fantasy`](tags.md#tag-fantasy) [`speech`](tags.md#tag-speech)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A cinematic close up of an orc warlord giving a rallying speech to his army of orcs. Transfer the performance, movement and audio from Video 1 onto the the character Image 1. Do not add any music
+```
+
+</details>
+
+<a id="seedance-pov-driving-2050-flying-traffic"></a>
+### Woman driving under flying cars in 2050
+
+<a href="https://x.com/Just_sharon7/status/2112913908617158822"><img src="../../previews/seedance-pov-driving-2050-flying-traffic.jpg" width="360"></a>
+
+A fixed dashboard camera POV for interior shots alternates with high aerial tracking shots, so the flying traffic reads as ordinary to the driver. Timed scene beats, a hard cut structure and a negative prompt against face and hair drift keep the character consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2112913908617158822) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`pov`](tags.md#tag-pov) [`sci-fi`](tags.md#tag-sci-fi) [`flying-cars`](tags.md#tag-flying-cars) [`dashboard-camera`](tags.md#tag-dashboard-camera)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+TITLE: POV — DRIVING IN 2050
+
+Create a 10-second ultra-photorealistic futuristic video showing a beautiful young woman casually driving along a highway in the year 2050, while hundreds of autonomous flying vehicles travel overhead in perfectly organized aerial traffic lanes.
+
+MAIN CHARACTER — STRICT IDENTITY CONSISTENCY
+
+A beautiful 23-year-old woman with long, straight pastel-pink hair, delicate facial features, realistic fair skin with visible natural texture, soft pink makeup, and subtle glossy lips.
+
+She wears:
+A fitted blue denim sleeveless top.
+A futuristic metallic silver choker necklace.
+Bright blue statement earrings.
+A black seatbelt across her chest.
+
+Maintain her exact face, hairstyle, outfit, proportions, and accessories throughout.
+
+SCENE 1 — 0:00–0:02 | INSIDE THE CAR
+Start with a fixed dashboard-mounted smartphone camera facing the woman from the passenger side.
+
+She sits behind the steering wheel of a modern luxury vehicle, driving casually.
+
+Warm golden-hour sunlight streams through the side window, illuminating her pink hair and face.
+
+She looks ahead at the road, then briefly glances toward the camera with a subtle, amused smile.
+
+The vehicle interior is realistic, with black leather seats, a dark roof, and natural windshield reflections.
+
+SCENE 2 — 0:02–0:04 | THE FUTURISTIC HIGHWAY REVEAL
+
+Hard cut to a spectacular elevated wide-angle view of a massive multilane highway at sunset.
+A dark luxury SUV drives along the nearly empty highway.
+
+Above the highway, hundreds of futuristic autonomous flying vehicles hover and travel in tightly organized aerial traffic lanes.
+
+The flying vehicles have compact aerodynamic bodies, metallic silver and dark-gray surfaces, and advanced concealed propulsion systems.
+
+They move smoothly in synchronized formations, maintaining precise distances from one another.
+
+Some fly directly above the highway while others stretch toward the horizon, creating a dense futuristic transportation network.
+
+Golden sunlight reflects off their metallic surfaces.
+
+SCENE 3 — 0:04–0:06 | BACK TO THE DRIVER
+
+Hard cut back to the same dashboard camera angle.
+
+The pink-haired woman continues driving completely unfazed by the extraordinary traffic system outside.
+She rests one hand naturally on the steering wheel and looks toward the windshield with a playful, slightly impressed expression.
+
+Sunlight shifts across her face as the vehicle moves.
+
+Her facial movements are subtle, natural, and believable.
+
+SCENE 4 — 0:06–0:08 | MASSIVE AERIAL TRAFFIC
+
+Cut to a dramatic elevated tracking shot following the dark SUV along the highway.
+
+The camera reveals an enormous formation of flying vehicles stretching across the sky.
+
+Several vehicles glide directly above the camera while hundreds more move across multiple aerial levels.
+The futuristic traffic looks technologically advanced but physically believable.
+
+Below, the dark SUV continues along the sunlit road, appearing tiny beneath the immense aerial transportation network.
+
+Warm orange sunlight, long road shadows, atmospheric haze, and realistic metallic reflections create a spectacular cinematic atmosphere.
+
+SCENE 5 — 0:08–0:10 | FINAL REACTION
+
+Cut back inside the car.
+
+The same pink-haired woman looks toward the camera and gives a small, knowing smile before returning her attention to the road.
+
+Golden sunlight illuminates her face.
+
+End on her calm, confident expression.
+CAMERA AND VISUAL STYLE
+
+Authentic smartphone dashboard-camera footage for interior shots.
+
+Spectacular aerial cinematography for exterior shots.
+
+Realistic handheld micro-vibrations inside the moving car.
+
+Natural sunlight, believable shadows, and atmospheric depth.
+
+Photorealistic flying vehicles with convincing scale, movement, and reflections.
+
+Smooth aerial tracking with realistic motion blur.
+Warm sunset color palette.
+Natural skin texture, visible pores, realistic hair movement.
+Strong contrast between ordinary everyday driving and extraordinary futuristic transportation.
+ON-SCREEN TEXT
+Small, simple white text reading "2050" positioned near the top center throughout the video.
+AUDIO
+Natural road noise, soft futuristic electric propulsion hums, subtle wind sounds, and a dreamy futuristic electronic soundtrack.
+NEGATIVE PROMPT
+
+No cartoon rendering, no anime, no video-game graphics, no artificial CGI-looking humans, no face morphing, no changing hair color, no inconsistent outfits, no distorted steering wheel, no extra fingers, no unrealistic flying vehicle collisions, no chaotic flight patterns, no flickering objects, no unnatural facial expressions, no excessive neon lighting, no dark nighttime setting.
+
+FINAL GOAL
+
+Make the video feel like an authentic viral social media clip recorded in the year 2050, where flying cars have become so ordinary that the woman barely reacts to hundreds of them passing overhead.
+
+#DomoAI #DomoAICPP
+```
+
+</details>
+
+<a id="seedance-red-haired-heroine-golem-chase-floating-islands"></a>
+### Heroine flees stone golems then opens floating island realm
+
+<a href="https://x.com/laviniavelle/status/2109868479713083637"><img src="../../previews/seedance-red-haired-heroine-golem-chase-floating-islands.jpg" width="360"></a>
+
+The prompt reads as an ordered shot list with a clear beat for each action, from the chase to the shield block to the gate reveal. Naming the costume, the glowing staff and the lighting keeps the heroine consistent across the cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@laviniavelle on X](https://x.com/laviniavelle/status/2109868479713083637) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fantasy`](tags.md#tag-fantasy) [`action`](tags.md#tag-action) [`magic`](tags.md#tag-magic) [`snow-forest`](tags.md#tag-snow-forest)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A cinematic fantasy adventure video featuring a brave red-haired heroine wearing a brown leather jacket and dark pants, running through a snowy forest while holding a glowing magical staff. She is being pursued by giant, menacing stone golems with glowing purple eyes and cracks of fire on their bodies. She enters ancient ruins, activates glowing magical runes on a stone pillar, and summons a golden circular shield barrier to block the attacking golems. After defending herself, she turns, opens massive stone gates, and reveals a breathtaking magical landscape with floating islands, cascading waterfalls, rivers, and a vibrant starry purple sky in the distance. Cinematic lighting, epic orchestral fantasy music, 4k resolution.
+```
+
+</details>
 
 <a id="seedance-ruin-sword-six-shots"></a>
 ### Woman with glowing sword on ruined stairs

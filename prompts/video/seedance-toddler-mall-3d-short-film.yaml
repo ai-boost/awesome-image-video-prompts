@@ -1,0 +1,41 @@
+id: seedance-toddler-mall-3d-short-film
+title:
+  en: Toddler with hair buns walks past snack shelves
+  zh: 扎双丘发髻的小女孩走过零食货架
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- 3d-animation
+- pixar-style
+- multi-scene
+- shopping-mall
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2112502546770297161
+  credit: Zarnab_with_Ai
+  captured: '2026-12-15'
+  posted: '2026-10-20'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2112502546770297161
+notes:
+  en: Scene by scene structure with a fixed character description (face, two hair buns, pink outfit, shoes) and a Consistency Rules block keeps the same child across every cut. A single Visual Style line (Pixar quality 3D, shallow depth of field, warm colors, 9:16 vertical) sets the look for the whole clip.
+  zh: 按场景分段书写，并用固定的角色描述（脸部、双丘发髻、粉色服装、鞋子）加一段一致性规则，让同一个小女孩在每个镜头中保持不变。一行视觉风格描述（皮克斯质感3D、浅景深、暖色调、9:16竖屏）统一了整段影片的质感。
+prompt: |
+  Create a 30-second high-quality, cinematic 3D animated short film featuring an adorable little toddler girl with big expressive eyes, rosy cheeks, and two tiny hair buns, wearing a cute pink outfit and white shoes.
+
+  Scene 1: The little girl happily walks through a luxurious shopping mall, exploring colorful products and hugging a purple shopping item with an innocent smile.
+
+  Scene 2: She discovers a giant, adorable teddy bear and hugs it excitedly, creating a heartwarming moment.
+
+  Scene 3: A stylish, handsome man in an elegant black suit appears, holding a luxury shopping accessory. He notices the little girl and reacts with surprise and curiosity.
+
+  Scene 4: A beautiful woman in a white blouse and elegant pink trousers admires a luxury pink handbag displayed in a glass storefront.
+
+  Scene 5: The little girl accidentally falls while playing near the teddy bear. The man quickly kneels down to help her, showing kindness and concern.
+
+  Scene 6: The little girl’s parents arrive, and everyone shares a sweet, emotional moment. The man gently takes the little girl’s hand as they walk together through the luxurious mall.
+
+  Visual Style: Pixar-quality 3D animation, ultra-detailed character design, realistic fabric textures, expressive facial animations, cinematic lighting, luxury shopping mall environment, smooth camera movements, natural character motion, warm colors, shallow depth of field, 4K quality, vertical 9:16 aspect ratio.
+
+  Consistency Rules: Keep all characters visually consistent throughout the video. Maintain the same faces, hairstyles, outfits, body proportions, and accessories in every scene. Use seamless transitions, believable movements, and no distorted faces or extra limbs.

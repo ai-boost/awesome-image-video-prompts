@@ -1,0 +1,125 @@
+id: gpt-image-2-6-car-selfie-eyes-closed-smile
+title:
+  en: Woman smiling with eyes closed in car selfie
+  zh: 车内闭眼大笑的女性自拍
+model: GPT Image 2.6
+mode: image-edit
+category: portrait
+tags:
+- selfie
+- portrait
+- reference-image
+- car-interior
+source:
+  name: '@sammgrowth on X'
+  url: https://x.com/sammgrowth/status/2130431435408584844
+  credit: Sam
+  likes: 79
+  captured: '2026-12-15'
+  posted: '2026-12-08'
+notes:
+  en: The prompt anchors identity to a reference photo, then lists each change as a separate recolor or preserve instruction, so the pink top, rhinestone lettering and necklaces stay faithful to the source. Its negative prompt also blocks common selfie failures such as open eyes, visible phone and studio lighting.
+  zh: 提示词以参考图锁定人脸，并把每处改动（上衣改为浅粉色，保留水钻字母和项链）拆成独立的替换或保留指令，使画面贴合原图。负面提示同时排除睁眼、露出手机和棚拍光等常见自拍问题。
+prompt: |
+  {
+    "image_type": "Ultra-photorealistic candid smartphone selfie of one adult woman smiling with her eyes closed in a dark car interior. Use x5.jpg as the reference for her face, glossy black ringlets, layered necklaces, and tight crop. Recolor the white ribbed top to light blush pink while preserving the fabric texture, neckline, straps, and visible silver rhinestone design. Render a full-bleed photograph with no on-screen text, buttons, or overlays.",
+    "aspect_ratio": "9:16",
+    "subject": {
+      "description": "One adult woman with warm medium-brown skin, long glossy black spiral curls, and a broad natural smile with both eyes squeezed closed. She reclines lightly against dark car upholstery, with the fuller section of hair cascading down image right. She wears a light blush-pink ribbed tank and several layered necklaces, including a fine chain with a small round pendant.",
+      "face": {
+        "shape": "Soft oval face with rounded cheekbones, a gently tapered jaw, and a rounded chin. Let the cheeks lift naturally with the broad smile and preserve the slight asymmetry around the closed eyes.",
+        "eyes": "Both eyes are closed in a smile, with the eyelid at image left squeezed a little more tightly. Keep the dark lashes and thin black winged eyeliner visible along the closed lids, especially the small outward wing at image right.",
+        "eyebrows": "Full dark brows with a gentle arch, soft feathered inner ends, and individually visible hairs. Preserve their natural thickness above the closed eyes.",
+        "nose": "Softly defined bridge and rounded tip. Keep the natural crease beside the nose as the cheeks rise and retain the fine freckles across the bridge and upper cheeks.",
+        "lips": "Full lips with warm rose-brown gloss and a defined darker outline. Open them into the reference's wide smile, showing a bright, naturally shaped upper row of teeth. Preserve the small glossy highlight on the lower lip.",
+        "expression": "A broad, cheerful smile with both eyes squeezed shut, cheeks lifted, and the head leaning back slightly. Keep the teeth and the natural smile lines visible.",
+        "makeup": "Soft warm makeup with thin black winged liner, dark lashes, natural full brows, rosy-peach cheek color, and glossy rose-brown lips. Keep skin texture and freckles visible.",
+        "skin": "Warm medium-brown skin with golden undertones, fine freckles around the nose, and subtle natural skin marks. Preserve the soft daylight sheen on the cheeks and forehead and gentle shadow under the chin."
+      },
+      "hair": {
+        "color": "Deep natural black with charcoal and soft silver highlights where daylight catches the glossy curls.",
+        "length": "Long curls reach well below the shoulders, with several ringlets continuing through the bottom edge on image right.",
+        "texture": "Dense, defined spiral ringlets with a natural glossy sheen, varied curl sizes, and a few soft flyaways. Keep individual loops distinct against the dark cabin.",
+        "hairstyle": "Worn loose with a soft near-center part and full rounded volume at the crown. Allow the curls to frame the face and gather more heavily over the shoulder at image right.",
+        "placement": "Spread a smaller mass of curls across the image-left shoulder, with a few ringlets overlapping the edge of the headrest. Let the heavier curtain of curls cover much of the image-right shoulder and tank strap, with several loose spirals curving inward across the chest.",
+        "details": "Show a few wisps around the crown and temples, individual glossy edges, and irregular curl spacing. Preserve one long, narrow ringlet hanging near the center of the chest beside the necklaces."
+      },
+      "clothing": {
+        "garment": "Fitted sleeveless ribbed tank in light pastel blush pink. Recolor the original white fabric, broad neckline binding, and visible shoulder straps to the same soft pink. Keep the deep rounded-square neckline and original cut.",
+        "pattern": "Solid light blush-pink knit with fine vertical ribs and the original silver rhinestone motif across the lower front. Retain the visible curved, lettering-like beadwork as physical garment decoration and let it run out of the bottom crop. Keep its scale and placement faithful to the reference.",
+        "fabric": "Soft matte ribbed stretch knit with fine vertical channels, thick matching pink binding, and slight tension across the chest. Render the rhinestones as individual small silver glints embedded in the fabric.",
+        "fit": "Keep the visible strap at image left broad and in the original position. Let the curls conceal most of the opposite strap. Preserve the low neckline and tight crop through the front of the tank."
+      },
+      "accessories": {
+        "earrings": "Both ears are largely hidden by the dense curls. Keep any visible earring detail minimal.",
+        "necklace": "Layer several delicate necklaces at different lengths. Closest to the neck, place a short gold-toned strand with small spaced jewel accents in dark, red, and blue tones. Below it, add a short linked chain and a finer draped chain. Let the longest fine chain form a V with a small round disc pendant, its darker reflective center edged in warm metal.",
+        "right_wrist": "The wrist on image left is outside the crop. Only the upper arm and shoulder appear near the left edge.",
+        "left_wrist": "The wrist on image right is outside the crop. Let the curls cover most of that shoulder."
+      },
+      "pose": {
+        "body_position": "Seated and leaning lightly back against the car seat, with the torso angled slightly across the frame. Keep both shoulders relaxed and let the lower crop cross the front of the tank.",
+        "head_position": "Lean the head back a touch and turn it almost straight toward the camera. Keep the smiling cheeks lifted and the head framed closely by the curls.",
+        "arms": "Keep the visible upper arm low along the image-left edge, with the opposite upper arm mostly hidden by hair and the right crop. The forearms remain out of view.",
+        "hands": "Both hands are outside the frame. Keep the shoulders and hair in a natural seated position.",
+        "gaze": "Face the nearby phone with both eyes closed in the smile."
+      }
+    },
+    "environment": {
+      "location": "Dark car cabin with charcoal headliner, black leather seating, and a softly bright side window.",
+      "walls": "Charcoal interior trim along the sides with a curved pale window surround at image right. Keep the interior subdued behind the subject.",
+      "ceiling": "A dark gray headliner fills the upper background. At upper left, include a small rectangular ceiling vent with a light gray frame and dark central grille, angled by the camera perspective.",
+      "ceiling_lights": "A smaller square pale-gray ceiling fixture sits below and to the left of the vent. Keep it unlit, with its edges visible in reflected daylight.",
+      "left_background": "A broad black leather headrest with rounded corners, subtle stitching, and small exposed metal supports below it. Let the adjacent seatback continue down behind the subject's shoulder.",
+      "right_background": "A small curved patch of daylight through the vehicle window behind the curls, with indistinct pale exterior detail and the edge of a dark seatback below.",
+      "floor": "The car floor is outside the tight crop. The lower frame is filled by the pink tank, layered curls, and hints of black upholstery near the edges.",
+      "background_character": "Close, subdued car interior with dark upholstery, simple overhead fixtures, and a narrow strip of window light. Preserve the recognizable car details while keeping attention on the smile."
+    },
+    "composition": {
+      "framing": "Full-bleed 9:16 close selfie from the dark headliner above the crown through the upper torso. Adapt the side framing while keeping the upper-left vent, closed-eye smile, layered necklaces, and curls running out at the bottom. Crop the rhinestone design at the lower edge as in the reference.",
+      "subject_placement": "Set the face slightly right of center, with the eyes about a quarter to a third down and the smile just above mid-frame. The necklaces occupy the lower middle. Let the fuller mass of black curls fill the right side and overlap the light pink top.",
+      "camera_angle": "Close front-facing selfie angle from slightly below eye height, with a small upward view of the headliner. Preserve the subtle diagonal alignment of the torso, ceiling vent, and headrest.",
+      "camera_distance": "Close handheld selfie distance, large enough to show the smile, eyebrows, and freckles clearly, with upper-torso context and no hands or phone in frame.",
+      "perspective": "Natural smartphone perspective with believable facial proportions and slight perspective in the cabin fixtures. Keep both the hair volume and the rounded headrest shape.",
+      "depth_of_field": "Keep the smile, closed lashes, nearest ringlets, layered necklaces, and fine ribbing clear. Let the cabin and exterior glimpse soften slightly while keeping the vent and headrest recognizable.",
+      "headroom": "Leave a small dark area above the highest curls, with enough space on image left for the rectangular vent and smaller ceiling fixture."
+    },
+    "lighting": {
+      "source": "Soft natural daylight entering through the vehicle windows, with gentle reflected fill from the front of the cabin.",
+      "direction": "Broad light from the front and image right, illuminating the smile, upper cheeks, necklaces, and glossy edges of the right-side curls.",
+      "quality": "Diffuse daylight with soft transitions on the face and enough contrast to distinguish black hair from dark leather. Keep the cabin behind her noticeably dimmer.",
+      "highlights": "Small natural highlights on the nose, upper cheeks, glossy lips, and teeth. Add scattered reflections on individual curls, warm metal chains, and the silver rhinestones on the blush-pink top.",
+      "shadows": "Soft shade beneath the chin and between the curl clusters, with deeper tones in the headliner, headrest seams, and gaps between the curls and tank.",
+      "white_balance": "Neutral to slightly warm daylight on the skin, pale blush-pink knit, dark charcoal cabin, and cool pale light at the side window.",
+      "exposure": "Expose for the smiling face and colored tank. Preserve natural detail in the bright teeth, soft pink ribbing, reflective curls, and shaded black upholstery."
+    },
+    "camera_settings": {
+      "device": "Modern smartphone front-facing camera look.",
+      "focal_length_equivalent": "Approximately 24–28mm equivalent as a visual estimate for the close selfie perspective.",
+      "capture_style": "Casual handheld car selfie that catches an eyes-closed smile, with a tight crop and a recognizable dark cabin.",
+      "sharpness": "Natural smartphone detail in eyelashes, freckles, teeth, individual ringlets, fine chains, and ribbed knit.",
+      "dynamic_range": "Moderate indoor daylight dynamic range with a bright face, detailed dark curls, and visible cabin contours.",
+      "image_texture": "Fine natural digital texture with soft shadow transitions and realistic detail in skin, hair, metal, and fabric."
+    },
+    "color_grading": {
+      "style": "Natural, minimally processed smartphone selfie with soft daylight and warm skin tones.",
+      "palette": "Light blush-pink knit, glossy black hair, charcoal headliner, black leather, warm golden-brown skin, rose-brown lips, warm metal chains, silver rhinestones, and small jewel-color accents.",
+      "contrast": "Moderate contrast between the soft pink top and dark cabin, with visible separation between glossy curls and matte upholstery.",
+      "saturation": "Keep the top a soft pastel pink with enough color to read distinctly from white. Preserve natural skin warmth and restrained jewel accents.",
+      "processing": "Preserve natural skin texture, clean teeth highlights, and the original gloss on the curls and lips. Avoid heavy filters, artificial whitening, excessive HDR, and beauty smoothing."
+    },
+    "negative_prompt": [
+      "On-screen text, captions, subtitles, watermarks, buttons, icons, borders, interface overlays",
+      "CGI, 3D render, illustration, cartoon, anime",
+      "Plastic skin, waxy skin, erased freckles, excessive airbrushing",
+      "Unnaturally symmetrical expression, mirrored curl placement, centered studio headshot, changed head tilt",
+      "Open eyes, closed-mouth smile, artificial teeth, exaggerated makeup, beauty filters",
+      "Distorted anatomy, extreme fisheye, stretched face, warped cabin fixtures",
+      "Visible hands, extra fingers, duplicate limbs, visible camera or phone",
+      "Straight hair, loose waves replacing ringlets, tight updo, wig appearance, uniformly repeated curls",
+      "Studio lighting, direct flash, sunset, harsh rim lighting, cinematic color grading",
+      "Excessive background blur, artificial bokeh, bright replacement interior, missing car headrest",
+      "Oversharpening, excessive HDR, oversaturation, heavy film grain",
+      "Wide body crop, full torso, cropped-out necklaces, missing overhead vent, missing side window",
+      "White tank fabric, hot pink or purple tank, altered neckline, missing vertical ribbing, missing rhinestone beadwork, added garment lettering beyond the visible crop"
+    ]
+  }

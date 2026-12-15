@@ -1,0 +1,54 @@
+id: nano-banana-weekly-shonen-japan-cover
+title:
+  en: Manga cover of crowned hero on convenience store shelf
+  zh: 便利店货架上的戴王冠英雄漫画封面
+model: Nano Banana Pro
+mode: image-edit
+category: comic
+tags:
+- manga
+- magazine-cover
+- character
+- japan
+source:
+  name: '@tokyo_Valentine on X'
+  url: https://x.com/tokyo_Valentine/status/1974686323345854527
+  credit: とすくん
+  likes: 73
+  captured: '2026-12-15'
+  posted: '2025-10-05'
+notes:
+  en: Attach a character image as the reference, then give the model a full magazine layout (title position, feature text, issue number, price, barcode) so it builds a believable cover rather than a loose illustration. Placing the cover on a convenience store shelf with a low camera angle makes the result read as a photographed physical magazine.
+  zh: 先附上角色参考图，再写清杂志版式（标题位置、特辑文字、期号、定价、条形码），让模型搭出像真杂志的封面而不是松散的插画。把封面放在便利店货架上并采用略仰视的角度，使画面像拍下的实物。
+prompt: |
+  Illustration processing:
+  The background of the attached image will be removed, and the character will be converted into an embroidery piece and placed on the cover.
+  (The illustration will be output and reconstructed as the cover of a boys' manga magazine.)
+  Theme / Overview:
+  The character depicted in the image will be reconstructed
+  for the cover of the fictional manga magazine "Weekly Shonen JAPAN."
+  With the theme of "talent that will heat up the world," the illustrations will be drawn with a composition that conveys a sense of speed, passion, and dynamism.
+  The entire magazine will have an energetic design typical of Japanese boys' magazines,
+  maximizing the appeal of the characters and the passion of the story.
+  Illustration processing / conversion rules:
+  The character's design will follow the illustration in the image.
+  Costumes: While respecting the colors of the original illustration, they will be reconstructed with bright colors that suit a Jump-style boys' magazine.
+  Background: A sense of dynamism will be created using concentration lines, explosions, lightning, gradients, speed effects, etc.
+  Magazine layout:
+  - The title logo "Weekly Shonen JAPAN" will be placed at the top center.
+  - Subtitles and feature headlines (e.g., "New series starts!", "Front page in color!") are boldly placed in the bottom right or left.
+  - Catchphrases (e.g., "The curtain rises on the legend!!", "The birth of the next generation hero!!") are boldly placed.
+
+  Printing style: Realistic reproduction of glossy paper, ink reflection, fluorescent colors, and printing dots.
+  Character settings:
+  Design: Faithful to the illustration (including hairstyle, eyes, clothing, and accessories).
+  Color: High contrast and clear tones. Colors are emphasized while balancing with the background.
+  Camera/Direction:
+  Angle: A shot from slightly below emphasizes the heroic nature. The gaze is as if looking down on the reader.
+  Magazine Design:
+  Top: Magazine name "Weekly Shonen Japan" + "WEEKLY SHONEN JAPAN" in English
+  Right: Issue number (e.g., No. 45), release date, price (e.g., ¥320)
+  Left: Feature text (e.g., "New series starts!!", "16 pages in color on the front page!!", "Shocking developments in the next issue!!")
+  Bottom: Catchphrase, barcode area, etc.
+  Location: The generated weekly manga magazine is lined up in the magazine section of a Japanese convenience store.
+  *Check* The magazine is designed like a Japanese weekly manga magazine.

@@ -1,6 +1,6 @@
 # 科幻与奇幻
 
-[返回目录](../../README_zh.md) · 全部 112 条 · **1** · [2](video-scifi-fantasy-2.md)
+[返回目录](../../README_zh.md) · 全部 116 条 · **1** · [2](video-scifi-fantasy-2.md)
 
 <a id="seedance-lab-containment-breach"></a>
 ### 实验室收容失效，科幻恐怖
@@ -502,6 +502,76 @@ Wan 3.0 · 文生视频 · 出处: [@laviniavelle on X](https://x.com/laviniavel
 
 ```text
 Cinematic action sequence in a snowy pine forest. A young teenage boy in a winter jacket and his golden retriever dog crouch behind a snow-covered rock, watching in awe as a massive, advanced robotic mech suit made of brushed silver metal steps forward. The mech has glowing blue arc reactor lights on its chest and faceplate. It walks past them, approaches a glowing red artifact on the snowy ground, picks it up, and triggers a swirling blue energy portal gateway between the pine trees. High detail, photorealistic visual effects, dramatic cinematic lighting, winter atmosphere, 4k resolution.
+```
+
+</details>
+
+<a id="wan-telekinesis-cinema-screen-jump"></a>
+### 男子从影院座位飘入银幕
+
+<a href="https://x.com/iam_mian7/status/2111024524313706753"><img src="../../previews/wan-telekinesis-cinema-screen-jump.jpg" width="360"></a>
+
+按 0 到 30 秒的时间段列出分镜，并保持跨镜头的运动方向一致，让整段读起来清楚。把飘起的动作写成一个连贯的身体运动，音效清单则补足超自然的嗡鸣与破风声。
+
+Wan 3.0 · 图生视频 · 出处: [@iam_mian7 on X](https://x.com/iam_mian7/status/2111024524313706753) · 223 赞，统计于 2026-12-15
+
+[`telekinesis`](tags.md#tag-telekinesis) [`comedy`](tags.md#tag-comedy) [`cinema`](tags.md#tag-cinema) [`supernatural`](tags.md#tag-supernatural)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Generate a 30-second photorealistic supernatural comedy in 16:9landscape format, beginning from the supplied opening frame.
+
+0–4 SECONDS — THE DISTURBANCE:
+Continue directly from the opening frame. Dax shifts his sneakers on Lena’s seat back, causing a small jolt. Lena closes her eyes briefly, then opens them with restrained irritation.
+Evan notices the shoes and turns slightly toward Dax. Keep the popcorn bucket upright on his lap.
+
+4–8 SECONDS — THE WARNING:
+Cut to a side three-quarter view showing the two rows. Evan turns back and quietly says, “Feet down.”
+Dax responds with a dismissive half-smile and keeps his shoes in place.
+Lena remains still, then slowly directs her attention toward him.
+
+8–12 SECONDS — THE LIFT:
+Cut to Lena’s face. Her irises develop a faint violet tint. She raises one hand beside her shoulder and turns her palm upward.
+
+Cut wider. Dax’s shoes lift away from the seat back as his knees bend naturally. His torso rises from his chair, followed by his hips and legs, forming one continuous, physically coherent movement.
+He looks down in surprise as he floats just above his seat. Nearby patrons glance upward.
+
+12–17 SECONDS — THE LAUNCH:
+Cut to a reverse wide shot from behind the audience, establishing the large cinema screen ahead. It shows a dusty, damaged city street with distant zombie-like figures.
+
+Dax rises clear of the seat backs and turns to face the screen. Lena makes one sudden forward pushing gesture.
+He accelerates straight toward the screen above the center aisle, without striking any patrons. His arms reach forward instinctively while his jacket and hair trail behind him.
+
+Follow his movement with a controlled tracking shot. Keep the trajectory continuous and clearly directed toward the screen. Normal speed throughout.
+
+17–20 SECONDS — THROUGH THE SCREEN:
+Dax reaches the center of the screen. The projected surface ripples inward like a luminous membrane as he passes through it: head and shoulders, torso, then legs and sneakers.
+
+The screen closes behind him. Cut on the same forward movement into the movie world.
+He lands on his palms and knees on the dusty street, absorbs the movement with bent elbows, and immediately begins pushing himself upright.
+
+20–25 SECONDS — INSIDE THE MOVIE:
+Use a low medium-wide shot. Dax stands, looks behind him, and sees three zombie-like figures approaching. They have dusty torn clothing, pale faces, and stiff movements without graphic wounds.
+
+He turns and runs down the street, glancing back in comic panic.
+Briefly show the cinema screen from the audience’s perspective: Dax is now visibly running inside the projected film. This confirms where he has gone.
+
+25–30 SECONDS — THE PAYOFF:
+Return to Lena and Evan in their original seats. Lena’s eyes are dark brown again.
+Evan looks at her with astonishment, then gently offers the popcorn bucket.
+
+Lena takes one small pinch of popcorn with her right hand, raises it to her mouth, places it inside, withdraws her fingers, and chews naturally. The popcorn disappears only after entering her mouth.
+
+She looks forward with a faint satisfied smile. Evan lets out a small amused breath. Hold their quiet two-shot as light from the movie flickers across their faces.
+
+PHOTOGRAPHY:
+Realistic cinema lighting, deep-red seats, cool screen illumination, natural skin texture, and readable facial expressions. Inside the movie, use dusty daylight, desaturated architecture, and grounded shadows.
+
+Use clear close-ups, side coverage, and establishing wides. Match action and travel direction across cuts. Keep the supernatural event fast and decisive.
+
+AUDIO:
+Natural theater ambience, seat movement, Evan’s brief warning, a subtle supernatural hum, a sharp rushing sound during the launch, movie-world footsteps, and a quiet popcorn crunch at the end.
 ```
 
 </details>
@@ -1900,6 +1970,25 @@ Negative prompt: cartoon, animation, stylized CGI, plastic skin, fake-looking hu
 
 </details>
 
+<a id="seedance-capricorn-mountain-goat-summit"></a>
+### 身穿红色皮草大衣的女子站在雪山之巅
+
+<a href="https://x.com/codewithhajra/status/2129953905542881622"><img src="../../previews/seedance-capricorn-mountain-goat-summit.jpg" width="360"></a>
+
+提示词用参考人脸的指令锁定面部，并在每个镜头重复服装和金色角的细节，所以各镜头之间外观保持一致。每个镜头都有时间段和明确的运镜，例如缓慢推近或带轻微晃动的宽景，让山羊落地和日出揭示的节奏清楚可读。
+
+Seedance 2.5 · 参考生视频 · 出处: [@codewithhajra on X](https://x.com/codewithhajra/status/2129953905542881622) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`capricorn`](tags.md#tag-capricorn) [`fantasy-creature`](tags.md#tag-fantasy-creature) [`mountain`](tags.md#tag-mountain) [`fashion`](tags.md#tag-fashion)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Use as the exact facial reference. Preserve her identity and natural facial features in every shot. Stable face throughout. No beautification, no deformation, no de-aging, no stylization. WARDROBE (by description): A sleek, skin-tight black jumpsuit, elegant and fitted, with a refined silhouette. Over it, a luxurious floor-length deep red fur coat, rich and plush, with thick lustrous fur, worn open so the black jumpsuit remains clearly visible. Tall black high stiletto heels, polished. The red fur coat moves naturally in the mountain wind. Light snow settles on the shoulders and fur. Everything fitted and elegant. Wardrobe and footwear identical in every frame, never redesigned. LOCATION: A dramatic, majestic snowy mountain summit high above the clouds. A narrow rocky mountain ledge covered with fresh snow, surrounded by enormous snow-covered peaks. Deep valleys filled with rolling clouds below. Powerful mountain wind carries fine snow through the air. A breathtaking cinematic winter landscape with a luxurious, mysterious atmosphere. CAPRICORN DESIGN: A gigantic mythical black mountain goat with a powerful muscular body, four strong realistic goat legs, thick luxurious black fur and enormous majestic curved golden horns. The horns are massive, elegant and naturally curved, with a polished metallic gold appearance. Intense intelligent eyes, imposing noble presence. Realistic goat anatomy, natural proportions and believable physical weight. The animal is majestic and powerful, like an ancient guardian of the mountains. Its horns remain golden and identical in every shot. SHOT 1 — 0:00–0:03 The woman in the black fitted jumpsuit, luxurious floor-length red fur coat and tall black stiletto heels stands on the edge of a dramatic snowy mountain summit, facing away from the camera. Vast snow-covered mountain peaks and a sea of clouds stretch below her. The camera starts behind her in a wide cinematic shot, slowly pushes forward and slightly to the side. She slowly turns her head and upper body toward the camera, revealing her face. Her red fur coat and hair move dramatically in the powerful mountain wind. Fine snow blows across the rocky ledge. Majestic cinematic atmosphere. SHOT 2 — 0:03–0:06 The mountain suddenly trembles subtly. Behind the woman, a gigantic mythical black mountain goat with enormous curved golden horns leaps down from a high snowy rock formation and lands powerfully on the mountain ledge. Its four strong legs absorb the impact naturally. A spectacular burst of snow scatters outward from its hooves. Its thick black fur and massive golden horns move with realistic physical weight. The camera captures the dramatic landing in a wide shot with a subtle physical camera shake. The woman remains calm and confident in the foreground. SHOT 3 — 0:06–0:09 The woman slowly turns toward the gigantic black mountain goat. She confidently extends one hand toward it. The goat approaches her and gently lowers its enormous head. She reaches out and touches one of its massive golden horns with her hand. A warm golden glow travels naturally along the horn. At the same moment, the clouds behind them begin to part, revealing a breathtaking golden sunrise between the mountain peaks. She looks at the goat with a calm, confident smile. The camera makes a smooth cinematic push-in, capturing her face, hand and the golden horns. SHOT 4 — 0:09–0:12 The woman is now seated majestically on an enormous luxurious throne made of polished black stone and gold, positioned on the mountain summit above the clouds. She wears the same black jumpsuit, floor-length red fur coat and black stiletto heels. The gigantic black mountain goat with its enormous golden horns stands proudly beside her throne like a royal guardian. In front of her is an elegant black-and-gold birthday cake with a single burning candle. No symbols, no decorations, no writing on the cake.
+```
+
+</details>
+
 <a id="seedance-clockmaker-freezes-workshop-time"></a>
 ### 钟表匠冻结工坊时间
 
@@ -2717,6 +2806,51 @@ Sound: party chatter, crowd gasps and screams, bare feet slapping on the wet dec
 
 </details>
 
+<a id="seedance-giant-woman-beach-tribe-rescue"></a>
+### 巨人女子在沙滩沉睡，部落成员走近
+
+<a href="https://x.com/devgetsit/status/2132132872106414101"><img src="../../previews/seedance-giant-woman-beach-tribe-rescue.jpg" width="360"></a>
+
+开头就锁定镜头和姿态：贴近沙面的低机位手持，脸部占满画面如同小山，身体侧卧、头朝左、丛林在身后。胶片质感词（35mm颗粒、真实镜头、摄影师手持）加上不是CGI、不是3D渲染这类明确否定，让画面更像真人实拍。
+
+Seedance 2.5 · 文生视频 · 出处: [@devgetsit on X](https://x.com/devgetsit/status/2132132872106414101) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`giantess`](tags.md#tag-giantess) [`live-action`](tags.md#tag-live-action) [`beach`](tags.md#tag-beach) [`adventure`](tags.md#tag-adventure)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Horizontal 16:9 video, 26 seconds, eight shots with hard cuts, a scene from a live-action adventure feature film shot on location on a remote tropical island. Shot on 35mm film with real lenses by a professional cinematographer: subtle film grain, natural muted colors, rich contrast, soft natural highlights, slow careful handheld camera with the small movements of a real operator. Natural sunlight filtered through palm leaves, warm dappled light and real shadows on skin, a dark green dense jungle softly out of focus in the background. Photorealistic, everything looks physically built and filmed for real, not CGI, not a 3D render, not a video game, not cartoon, no tilt-shift miniature effect. No music, only real sound: waves, wind in the palms, insects, wet sand, water, breathing, quiet voices.
+
+The scene: after a shipwreck the sea has washed a giant woman ashore. She is a real living giantess, her head alone is as big as a house, a gorgeous adult woman, 27 years old, with full, plump natural rosy lips, long lashes, green eyes and long wet dark auburn hair. She wears a simple torn dark navy linen dress. She is peacefully asleep and unharmed on wet sand at the edge of the jungle. At the start she lies on her side, facing the sea and the camera, her head on the left, her body stretching to the right, the jungle behind her back. One arm is under her body and hidden from view, the other arm is on top. She never sits up and never stands up. Her mouth stays closed the entire video: her lips rest together with no gap, never puckered, her teeth are never visible.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not airbrushed: visible pores, fine vertical lip creases, soft peach fuzz on her cheeks, light freckles, slightly uneven natural skin tone, grains of wet sand and real water drops on it. It is the healthy skin of a beautiful young woman, without wrinkles or blemishes. The soft skin dents under hands and tools and springs back. Her skin tone stays the same natural fair tone in every shot.
+
+Her face is alive like a great film actress: she breathes, her eyelids, eyebrows, nostrils and cheeks move in small natural reactions.
+
+The people: three members of a fictional island tribe, played like real film characters, all adults over 35, normal human proportions, real people, not toy figurines, the same three in every shot. The elder: a thin man around 70 with a gray beard, a long woven bark cloak and a carved wooden staff. The hunter: a strong man around 40 with short dark hair, a sleeveless tunic of woven plant fiber. The healer: a woman around 45 with a long dark braid, a wrapped woven dress and a shell necklace. Their clothes are handmade, worn, sun-faded and dirty from real use. No feathers, no face paint, no weapons. They behave seriously and carefully, with dignity. In shot 5 about twenty more adult villagers in similar clothes join them.
+
+Shot 1 (0-4.5s), low camera just above the wet sand, right behind the three running people, thin sea foam sliding across the sand from the right: from the very first frame her giant sleeping face rises in front of them like a hill and fills most of the frame, the dark jungle behind it. The three run up to her cheek and stop dead. The elder slowly reaches out with his staff and gently touches her cheek, the skin dents. Her eye opens and looks down at them, and all three step back in fright.
+
+Shot 2 (4.5-7s), close-up of her cheek and eye, her cheek covered with wet sand: the healer, seen from behind at the edge of the frame, slowly pours water from half a coconut shell onto the cheek. The water runs down and carries the sand away, leaving clean wet skin. She flinches softly, and her eye slowly closes again.
+
+Shot 3 (7-10s), close shot along the sand: her long wet dark hair is spread over the sand like heavy fishing nets. The healer and two villagers slowly pull wooden rakes and an oar through a thick strand, and long green seaweed slides out of it. Right behind them her giant sleeping face fills the background, her eyes closed. Her eyebrows relax with pleasure.
+
+Shot 4 (10-13.5s), over the elder's shoulder, close-up of her forehead and eyebrows: the elder points his staff confidently at her forehead, and the hunter slowly draws a wide brush of coconut fiber across it, leaving a smooth layer of translucent golden balm. She frowns, and her skin gathers into soft folds under the brush.
+
+Shot 5 (13.5-17s), camera on the sea side, close to her face and shoulder: thick ropes are tied softly around the wrist of her upper arm and run over her shoulder to the jungle side behind her back. There, behind her, the twenty villagers lean back with their feet digging into the sand and pull the ropes toward the jungle, away from the camera, the elder raises his staff and gives the command. Her upper arm goes back, her shoulder slowly rises, and she rolls heavily away from the camera onto her back, her face turning from the camera up to the sky. Wet sand and shallow water ripple under her real weight.
+
+Shot 6 (17-20.5s), close-up on the sand: the hand that was hidden under her body is now visible, lying on the wet sand palm up, the giant fingers clenched tightly into a fist. The elder gently touches the fist with his staff. The hunter and the healer put their arms around one giant finger and slowly bend it open, and then the other fingers relax and open by themselves.
+
+Shot 7 (20.5-24s), close-up of the open giant palm, real skin lines and wet sand on it: in the middle of the palm sits a small soaking wet scruffy brown ship's dog, a real normal-sized dog, alive and well. It looks up at the people, blinks in the sun and shakes itself, water drops fly onto the elder. The elder slowly lowers his staff, his stern face softens.
+
+Shot 8 (24-26s), extreme close-up of her face lying on its back, seen from the side: the wet dog stands on her cheek next to her nose and licks the side of her nose, wagging its tail. Her nose wrinkles, her eyes slowly open and turn to the dog, they become wet with relief, and a warm closed-lip smile spreads across her face, lifting the cheek with the dog on it.
+
+Realistic physics: real weight, real water, real ropes, real fur, real fabric. Nobody gets hurt. Her mouth never opens, nobody touches her lips.
+```
+
+</details>
+
 <a id="seedance-grandma-tanuki-morning-market-shopping"></a>
 ### 奶奶与巨型狸猫的清晨市场采买
 
@@ -2771,6 +2905,75 @@ Continuity rule for every part: same face, same lighting, same green color grade
 Negative prompt: cartoon, anime, low quality, blurry, face change, different person, extra limbs, bad hands, deformed wings, text, watermark, logo, flickering, overexposed, duplicate characters.
 
 #AI #Cinematic #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualArt @ming_ai
+```
+
+</details>
+
+<a id="seedance-grim-reaper-pasta-farmhouse-kitchen"></a>
+### 老妇人擀面团，身旁站着兜帽死神
+
+<a href="https://x.com/SadiaMalik182/status/2130956583073165475"><img src="../../previews/seedance-grim-reaper-pasta-farmhouse-kitchen.jpg" width="360"></a>
+
+提示词按时间段拆成多个分镜，每段只写一个主要动作，并重复固定的人物与农舍描述，让老妇人和死神在45秒内保持一致。结尾的视觉质量段加入光线与景深等用语，锁定写实质感。
+
+Seedance 2.5 · 文生视频 · 出处: [@SadiaMalik182 on X](https://x.com/SadiaMalik182/status/2130956583073165475) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`dark-fantasy`](tags.md#tag-dark-fantasy) [`grim-reaper`](tags.md#tag-grim-reaper) [`cooking`](tags.md#tag-cooking) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+THE GRIM REAPER'S HOMEMADE PASTA – 45 SECOND CINEMATIC VIDEO
+
+Duration: 45 seconds
+Aspect Ratio: 9:16 (Vertical)
+Style: Ultra-realistic cinematic AI video, surreal dark fantasy, rustic countryside storytelling
+
+Scene Description:
+
+An elderly European woman with short grey hair, wearing a simple black dress, is preparing homemade pasta inside a beautiful rustic stone farmhouse kitchen. A mysterious tall Grim Reaper wearing a long, dark, ragged hooded robe, with a completely hidden face, skeletal hands and a traditional scythe, appears beside her.
+
+The farmhouse features exposed wooden ceiling beams, stone walls, hanging garlic, a traditional fireplace, wooden furniture and warm natural daylight. Outside, a beautiful courtyard has a wooden dining table beneath a lush grapevine pergola.
+
+0–5 seconds: THE UNEXPECTED VISITOR
+
+Inside the rustic farmhouse kitchen, the elderly woman stands beside a large wooden table covered with flour and fresh pasta dough. A mysterious Grim Reaper stands behind her holding a long wooden scythe. The woman continues preparing her food while the strange visitor watches.
+
+5–10 seconds: A STRANGE COMPANION
+
+The elderly woman sits beside the wooden table and works with the pasta dough. The Grim Reaper stands close behind her, holding his scythe horizontally. The woman looks toward him with a calm, friendly expression.
+
+10–15 seconds: MAKING FRESH PASTA
+
+The woman rolls the pasta dough using a long wooden rolling pin. Close-up shots show her hands working the dough across the flour-covered table. The Grim Reaper stands beside her, holding his scythe.
+
+15–20 seconds: THE UNUSUAL PASTA DRYING RACK
+
+The Grim Reaper holds his long scythe horizontally while the elderly woman carefully hangs long strips of freshly made pasta over its wooden handle. The skeletal hands of the mysterious figure hold the scythe steady as the pasta hangs naturally.
+
+20–25 seconds: PREPARING THE SAUCE
+
+The elderly woman stands beside a large black cooking pot filled with rich red tomato sauce. Fresh bread and garlic sit on the wooden table. The Grim Reaper watches as she prepares the meal. Show close-up shots of the steaming sauce and fresh ingredients.
+
+25–30 seconds: DINNER IS READY
+
+The scene transitions to the outdoor courtyard beneath a beautiful green grapevine pergola. The Grim Reaper sits at a rustic wooden dining table. A stack of white ceramic plates is placed in front of him. The elderly woman prepares to serve freshly cooked pasta.
+
+30–35 seconds: SERVING THE FEAST
+
+The woman uses wooden serving utensils to place freshly cooked pasta onto a white ceramic plate. The Grim Reaper reaches toward the food with his skeletal hand. A large bowl of red tomato pasta and freshly baked bread sit on the table.
+
+35–40 seconds: THE GRIM REAPER ENJOYS HIS MEAL
+
+The Grim Reaper sits at the outdoor table, holding a plate of pasta in his skeletal hands. The elderly woman stands beside him, smiling. Another black-robed figure appears nearby, holding a traditional scythe.
+
+40–45 seconds: THE FINAL DINNER
+
+Close-up cinematic shots show the Grim Reaper enjoying his pasta with a fork. The elderly woman sits beside him while another mysterious hooded figure joins the gathering. The final shot reveals the unusual dinner companions enjoying a peaceful meal beneath the grapevine-covered pergola.
+
+Visual Quality:
+
+Photorealistic details, realistic skeletal hands, natural human movements, detailed weathered black robes, authentic rustic stone farmhouse, wooden ceiling beams, hanging garlic, flour-covered table, fresh pasta, rich tomato sauce, freshly baked bread, green grapevines, natural daylight, cinematic depth of field and smooth camera movements.
 ```
 
 </details>
@@ -3010,342 +3213,6 @@ Train always moves forward. Same carriage and passengers throughout.
 28–30s Train keeps moving past the pyramid. Soft announcement: “Welcome to 2500 BC.” Ends naturally.
 
 Diegetic sound only. Light changes with each era through the left window. Every jump is a real 3D mist tunnel, not an edit.
-```
-
-</details>
-
-<a id="seedance-man-werewolf-transformation-forest"></a>
-### 雾林中男子变身狼人
-
-<a href="https://x.com/AIwithWania/status/2101908482073252349"><img src="../../previews/seedance-man-werewolf-transformation-forest.jpg" width="360"></a>
-
-用带秒数的分段节拍表把变身拆成连续的几个阶段，并要求保持同一张脸和同一身份。禁止切镜、突变和血腥保证变身过程连贯，结尾的数量约束要求恰好一人变身为一只狼人，防止出现重复主体。
-
-Seedance 2.5 · 文生视频 · 出处: [@AIwithWania on X](https://x.com/AIwithWania/status/2101908482073252349) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`werewolf`](tags.md#tag-werewolf) [`transformation`](tags.md#tag-transformation) [`night-forest`](tags.md#tag-night-forest) [`identity-lock`](tags.md#tag-identity-lock)
-
-<details><summary><b>提示词</b></summary>
-
-```text
--
-
-Create a  cinematic dark-fantasy transformation in 16:9. A realistic adult man with short dark hair, light stubble and black clothes stands alone in a cold, foggy pine forest at night. Keep the SAME face, body, hairstyle and identity throughout.
-
-0–3s: Medium frontal shot. He bends forward slightly, holding both sides of his head, breathing heavily. Slow push-in. Blue-grey moonlight and drifting fog.
-
-3–6s: Tight close-up. His jaw clenches, expression intensifies and eyes gradually glow amber-orange. Fur appears around temples, cheeks and neck; ears slowly become pointed.
-
-6–10s: Continuous realistic transformation: face turns wolf-like, jaw extends, teeth sharpen, dark brown-grey fur spreads across head, shoulders, arms and torso. Body grows taller and more muscular. No instant morph, cuts, blood or gore.
-
-10–12s: Camera pulls back to reveal one fully transformed realistic werewolf with glowing amber eyes, thick fur, muscular body, clawed hands, wolf-like legs and a natural tail. Full moon behind the trees.
-
-12–15s: Dramatic full-body wide shot. The werewolf stands in fog, breathing heavily, fur moving in the wind, then slowly raises its head toward the moon.
-
-Style: ultra-realistic live-action, cinematic VFX, volumetric moonlight, deep shadows, realistic fur, natural anatomy, depth of field, subtle motion blur and film grain. Sound: forest wind, heavy breathing, low bass rumble, transformation sounds and deep growl. Exactly ONE man transforms into ONE werewolf. No duplicates, extra creatures, extra limbs, cartoon look or deformed anatomy.
-```
-
-</details>
-
-<a id="seedance-medieval-girl-dragon-pancakes"></a>
-### 中世纪少女与绿龙在庭院中煎薄饼
-
-<a href="https://x.com/Arzoo12sh/status/2117089440489431112"><img src="../../previews/seedance-medieval-girl-dragon-pancakes.jpg" width="360"></a>
-
-提示词按顺序写出分镜（近景煎饼、空中翻饼、品尝、龙低头），并用写实与金色黄昏等风格词锁定画面，使人物在各镜头中保持一致。对龙的翠绿鳞片和发光金眼做细致描述，让角色外观更稳定。
-
-Seedance 2.5 · 文生视频 · 出处: [@Arzoo12sh on X](https://x.com/Arzoo12sh/status/2117089440489431112) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`fantasy`](tags.md#tag-fantasy) [`dragon`](tags.md#tag-dragon) [`food`](tags.md#tag-food) [`golden`](tags.md#tag-golden)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a stunning 30-second cinematic fantasy video in ultra-realistic 4K quality.
-A beautiful young woman wearing a traditional medieval dress is preparing pancakes in a charming medieval village courtyard. A giant friendly green dragon with detailed emerald scales, glowing golden eyes, and expressive facial features stands beside her, curiously watching her cook.
-The woman prepares fresh pancakes on a hot outdoor cooking pan. Show close-up shots of the pancakes cooking, golden sunlight shining across the courtyard, and a pancake playfully flying through the air. She stacks the freshly cooked pancakes on a beautiful vintage plate and tastes one while the friendly dragon watches with excitement.
-In the final scene, the dragon happily lowers its enormous head toward the food while the woman smiles.
-Visual style: Photorealistic fantasy, cinematic storytelling, warm golden-hour lighting, detailed medieval environment, realistic character movements, expressive dragon animation, smooth camera transitions, professional filmmaking, shallow depth of field.
-Duration: 30 seconds.
-Aspect ratio: 9:16 vertical.
-Quality: 4K ultra-realistic.
-No text, no subtitles, no watermark.
-```
-
-</details>
-
-<a id="seedance-meteor-crash-armored-warrior"></a>
-### 装甲战士从燃烧的陨石坑中走出
-
-<a href="https://x.com/NoOneIsHere2603/status/2106981270085656888"><img src="../../previews/seedance-meteor-crash-armored-warrior.jpg" width="360"></a>
-
-重复出现的角色锁定描述固定了脸、发型、装甲、配色和武器，让全片人物保持一致。把 30 秒动作拆成每 5 秒一段的时间节拍，每段单独写明镜头运动，长段打斗因此更清晰。
-
-Seedance 2.5 · 文生视频 · 出处: [@NoOneIsHere2603 on X](https://x.com/NoOneIsHere2603/status/2106981270085656888) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`meteor`](tags.md#tag-meteor) [`robots`](tags.md#tag-robots) [`character-lock`](tags.md#tag-character-lock) [`timed-beats`](tags.md#tag-timed-beats)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-VISUAL STYLE: Ultra-cinematic science fiction, photorealistic CGI, dark futuristic city at night, dramatic blue-orange lighting, realistic smoke, fire, sparks, debris, atmospheric rain, powerful camera movement, high-detail environments, blockbuster action-film quality.
-
-MAIN CHARACTER: One mysterious adult male warrior, athletic build, short dark hair, black futuristic armored suit with subtle glowing blue energy lines, metallic boots and gloves. His face, hairstyle, armor design, colors, body proportions, and weapon configuration must remain 100% identical throughout the entire video.
-
-0–5 SECONDS
-
-A gigantic burning meteor crashes into an abandoned futuristic city street at night. The camera follows the meteor from the sky as it impacts the exact center of the street, creating a powerful shockwave. Cars are pushed aside, windows shatter, smoke and sparks fill the air.
-
-5–10 SECONDS
-
-Without changing location, the camera moves closer to the smoking meteor. The cracked surface begins glowing blue from within and slowly splits apart. The same mysterious armored man steps out from inside the meteor and stands in the crater as smoke moves around him.
-
-10–15 SECONDS
-
-Before he can move, several hostile futuristic combat robots emerge from the surrounding smoke and buildings, forming a circle around him. He slowly looks around, raises his right hand, and blue energy begins traveling through the glowing lines of his armor.
-
-15–20 SECONDS
-
-His armor activates with mechanical components unfolding naturally over his arms and shoulders. He suddenly charges forward from the exact position where he was standing. He strikes the nearest robot, spins into another, and sends it crashing into a parked vehicle. The other robots immediately attack him.
-
-20–25 SECONDS
-
-The largest robot charges from directly behind him. The man turns at the last moment, catches its massive fist with both hands, and releases a concentrated blue energy shockwave. The robot is thrown backward through the same street, destroying several already-damaged vehicles and walls.
-
-25–30 SECONDS
-
-The dust slowly clears. The man remains standing in the crater, breathing heavily, with the same damaged-but-intact armor. He looks upward toward the sky. The camera follows his gaze and reveals a second gigantic meteor entering the atmosphere, far larger than the first.
-
-End on his face as blue light from the approaching meteor reflects across his armor.
-```
-
-</details>
-
-<a id="seedance-miniature-witch-halloween-pumpkin-chase"></a>
-### 小女巫抱着发光南瓜坐在落叶船上
-
-<a href="https://x.com/ImaStudio_ai/status/2104881979485463035"><img src="../../previews/seedance-miniature-witch-halloween-pumpkin-chase.jpg" width="360"></a>
-
-按时间节拍分段（开场、追逐、落叶船、幽灵、结尾特写），并锁定角色外观描述，让帽子、雨衣和雨靴在整段视频中保持一致。低角度微距镜头加上明确的比例反差，让小人物看起来像真实雨夜街道中的微缩场景。
-
-Seedance 2.5 · 文生视频 · 出处: [@ImaStudio_ai on X](https://x.com/ImaStudio_ai/status/2104881979485463035)
-
-[`miniature`](tags.md#tag-miniature) [`stop-motion`](tags.md#tag-stop-motion) [`halloween`](tags.md#tag-halloween) [`character-consistency`](tags.md#tag-character-consistency)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 15-second, 16:9, 24fps high-quality miniature fantasy animation.
-Overall style: miniature stop-motion animation × photorealistic macro environment × cute Halloween fantasy.
-The world should feel like a handcrafted animated character placed inside a highly realistic macro environment: wet pavement, shallow depth of field, giant raindrops, oversized fallen leaves, and strong scale contrast between the tiny character and the real-world surroundings.
-The overall mood should be warm, cute, mysterious, and cinematic, never scary, bloody, or childish.
-Character Consistency
-Keep the exact same miniature witch girl throughout the entire video.
-She is palm-sized, with:
-short black hair
-a slightly crooked black pointed witch hat
-orange raincoat
-black tights
-small red rain boots
-Strictly preserve her:
-face
-hairstyle
-outfit
-body proportions
-scale
-overall identity
-She should have a refined handcrafted stop-motion look, while the environment remains highly photorealistic.
-0–2.5s | Hook
-Halloween night after the rain.
-Use an extremely low-angle macro shot close to the wet cobblestone street. Warm orange streetlights create large, soft bokeh in the distance.
-The tiny witch stands beside a puddle holding a miniature black umbrella.
-Suddenly, a small glowing jack-o’-lantern floats past her in the rainwater, emitting a warm orange glow.
-She pauses in surprise, looks up, and immediately starts chasing it.
-Use a subtle cinematic push-in.
-2.5–5.5s | Chase
-Low-angle lateral tracking shot.
-The tiny witch runs quickly along the wet street, chasing the drifting glowing pumpkin.
-Huge maple leaves, giant raindrops, and thin twigs pass around her like oversized obstacles.
-She jumps across a narrow stream of water.
-Her raincoat and short hair move naturally in the strong breeze.
-Keep the glowing pumpkin visible ahead of her, drifting continuously with the current.
-5.5–9s | Leaf Boat
-The pumpkin drifts into a deeper puddle.
-The witch jumps onto a giant orange-red maple leaf and uses it as a tiny boat.
-She holds a thin twig like a pole and gently pushes herself forward.
-The camera moves close to the water surface and follows the leaf boat.
-Show warm orange reflections, realistic water surface tension, ripples from raindrops, and the leaf softly rocking with the water.
-9–12s | Friendly Ghosts
-Two or three tiny translucent ghosts with warm white glow gently rise above the water.
-They must look cute and friendly, never frightening.
-They resemble soft floating light spirits.
-The ghosts circle around the witch once, then fly toward the glowing pumpkin as if guiding her.
-The witch smiles with surprise and reaches forward.
-12–15s | Final Hero
-The witch finally catches and hugs the glowing jack-o’-lantern.
-Its warm orange light illuminates her face, clothes, nearby raindrops, and the wet leaf.
-Slowly pull the camera back.
-She sits i
-```
-
-</details>
-
-<a id="seedance-orc-warlord-rallying-speech"></a>
-### 兽人首领在电影感特写中激励军队
-
-<a href="https://x.com/Uncanny_Harry/status/2087589869354672222"><img src="../../previews/seedance-orc-warlord-rallying-speech.jpg" width="360"></a>
-
-参考图锁定角色外形，参考视频提供表演、动作和台词，因此演技来自视频而不是文字。明确的不加音乐指令让音频只保留语音和环境声。
-
-Seedance 2.5 · 参考生视频 · 出处: [@Uncanny_Harry on X](https://x.com/Uncanny_Harry/status/2087589869354672222)
-
-[`orc`](tags.md#tag-orc) [`performance-transfer`](tags.md#tag-performance-transfer) [`reference-video`](tags.md#tag-reference-video) [`fantasy`](tags.md#tag-fantasy) [`speech`](tags.md#tag-speech)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A cinematic close up of an orc warlord giving a rallying speech to his army of orcs. Transfer the performance, movement and audio from Video 1 onto the the character Image 1. Do not add any music
-```
-
-</details>
-
-<a id="seedance-pov-driving-2050-flying-traffic"></a>
-### 2050年女子驾车穿越飞行车流
-
-<a href="https://x.com/Just_sharon7/status/2112913908617158822"><img src="../../previews/seedance-pov-driving-2050-flying-traffic.jpg" width="360"></a>
-
-固定的仪表盘车内视角与高空跟拍镜头交替出现，让空中车流显得习以为常，司机几乎无动于衷。分段时间码、硬切结构，加上针对脸部和发色漂移的负面提示，保证多个镜头之间人物一致。
-
-Seedance 2.5 · 文生视频 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2112913908617158822) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`pov`](tags.md#tag-pov) [`sci-fi`](tags.md#tag-sci-fi) [`flying-cars`](tags.md#tag-flying-cars) [`dashboard-camera`](tags.md#tag-dashboard-camera)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-TITLE: POV — DRIVING IN 2050
-
-Create a 10-second ultra-photorealistic futuristic video showing a beautiful young woman casually driving along a highway in the year 2050, while hundreds of autonomous flying vehicles travel overhead in perfectly organized aerial traffic lanes.
-
-MAIN CHARACTER — STRICT IDENTITY CONSISTENCY
-
-A beautiful 23-year-old woman with long, straight pastel-pink hair, delicate facial features, realistic fair skin with visible natural texture, soft pink makeup, and subtle glossy lips.
-
-She wears:
-A fitted blue denim sleeveless top.
-A futuristic metallic silver choker necklace.
-Bright blue statement earrings.
-A black seatbelt across her chest.
-
-Maintain her exact face, hairstyle, outfit, proportions, and accessories throughout.
-
-SCENE 1 — 0:00–0:02 | INSIDE THE CAR
-Start with a fixed dashboard-mounted smartphone camera facing the woman from the passenger side.
-
-She sits behind the steering wheel of a modern luxury vehicle, driving casually.
-
-Warm golden-hour sunlight streams through the side window, illuminating her pink hair and face.
-
-She looks ahead at the road, then briefly glances toward the camera with a subtle, amused smile.
-
-The vehicle interior is realistic, with black leather seats, a dark roof, and natural windshield reflections.
-
-SCENE 2 — 0:02–0:04 | THE FUTURISTIC HIGHWAY REVEAL
-
-Hard cut to a spectacular elevated wide-angle view of a massive multilane highway at sunset.
-A dark luxury SUV drives along the nearly empty highway.
-
-Above the highway, hundreds of futuristic autonomous flying vehicles hover and travel in tightly organized aerial traffic lanes.
-
-The flying vehicles have compact aerodynamic bodies, metallic silver and dark-gray surfaces, and advanced concealed propulsion systems.
-
-They move smoothly in synchronized formations, maintaining precise distances from one another.
-
-Some fly directly above the highway while others stretch toward the horizon, creating a dense futuristic transportation network.
-
-Golden sunlight reflects off their metallic surfaces.
-
-SCENE 3 — 0:04–0:06 | BACK TO THE DRIVER
-
-Hard cut back to the same dashboard camera angle.
-
-The pink-haired woman continues driving completely unfazed by the extraordinary traffic system outside.
-She rests one hand naturally on the steering wheel and looks toward the windshield with a playful, slightly impressed expression.
-
-Sunlight shifts across her face as the vehicle moves.
-
-Her facial movements are subtle, natural, and believable.
-
-SCENE 4 — 0:06–0:08 | MASSIVE AERIAL TRAFFIC
-
-Cut to a dramatic elevated tracking shot following the dark SUV along the highway.
-
-The camera reveals an enormous formation of flying vehicles stretching across the sky.
-
-Several vehicles glide directly above the camera while hundreds more move across multiple aerial levels.
-The futuristic traffic looks technologically advanced but physically believable.
-
-Below, the dark SUV continues along the sunlit road, appearing tiny beneath the immense aerial transportation network.
-
-Warm orange sunlight, long road shadows, atmospheric haze, and realistic metallic reflections create a spectacular cinematic atmosphere.
-
-SCENE 5 — 0:08–0:10 | FINAL REACTION
-
-Cut back inside the car.
-
-The same pink-haired woman looks toward the camera and gives a small, knowing smile before returning her attention to the road.
-
-Golden sunlight illuminates her face.
-
-End on her calm, confident expression.
-CAMERA AND VISUAL STYLE
-
-Authentic smartphone dashboard-camera footage for interior shots.
-
-Spectacular aerial cinematography for exterior shots.
-
-Realistic handheld micro-vibrations inside the moving car.
-
-Natural sunlight, believable shadows, and atmospheric depth.
-
-Photorealistic flying vehicles with convincing scale, movement, and reflections.
-
-Smooth aerial tracking with realistic motion blur.
-Warm sunset color palette.
-Natural skin texture, visible pores, realistic hair movement.
-Strong contrast between ordinary everyday driving and extraordinary futuristic transportation.
-ON-SCREEN TEXT
-Small, simple white text reading "2050" positioned near the top center throughout the video.
-AUDIO
-Natural road noise, soft futuristic electric propulsion hums, subtle wind sounds, and a dreamy futuristic electronic soundtrack.
-NEGATIVE PROMPT
-
-No cartoon rendering, no anime, no video-game graphics, no artificial CGI-looking humans, no face morphing, no changing hair color, no inconsistent outfits, no distorted steering wheel, no extra fingers, no unrealistic flying vehicle collisions, no chaotic flight patterns, no flickering objects, no unnatural facial expressions, no excessive neon lighting, no dark nighttime setting.
-
-FINAL GOAL
-
-Make the video feel like an authentic viral social media clip recorded in the year 2050, where flying cars have become so ordinary that the woman barely reacts to hundreds of them passing overhead.
-
-#DomoAI #DomoAICPP
-```
-
-</details>
-
-<a id="seedance-red-haired-heroine-golem-chase-floating-islands"></a>
-### 红发女英雄逃离石像巨人，开启浮岛秘境
-
-<a href="https://x.com/laviniavelle/status/2109868479713083637"><img src="../../previews/seedance-red-haired-heroine-golem-chase-floating-islands.jpg" width="360"></a>
-
-提示词按镜头顺序写成清晰的节拍，从追逐、激活遗迹符文、金色护盾格挡，到开门揭示秘境。明确写出服装、发光法杖和光线，让女主角在多个镜头之间保持一致。
-
-Seedance 2.5 · 文生视频 · 出处: [@laviniavelle on X](https://x.com/laviniavelle/status/2109868479713083637) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`fantasy`](tags.md#tag-fantasy) [`action`](tags.md#tag-action) [`magic`](tags.md#tag-magic) [`snow-forest`](tags.md#tag-snow-forest)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A cinematic fantasy adventure video featuring a brave red-haired heroine wearing a brown leather jacket and dark pants, running through a snowy forest while holding a glowing magical staff. She is being pursued by giant, menacing stone golems with glowing purple eyes and cracks of fire on their bodies. She enters ancient ruins, activates glowing magical runes on a stone pillar, and summons a golden circular shield barrier to block the attacking golems. After defending herself, she turns, opens massive stone gates, and reveals a breathtaking magical landscape with floating islands, cascading waterfalls, rivers, and a vibrant starry purple sky in the distance. Cinematic lighting, epic orchestral fantasy music, 4k resolution.
 ```
 
 </details>

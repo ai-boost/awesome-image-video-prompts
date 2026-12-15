@@ -1,6 +1,6 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 230 条 · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
+[返回目录](../../README_zh.md) · 全部 234 条 · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
 
 <a id="gpt-image-flat-vector-city-travel-poster-template"></a>
 ### 适用任意城市的扁平矢量旅行海报模板
@@ -1377,6 +1377,43 @@ Make every city visually unique. Change the viewpoint, composition, landmark pla
 
 Negative:
 No photorealism, realism, watercolor, painterly brushwork, gradients, heavy shadows, cinematic lighting, paper texture, clutter, landmark collage, crowds, oversized characters, dominant hero character, repetitive café scenes, generic tourist-poster layouts, copied compositions or unnecessary decoration.
+```
+
+</details>
+
+<a id="gpt-image-2-6-cairo-minarets-geometric-poster"></a>
+### 开罗宣礼塔，上半张照片，下半几何海报
+
+<a href="https://x.com/ZaraIrahh/status/2124087683983257695"><img src="../../previews/gpt-image-2-6-cairo-minarets-geometric-poster.jpg" width="360"></a>
+
+提示词先锁定版式：3:4 画布严格二等分，并要求上半部分保持原照片不变，下半部分只用照片中的主体特征重新构成几何图形。配色直接取自原图，并指定解构瑞士设计等设计流派，使下半部分克制且与上半部分呼应。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@ZaraIrahh on X](https://x.com/ZaraIrahh/status/2124087683983257695) · 398 赞，统计于 2026-12-15
+
+[`poster`](tags.md#tag-poster) [`swiss-design`](tags.md#tag-swiss-design) [`geometric-art`](tags.md#tag-geometric-art) [`architecture`](tags.md#tag-architecture)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+From the image I uploaded, create a premium artistic poster in a vertical 3:4 aspect ratio, divided precisely into two equal halves (50/50).
+
+Top Half: Preserve the original subject, composition, textures, and natural lighting of the uploaded image. Apply only subtle color adjustments to achieve an artistic photographic aesthetic. Do not distort, modify, or alter the subject in any way.
+
+Bottom Half: Transform the most distinctive features of the image into an abstract, minimalist geometric symbol system that still makes the original subject recognizable. Use modular geometric shapes, curves, negative space, technical grids, fine lines, and small graphic symbols inspired by Deconstructed Swiss Design, Post-digital Graphic Design, and Generative Symbol Systems.
+
+Use a color palette sampled directly from the original image, with a lightly textured warm ivory paper background. Maintain a spacious, refined, and sophisticated layout.
+
+Both halves must be visually connected through shapes, colors, and concepts, creating the impression of a contemporary art exhibition poster.
+
+Mandatory Requirements:
+
+* The poster must be divided into exactly two equal halves (50/50).
+
+* The top half must retain the original photograph.
+
+* The bottom half must feature abstract graphics developed directly from the subject.
+
+* Do not use random decorative shapes or unrelated graphic elements.
 ```
 
 </details>
@@ -4020,6 +4057,36 @@ Ultra-realistic, 8K, ultra-detailed, commercial food photography, premium Korean
 
 </details>
 
+<a id="gpt-image-2-6-blooming-poise-split-panel-poster"></a>
+### 红裙模特的照片与剪纸微景观双拼海报
+
+<a href="https://x.com/Just_sharon7/status/2131602577074577627"><img src="../../previews/gpt-image-2-6-blooming-poise-split-panel-poster.jpg" width="360"></a>
+
+提示词把画面平分为两半：上半部分保留参考照片中的人物、服装和姿态，呈现真实摄影；下半部分把同一人物重建为叠层剪纸雕塑，置于波浪边框的窗口中。固定的配色、主题与标题槽位，加上象牙色纸张底纹和套准标记，把两部分统一为一套编辑风格。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2131602577074577627) · 182 赞，统计于 2026-12-15
+
+[`split-panel`](tags.md#tag-split-panel) [`paper-cut`](tags.md#tag-paper-cut) [`diorama`](tags.md#tag-diorama) [`editorial-poster`](tags.md#tag-editorial-poster)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [ACCENT COLOR] as the dominant palette.
+Upper panel — Photographic reality (50%)
+Display the original reference photograph, preserving the subject's identity, outfit, pose, proportions, accessories and distinctive visual features. Use realistic textures, soft natural lighting, balanced composition and premium editorial photography.
+Lower panel — Artistic reinterpretation (50%)
+Reimagine the same subject as an intricate handcrafted 3D paper-cut diorama inside an organic scalloped window. Surround the subject with layered paper sculptures inspired by [ENVIRONMENT OR THEME].
+Preserve recognizable details, colors and silhouette. Use curved paper edges, realistic paper thickness, tactile textures, overlapping layers and delicate ambient shadows.
+Graphic design details
+Use a warm ivory textured paper background, thin circular construction lines, geometric registration marks, miniature illustrated icons representing the subject, small color swatches, subtle botanical motifs and restrained vintage serif typography.
+Add a small title reading [TITLE] and edition number [EDITION NUMBER].
+Maintain a cohesive visual relationship between both panels.
+Mood: [EMOTIONAL TONE]. Premium contemporary editorial design, handcrafted paper engineering, sophisticated art direction, museum-quality collectible print.
+Negative prompt: No watermarks, random text, distorted anatomy, unnecessary objects or cluttered composition.
+```
+
+</details>
+
 <a id="gpt-image-porsche-911-gt3-rs-yellow-poster"></a>
 ### 黄色保时捷911 GT3 RS海报，超高窄体标题
 
@@ -4372,6 +4439,64 @@ global advertising quality
 OOH billboard ready
 social media ready
 Behance-level visual design
+```
+
+</details>
+
+<a id="gpt-image-2-6-holiday-cheer-poster"></a>
+### 抱礼物的圣诞小女孩海报
+
+<a href="https://x.com/Just_sharon7/status/2125520256022216961"><img src="../../previews/gpt-image-2-6-holiday-cheer-poster.jpg" width="360"></a>
+
+提示词把画面分为上方原图和下方几何化重绘两部分，并固定姿势、视角和位置，让两半看起来是同一场景。指定五色色板和两行衬线标题，使下半部分保持统一的复古风格。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2125520256022216961) · 171 赞，统计于 2026-12-15
+
+[`christmas`](tags.md#tag-christmas) [`mid-century`](tags.md#tag-mid-century) [`chibi`](tags.md#tag-chibi) [`geometric`](tags.md#tag-geometric)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a sophisticated 3:4 vertical editorial poster using the uploaded photograph. Divide the composition horizontally into two approximately equal sections, connected by a clean, seamless horizontal boundary.
+
+UPPER HALF — ORIGINAL PHOTOGRAPH
+
+Use the uploaded photograph directly as the photographic layer, preserving its original composition, people or objects, colors, lighting, and visual atmosphere.
+
+Scale the photograph proportionally to fit within the upper section, ensuring the entire image remains visible without cropping or distortion. If the aspect ratios differ, fill the remaining space with warm ivory margins.
+
+LOWER HALF — RETRO GEOMETRIC ILLUSTRATION OF THE SAME SCENE
+
+Reinterpret the same photographic scene as a mid-century modernist editorial illustration.
+
+Preserve the most recognizable subjects, poses, perspectives, and spatial relationships, ensuring that the illustration is immediately identifiable as a stylized interpretation of the photograph above.
+
+Simplify visual forms using circular arcs, geometric sectors, translucent overlapping color blocks, and a few delicate compositional lines. Eliminate unnecessary background details and visual clutter.
+
+Use a warm ivory paper background, subtle vintage printing grain, and soft ink textures, evoking the sophisticated aesthetic of a vintage design magazine's special-edition cover.
+
+TITLE & COLOR SWATCHES
+
+Automatically generate a meaningful two-word English title inspired by the photograph's subject and atmosphere.
+
+Position the title in the upper-left corner of the illustration section using large, high-contrast serif typography, arranged across two lines, with one word per line.
+
+First line: Use a deep, dark color.
+Second line: Use the most distinctive accent color extracted from the original photograph.
+
+Reserve dedicated negative space for the typography and position the main illustrated subject slightly to the right of center.
+
+Extract five representative colors from the original photograph, including a dominant color, secondary color, accent color, dark tone, and light tone.
+
+Use this carefully curated palette throughout the lower illustration. Display the five colors as a neatly arranged vertical column of evenly spaced, small circular swatches in the lower-left corner of the illustration section.
+
+OVERALL AESTHETIC
+
+Mid-century modernism, vintage editorial design, geometric abstraction, sophisticated typography, harmonious color relationships, tactile paper textures, subtle printing imperfections, balanced negative space, and timeless artistic elegance.
+
+The only visible text should be the automatically generated two-word English title.
+
+Final output: One complete, cohesive 3:4 vertical artistic poster that celebrates the relationship between authentic photography, geometric illustration, typography, and color.
 ```
 
 </details>
@@ -6628,108 +6753,6 @@ Gemini Nano Banana 2 on Yapper.
 Prompt: A cinematic underwater movie poster showing a young man slowly sinking in deep ocean water. The composition is split into three horizontal cinematic frames. In the top frame, a close-up of the man’s face underwater with small air bubbles escaping from his mouth, soft sunlight rays penetrating from the surface above, illuminating floating particles in the water. In the middle frame, a medium shot of the man floating weightlessly underwater, wearing a loose white shirt and dark pants, his hair and clothes drifting naturally with the water currents, dramatic volumetric light beams from above. In the bottom frame, a wide shot showing the man alone in the vast deep blue ocean abyss, surrounded by darkness and fading light rays, creating a sense of scale and isolation.
 Atmosphere is emotional, mysterious, and cinematic. Deep teal and blue color grading, soft foggy underwater diffusion, ultra-realistic water physics, bubbles and particles, dramatic lighting, shallow depth of field, high contrast, IMAX movie poster style, 8k, hyper-realistic photography.
 Minimal movie title text at the bottom: “BEYOND THE DEPTHS”, elegant cinematic typography.
-```
-
-</details>
-
-<a id="nano-banana-car-ad-poster-template"></a>
-### 四款汽车广告海报：Scorpio N、Swift、i20、Seltos
-
-<a href="https://x.com/Diplomeme/status/2041366564516368436"><img src="../../previews/nano-banana-car-ad-poster-template.jpg" width="360"></a>
-
-将车辆锁定在 3/4 前视角并在地面加入倒影，每段文字都有固定的角落或边缘位置，因此同一模板可以套用到不同品牌。ARRI Alexa Mini LF、50mm 变形镜头和浅景深等摄影参数让成片接近商业广告摄影。
-
-Nano Banana 2 · 文生图 · 出处: [@Diplomeme on X](https://x.com/Diplomeme/status/2041366564516368436) · 117 赞，统计于 2026-10-29
-
-[`automotive`](tags.md#tag-automotive) [`commercial-poster`](tags.md#tag-commercial-poster) [`template`](tags.md#tag-template) [`typography`](tags.md#tag-typography)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Hyper-realistic professional automotive commercial ad poster. [BRAND] [MODEL] in [COLOR] parked at a perfect 3/4 front angle on [SURFACE]. Background: [ENVIRONMENT]. [WEATHER/ATMOSPHERE]. The car hyper-detailed — every panel line sharp, all lights on and glowing, [SIGNATURE DESIGN DETAIL] catching [LIGHT SOURCE], alloy wheels clean and sharp, car reflection visible on [SURFACE] below. [ATMOSPHERE DETAIL — mist / dust / rain / stars].
-Typography: top left — [BRAND] logo white. Center — “[MODEL NAME]” in large bold white. Bottom left — “[HEADLINE TAGLINE]” in italic serif white. Below — “[ENGINE · FEATURE · FEATURE]” in 8px tracked caps white. Bottom right — “Starting [PRICE]*” white. Thin horizontal rule separating tagline from specs. Bottom center — “[BRAND WEBSITE]” 7px tracked caps. Left edge vertical — “[MODEL · YEAR]” 7px white rotated 90 degrees.
-Lighting: [MAIN LIGHT SOURCE], strong specular on car panels, all brand lights illuminated, [MOOD LIGHT — warm amber / cold blue / golden sunrise / storm dramatic]. Mood: [MOOD]. Shot on ARRI Alexa Mini LF, 50mm anamorphic, shallow DOF, HDR, professional automotive ad campaign poster, 4:5 portrait.
-
-Fill details
-
-
-https://
-prmpt.bio/diplomeme/auto
-motive-commercial-posters?ref=creator_MU38OJbi
-…
-```
-
-</details>
-
-<a id="gpt-image-sahara-double-exposure-travel-poster"></a>
-### 撒哈拉双重曝光旅行海报与行走的女子
-
-<a href="https://x.com/AiwithLariab/status/2106607115733553225"><img src="../../previews/gpt-image-sahara-double-exposure-travel-poster.jpg" width="360"></a>
-
-提示词先指定双重曝光剪影风格，再逐项列出沙丘、绿洲、石塔和驼队，让风景融进人物侧脸轮廓。同时锁定服装、4:5 比例、象牙色纸张留白和无文字。
-
-GPT Image 2.5 · 文生图 · 出处: [@AiwithLariab on X](https://x.com/AiwithLariab/status/2106607115733553225) · 116 赞，统计于 2026-10-28
-
-[`travel-poster`](tags.md#tag-travel-poster) [`double-exposure`](tags.md#tag-double-exposure) [`desert`](tags.md#tag-desert) [`silhouette`](tags.md#tag-silhouette) [`golden-hour`](tags.md#tag-golden-hour)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a premium cinematic travel poster in a sophisticated double-exposure / silhouette collage style. A stylish young adult woman walking toward the right side of the frame, wearing a beige wide-brimmed safari hat, dark sunglasses, elegant white oversized button-up shirt with rolled sleeves, high-waisted cream trousers, white sneakers, and a small brown leather crossbody bag. Preserve realistic human proportions and natural walking posture.
-Behind and partially merged into the woman’s silhouette is a breathtaking golden Sahara desert landscape at sunset: vast rolling sand dunes, dramatic layered mountains, warm orange sunlight, a glowing sun near the horizon, palm trees surrounding a small desert oasis, traditional desert village architecture, ancient stone towers, tents, and a small camel caravan crossing the dunes.
-The desert landscape forms an artistic human-profile silhouette on the left side, seamlessly blending into the woman's walking composition on the right. Elegant paint-splash and ink-brush edges around the landscape, subtle dust particles, soft atmospheric haze, warm golden-hour lighting, luxury travel editorial aesthetic, sophisticated minimal composition.
-Background: clean warm ivory/cream paper texture with large negative space on the right and lower area. High-end tourism campaign poster, artistic commercial photography, photorealistic desert details, realistic fabric texture, cinematic depth, refined composition, premium magazine advertising style.
-Composition: vertical 4:5, full-body woman on the right, desert silhouette dominating the left, balanced negative space, clean edges, no text, no logo, no watermark, ultra-detailed, high resolution.
-```
-
-</details>
-
-<a id="gpt-image-streetwear-own-ground-poster"></a>
-### 街头海报，巨型 OWN GROUND 字体与仰拍球鞋
-
-<a href="https://x.com/MrLarus/status/2118009126718771429"><img src="../../previews/gpt-image-streetwear-own-ground-poster.jpg" width="360"></a>
-
-提示词是带方括号槽位的模板，可替换品牌、标题、姿势和配色，并直接点名印刷质感（网点、撕纸、复印颗粒、套印错位）。把仰拍的运动鞋透视与超大窄体字母组合成一个互动焦点，模型就能围绕它搭建整张版面。
-
-GPT Image 2.5 · 文生图 · 出处: [@MrLarus on X](https://x.com/MrLarus/status/2118009126718771429) · 116 赞，统计于 2026-11-10
-
-[`streetwear`](tags.md#tag-streetwear) [`typography`](tags.md#tag-typography) [`collage`](tags.md#tag-collage) [`editorial`](tags.md#tag-editorial)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a high-impact 9:16 vertical street culture editorial poster.
-
-Customize:
-- Brand: [BRAND NAME]
-- Headline: [MAIN TITLE]
-- Subject: [PERSON / OUTFIT / OBJECT]
-- Action & Perspective: [POSE / CAMERA ANGLE]
-- Visual Interaction: [TYPOGRAPHY OVERLAP / EXTREME PERSPECTIVE / MOTION COLLAGE / OBJECT STACKING]
-- Colors: [COLOR PALETTE]
-- Supporting Text: [TAGLINE / EVENT DETAILS]
-
-Visual Style
-
-Blend authentic streetwear photography, oversized experimental typography, 90s–2000s punk zine aesthetics, grunge editorial design, and analog print collage.
-
-Composition & Typography
-
-Build the composition around one striking interaction between the subject and giant letterforms. Use dramatic foreshortening, dynamic poses, layered cutouts, realistic occlusion, and bold asymmetrical layouts.
-
-Typography should dominate the poster with massive condensed sans-serif letters, tight spacing, intentional cropping, and strong visual hierarchy.
-
-Editorial Details & Texture
-
-Include meaningful supporting copy, small editorial labels, monochrome photo inserts, torn-paper elements, and structured information sections to create a rich, professional layout.
-
-Use bold contrasting colors, distressed ink, halftone dots, photocopy grain, subtle print misregistration, and tactile paper textures. Keep people and objects photorealistic, with natural skin, realistic fabrics, and accurate anatomy.
-
-Final Output
-
-A visually striking, information-rich street culture poster with authentic vintage print aesthetics and strong stop-scroll impact.
-
-Full-bleed 9:16 composition. Avoid generic layouts, glossy 3D effects, plastic skin, meaningless text, excessive clutter, and watermarks.
 ```
 
 </details>

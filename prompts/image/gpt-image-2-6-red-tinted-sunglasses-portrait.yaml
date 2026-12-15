@@ -1,0 +1,30 @@
+id: gpt-image-2-6-red-tinted-sunglasses-portrait
+title:
+  en: Man in red tinted sunglasses, low key studio portrait
+  zh: 红色墨镜男士的低调棚拍人像
+model: GPT Image 2.6
+mode: text-to-image
+category: portrait
+tags:
+- fashion
+- studio-lighting
+- sunglasses
+- portrait
+source:
+  name: '@rovvmut_ on X'
+  url: https://x.com/rovvmut_/status/2130514411542696435
+  credit: Heisenberg
+  likes: 156
+  captured: '2026-12-15'
+  posted: '2026-12-09'
+notes:
+  en: The prompt pins the light to one warm overhead key on a pitch black backdrop, so the black outfit fades into the dark and the lenses carry the only colour. The 85mm f/2.8 lens and the centred chest-up frame keep the portrait straight-on and editorial.
+  zh: 提示词把光线固定为一盏偏暖的顶部主光，背景纯黑，因此黑色外套融入暗部，颜色只留给镜片。85mm、f/2.8 的镜头参数加上居中的胸像构图，让人像保持正面、克制的时尚大片质感。
+prompt: |
+  Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.
+
+  Shot from a slightly low camera angle, with his chin raised, head facing directly forward, and a confident, serious expression. Perfectly centered, symmetrical chest-up composition against a completely pitch-black studio background.
+
+  Dramatic low-key studio lighting with a soft, warm overhead key light illuminating his face, highlighting natural skin texture, facial contours, and individual hair strands. Deep shadows around the neck and shoulders, with the black outfit gradually blending into the background. Subtle rectangular softbox reflections visible on the sunglasses.
+
+  Luxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.

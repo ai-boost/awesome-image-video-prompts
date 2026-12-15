@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 197 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 201 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-blonde-girl-pouts-cheek-poke"></a>
 ### 金发女孩被戳脸后撒娇委屈
@@ -997,6 +997,49 @@ Audio: Gentle flowing water, soft splashes, cheerful baby giggles, cute animal s
 
 </details>
 
+<a id="seedance-girl-waves-goodbye-baby-brother"></a>
+### 女孩在门口向弟弟挥手告别
+
+<a href="https://x.com/Zarnab_with_Ai/status/2129407213706097114"><img src="../../previews/seedance-girl-waves-goodbye-baby-brother.jpg" width="360"></a>
+
+用编号分成八个场景，每个场景只写一个动作，模型更容易按顺序生成。每个场景都重复头发、发饰、校服和连体衣的细节，让角色在镜头切换后保持一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2129407213706097114) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`baby`](tags.md#tag-baby) [`storytelling`](tags.md#tag-storytelling)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a beautiful, ultra-realistic 3D animated cinematic video in a warm, cozy family living room.
+
+A cute little girl with big expressive eyes, brown hair tied in a high bun with a red bow, wearing a red-and-blue checkered school uniform and a small red backpack, is playing with her adorable baby brother.
+
+The baby has soft curly brown hair, big sparkling eyes, chubby cheeks, and wears a cream-colored onesie with tiny teddy bear prints.
+
+Scene 1: The little girl happily waves goodbye to her baby brother while standing on a colorful puzzle play mat. Their mother sits nearby, smiling warmly.
+
+Scene 2: The little girl turns around and walks toward the open doorway with her little red backpack. The baby watches her leave with curious eyes.
+
+Scene 3: The baby starts crawling across the colorful floor mat toward the doorway, trying to follow his big sister. His mother notices him and looks surprised.
+
+Scene 4: Show an emotional close-up of the baby with big teary eyes and trembling lips, looking sad because his sister has left.
+
+Scene 5: The mother gently picks up the baby and comforts him with a loving smile.
+
+Scene 6: The mother brings colorful toys and a small ball to cheer him up. The baby slowly becomes happy again.
+
+Scene 7: The baby smiles, giggles, and crawls happily on the play mat while his mother watches lovingly.
+
+Scene 8: The little girl returns home, sees her baby brother, runs toward him, and gives him a warm, adorable hug. Both children smile happily while their mother watches them with love.
+
+Visual Style: Premium Pixar-inspired 3D animation, adorable character design, highly detailed facial expressions, realistic baby movements, soft natural sunlight, warm cinematic lighting, beautiful cozy home interior, smooth camera movements, emotional storytelling, expressive eyes, realistic fabric textures, depth of field, 4K quality.
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the video.
+```
+
+</details>
+
 <a id="seedance-glass-mall-friends-emerald-skirt-film"></a>
 ### 三位朋友在玻璃顶奢华购物中心
 
@@ -1888,6 +1931,51 @@ CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic t
 
 </details>
 
+<a id="seedance-mall-escalator-two-women"></a>
+### 两位女子在并排的商场扶梯上向下走
+
+<a href="https://x.com/Zarnab_with_Ai/status/2130125401888547178"><img src="../../previews/seedance-mall-escalator-two-women.jpg" width="360"></a>
+
+每个场景都标明序号和镜头类型，并写清服装（蓝毛衣、米色大衣、黑色连衣裙），让两个角色在多次切换后仍然好认。音效单独列出，使声音与画面一同生成。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2130125401888547178) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`pixar-style`](tags.md#tag-pixar-style) [`3d-animation`](tags.md#tag-3d-animation) [`short-film`](tags.md#tag-short-film) [`family`](tags.md#tag-family)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.
+
+Scene 1 – The Shopping Mall:
+Two women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.
+
+Scene 2 – The Humble Mother's Happiness:
+Show a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.
+
+Scene 3 – The Elegant Woman:
+Show the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.
+
+Scene 4 – A Loving Family Reunion:
+The modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.
+
+Scene 5 – A Lonely Return Home:
+Cut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.
+
+Scene 6 – The Emotional Ending:
+She slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.
+
+Visual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.
+
+Camera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.
+
+Audio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.
+
+Quality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.
+```
+
+</details>
+
 <a id="seedance-manhattan-gallery-diamond-heist"></a>
 ### 身穿黑色礼服的女子站在玻璃展柜钻石旁
 
@@ -2151,6 +2239,43 @@ Duration: 20 seconds.
 Aspect Ratio: 16:9.
 
 Important: Maintain identical character appearances, clothing, facial features, room design, lighting, and yoga mat throughout the entire video. No dialogue, no subtitles, no text, and no watermarks.
+```
+
+</details>
+
+<a id="seedance-mother-daughter-morning-routine"></a>
+### 小女孩坐在粉色床上打哈欠，床头闹钟显示07:00
+
+<a href="https://x.com/Zarnab_with_Ai/status/2129175607296843964"><img src="../../previews/seedance-mother-daughter-morning-routine.jpg" width="360"></a>
+
+提示词先固定场景和角色外观（粉色卧室、棕色卷发、暖金色台灯光），再按时间顺序列出故事段落，使多镜头短片的角色形象保持一致。结尾的视觉风格和画幅说明限定了皮克斯风格的三维画面和竖屏9:16构图。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2129175607296843964) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`family`](tags.md#tag-family) [`pixar-style`](tags.md#tag-pixar-style) [`short-film`](tags.md#tag-short-film)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.
+
+The story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.
+
+The mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.
+
+Next, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.
+
+The scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.
+
+The mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.
+
+Later, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says "I LOVE MOM."
+
+The little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.
+
+Visual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.
 ```
 
 </details>
@@ -4732,6 +4857,41 @@ Important Requirements: Maintain the same toddler's face, hairstyle, clothing, p
 
 </details>
 
+<a id="seedance-toddler-mall-3d-short-film"></a>
+### 扎双丘发髻的小女孩走过零食货架
+
+<a href="https://x.com/Zarnab_with_Ai/status/2112502546770297161"><img src="../../previews/seedance-toddler-mall-3d-short-film.jpg" width="360"></a>
+
+按场景分段书写，并用固定的角色描述（脸部、双丘发髻、粉色服装、鞋子）加一段一致性规则，让同一个小女孩在每个镜头中保持不变。一行视觉风格描述（皮克斯质感3D、浅景深、暖色调、9:16竖屏）统一了整段影片的质感。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2112502546770297161) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`pixar-style`](tags.md#tag-pixar-style) [`multi-scene`](tags.md#tag-multi-scene) [`shopping-mall`](tags.md#tag-shopping-mall)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second high-quality, cinematic 3D animated short film featuring an adorable little toddler girl with big expressive eyes, rosy cheeks, and two tiny hair buns, wearing a cute pink outfit and white shoes.
+
+Scene 1: The little girl happily walks through a luxurious shopping mall, exploring colorful products and hugging a purple shopping item with an innocent smile.
+
+Scene 2: She discovers a giant, adorable teddy bear and hugs it excitedly, creating a heartwarming moment.
+
+Scene 3: A stylish, handsome man in an elegant black suit appears, holding a luxury shopping accessory. He notices the little girl and reacts with surprise and curiosity.
+
+Scene 4: A beautiful woman in a white blouse and elegant pink trousers admires a luxury pink handbag displayed in a glass storefront.
+
+Scene 5: The little girl accidentally falls while playing near the teddy bear. The man quickly kneels down to help her, showing kindness and concern.
+
+Scene 6: The little girl’s parents arrive, and everyone shares a sweet, emotional moment. The man gently takes the little girl’s hand as they walk together through the luxurious mall.
+
+Visual Style: Pixar-quality 3D animation, ultra-detailed character design, realistic fabric textures, expressive facial animations, cinematic lighting, luxury shopping mall environment, smooth camera movements, natural character motion, warm colors, shallow depth of field, 4K quality, vertical 9:16 aspect ratio.
+
+Consistency Rules: Keep all characters visually consistent throughout the video. Maintain the same faces, hairstyles, outfits, body proportions, and accessories in every scene. Use seamless transitions, believable movements, and no distorted faces or extra limbs.
+```
+
+</details>
+
 <a id="seedance-toddler-peeks-behind-curtain"></a>
 ### 小女孩躲在窗帘后探头，父亲把她抱起
 
@@ -4907,157 +5067,6 @@ Seedance 2.5 · 参考生视频 · 出处: [@doctorwasif on X](https://x.com/doc
 24.5–27.5s: Survivors race toward the front, dragging luggage behind them as a zombie horde crashes through the barricade.
 
 27.5–30s: Survivors slam the next door shut and stare in horror as the infected horde pounds against the glass. Dim flickering lights, heavy breathing, cinematic outbreak ending.
-```
-
-</details>
-
-<a id="seedance-tsunami-rescue-quake-village"></a>
-### 女子穿过地震中摇晃的渔村民居
-
-<a href="https://x.com/Aqsahere_/status/2118187360525414673"><img src="../../previews/seedance-tsunami-rescue-quake-village.jpg" width="360"></a>
-
-用编号的分镜列表，逐段标注时间点，为30秒视频固定镜头顺序；连续性段落重复人物、服装、船只和地点，保证各镜头一致。手持纪实镜头加上明确的声音清单（警报、风声、引擎声），营造真实感，并禁止配乐和字幕。
-
-Seedance 2.5 · 文生视频 · 出处: [@Aqsahere_ on X](https://x.com/Aqsahere_/status/2118187360525414673) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`disaster`](tags.md#tag-disaster) [`rescue`](tags.md#tag-rescue) [`tsunami`](tags.md#tag-tsunami) [`handheld-camera`](tags.md#tag-handheld-camera)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-THE FINAL WAVE | A DESPERATE TSUNAMI RESCUE
-
-Create a 30-second ultra-realistic live-action cinematic disaster video set in a Japanese coastal fishing village. A massive tsunami approaches after a powerful earthquake. A brave young woman risks her life to rescue stranded people.
-
-CHARACTER & LOCATION:
-A young Japanese woman with dark hair in a ponytail, wearing a dark waterproof jacket, black trousers and rubber boots. Three adult fishermen, one small child and one elderly woman. Keep all characters, outfits, faces, rescue boat and village consistent.
-
-EXACT SCENE SEQUENCE:
-
-1. EARTHQUAKE (0–3s):
-The village shakes violently. Objects fall, houses rattle and villagers rush outside.
-
-2. TSUNAMI WARNING (3–5s):
-Emergency sirens sound. The girl looks towards the ocean as the water suddenly retreats from the harbor.
-
-3. FISHERMEN IN DANGER (5–8s):
-She spots three fishermen stranded near a damaged fishing boat, desperately waving for help.
-
-4. RESCUE BOAT (8–11s):
-She runs to a small motorboat, unties it and starts the engine.
-
-5. ROUGH SEA (11–15s):
-She navigates through violent waves, avoiding floating debris as water splashes over the boat.
-
-6. FISHERMEN RESCUE (15–19s):
-She reaches the damaged boat and helps all three fishermen climb safely aboard, catching one as he nearly slips.
-
-7. CHILD AND ELDERLY WOMAN (19–22s):
-She spots a frightened child and elderly woman trapped on a flooded rooftop and steers towards them.
-
-8. MASSIVE TSUNAMI (22–26s):
-A gigantic dark wave appears behind the harbor. The fishermen help bring the child and elderly woman aboard from a reachable flooded platform.
-
-9. ESCAPE (26–28s):
-The boat reaches elevated ground. She helps everyone climb to safety as floodwater crashes through the harbor.
-
-10. FINAL SHOT (28–30s):
-The rescued child holds her hand. She watches in shock as the massive wave engulfs the distant village.
-
-VISUAL STYLE:
-Ultra-photorealistic live-action disaster film, realistic tsunami physics, powerful water movement, natural handheld documentary camera, stormy daylight, wet clothing, emotional expressions and believable boat movement.
-
-Natural audio: earthquake rumbling, emergency sirens, wind, engine, shouting and crashing waves. No music, subtitles or voiceover.
-
-STRICT CONTINUITY:
-Same characters, outfits, boat and location throughout. Show every rescue physically, with logical movement between scenes. No teleportation, superhero powers, cartoon water or unrealistic CGI.
-
-The final video must feel like real disaster footage, full of tension, urgency and emotion.
-```
-
-</details>
-
-<a id="seedance-universe-to-humanity-documentary"></a>
-### 发光的宇宙爆发，粒子向外放射拖出光痕
-
-<a href="https://x.com/RuzainaMeer/status/2096837494000308685"><img src="../../previews/seedance-universe-to-humanity-documentary.jpg" width="360"></a>
-
-提示词把整段从宇宙到人类的历程写成一个连续镜头，用时间和尺度之间的转场串起各个阶段，结尾是从地球拉远到银河的镜头回拉。光照、HDR 和真实物理作为风格约束，排除项（无文字、无旁白、无霓虹）保持画面干净。
-
-Seedance 2.5 · 文生视频 · 出处: [@RuzainaMeer on X](https://x.com/RuzainaMeer/status/2096837494000308685) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`documentary`](tags.md#tag-documentary) [`cosmos`](tags.md#tag-cosmos) [`evolution`](tags.md#tag-evolution) [`long-take`](tags.md#tag-long-take)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second ultra-photorealistic cinematic documentary showing the evolution of the universe and life on Earth in one seamless journey.
-
-Begin with the Big Bang and the expansion of space, then show matter forming, the first stars, galaxies, supernovae, and the birth of the Solar System and Earth. Transition to volcanic early Earth, cooling oceans, primitive single-celled life, complex marine organisms, life moving onto land, prehistoric forests, dinosaurs, early mammals, primates, hominins, and finally modern Homo sapiens.
-
-End with a modern human looking toward the horizon as the camera rapidly pulls back from Earth to the Moon, Solar System, and Milky Way, connecting humanity to the universe.
-
-Use continuous cinematic camera movement, seamless transitions through time and scale, realistic physics, scientifically inspired environments, natural motion, detailed animal anatomy, realistic lighting, HDR, and premium documentary cinematography.
-
-16:9, ultra-realistic, photorealistic, emotionally powerful, scientifically grounded. No text, labels, narration, fantasy, cyberpunk, neon, or futuristic elements.
-```
-
-</details>
-
-<a id="seedance-upside-down-seesaw-water-ritual"></a>
-### 薄荷绿跷跷板上倒悬入水的女子
-
-<a href="https://x.com/Just_sharon7/status/2104544058471502330"><img src="../../previews/seedance-upside-down-seesaw-water-ritual.jpg" width="360"></a>
-
-单镜头连续拍摄加轻微手持晃动，画面始终锁定人物与水桶。跷跷板有节奏地起落带动重复入水，表情从惊讶到微笑再到镇定的变化，让画面保持优雅而超现实的基调。
-
-Seedance 2.5 · 文生视频 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2104544058471502330) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`performance-art`](tags.md#tag-performance-art) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`handheld-camera`](tags.md#tag-handheld-camera) [`water`](tags.md#tag-water)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A cinematic indoor performance-art / fashion editorial video, shot in a single continuous take inside a slightly worn historic room with cracked plaster walls, dark wood floors, a vintage wooden bed with rumpled beige linens, beige curtains over a tall window, and a soft abstract pink painting on the wall.
-
-A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick beams, metal bolts, industrial-craft aesthetic) spans the room. On the high end, a woman hangs completely upside-down, knees hooked over the beam, wearing a short beige-and-black horizontal-striped dress. She clutches a dripping beige robe or cloth against her body. Long dark curly hair hangs toward a matching mint-green metal barrel filled with water.
-
-An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
-
-Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
-```
-
-</details>
-
-<a id="seedance-vaccination-father-panic-clinic"></a>
-### 父亲在3D诊所陪婴儿打针时惊慌失措
-
-<a href="https://x.com/Zarnab_with_Ai/status/2111280639295275309"><img src="../../previews/seedance-vaccination-father-panic-clinic.jpg" width="360"></a>
-
-节拍按紧张、惊恐、打针、松一口气、婴儿大笑的顺序递进，让10秒内的喜剧节奏清晰可读。护士的平静与父亲夸张的反应形成对比，笑点由此产生。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2111280639295275309) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`pixar-style`](tags.md#tag-pixar-style) [`family-friendly`](tags.md#tag-family-friendly)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a high-quality, ultra-detailed 3D animated comedy video set inside a bright, modern pediatric clinic. A cute, chubby baby wearing a light green floral romper sits on her father's lap. The father is a heavyset man with messy brown hair, an orange T-shirt, and blue jeans. A blonde female nurse wearing a white uniform, surgical mask, and gloves prepares to give the baby a vaccination.
-
-As the nurse approaches with the syringe, the father becomes increasingly terrified, his eyes widening and his hair standing straight up in exaggerated cartoon fashion. The baby initially looks confused and nervous. When the nurse gives the injection, the father screams dramatically with his mouth wide open, tears streaming down his cheeks, while the baby watches him in surprise.
-
-The nurse calmly continues the procedure, showing a funny contrast between her professional attitude and the father's over-the-top reaction. Finally, the father realizes the injection is over, relaxes, and smiles with relief. The baby bursts into laughter at her father's ridiculous reaction.
-
-Visual Style: Premium 3D animated movie quality, Pixar-inspired character design, expressive facial animations, realistic skin shading, detailed clothing textures, cinematic lighting, soft shadows, vibrant colors, vertical 9:16 composition.
-
-Camera: Medium shot transitioning into close-ups of the father's terrified expressions, the baby's reactions, and the nurse's calm movements. Smooth camera motion and consistent character designs throughout.
-
-Duration: 10 seconds.
-
-Audio: Funny cartoon sound effects, exaggerated scream, subtle clinic ambience, and joyful baby laughter. No dialogue or subtitles.
-
-Important: Maintain consistent character appearances, natural body movements, accurate hand anatomy, and smooth facial expressions. Make the scene humorous, family-friendly, and visually engaging.
 ```
 
 </details>

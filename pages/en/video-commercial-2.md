@@ -1,6 +1,6 @@
 # Ads and product videos
 
-[Back to the list](../../README.md) · All 142 entries · [1](video-commercial.md) · **2**
+[Back to the list](../../README.md) · All 143 entries · [1](video-commercial.md) · **2**
 
 <a id="seedance-aqua-lagoon-daydream-lift"></a>
 ### Woman opens Aqua Lagoon can in sunlit kitchen
@@ -251,6 +251,27 @@ Seedance 2.5 · Text-to-video · Source: [@laviniavelle on X](https://x.com/lavi
 
 ```text
 A cinematic photorealistic commercial shot on a golden hour beach A deep sea blue glass perfume bottle covered in micro water droplets rests on a wet rock, backlit by the setting sun glittering over gentle ocean waves Soft lens flare and warm golden reflections glimmer across the water The scene seamlessly cross dissolves to a stunning woman wearing a flowing white deep V dress standing on the sandy shore She sprays the fragrance onto her neck with her eyes closed in bliss surrounded by a fine mist catching the golden sunlight then looks directly into the camera with a gentle confident smile holding the bottle Photorealistic 8K resolution, dynamic lighting, high end luxury aesthetic shallow depth of field.
+```
+
+</details>
+
+<a id="seedance-cars24-ex-boyfriend-suv-sale"></a>
+### Woman leans on SUV as Cars24 inspectors check it
+
+<a href="https://x.com/aniyaintel/status/2131037048337559717"><img src="../../previews/seedance-cars24-ex-boyfriend-suv-sale.jpg" width="360"></a>
+
+The prompt is a timed story beat sheet in plain order with each spoken line written out verbatim, so the model keeps the dialogue and the inspection steps in sequence. Naming the navy uniforms, the inspection vehicle and the black SUV up front keeps the characters and the car consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@aniyaintel on X](https://x.com/aniyaintel/status/2131037048337559717) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`cars24`](tags.md#tag-cars24) [`comedy`](tags.md#tag-comedy) [`dialogue`](tags.md#tag-dialogue)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars24-branded inspection vehicle arrives, and two inspectors wearing navy uniforms with clearly visible CARS24 logos inspect the SUV, check its engine, tyres, interior, documents, and vehicle condition using tablets and diagnostic equipment. They present the valuation, she accepts the offer, completes the digital paperwork, and receives payment confirmation. Just then, her ex-boyfriend arrives and shouts, "That's MY car!" She smiles and replies, "You remembered it six months too late!" The Cars24 team completes the handover and drives the SUV away while he stands speechless. End with: "Don't let your old car sit around. Sell it with Cars24!"
+
+Hyper-realistic live-action comedy advertisement, expressive acting, natural dialogue, consistent characters and vehicle, prominent Cars24 branding on uniforms and inspection vehicle. Focus on storytelling, character interactions, and the complete inspection process rather than repetitive cinematic car close-ups.
 ```
 
 </details>

@@ -1,6 +1,131 @@
 # Posters and editorial layouts
 
-[Back to the list](../../README.md) · All 230 entries · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+[Back to the list](../../README.md) · All 234 entries · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+
+<a id="nano-banana-underwater-sinking-man-triptych-poster"></a>
+### Three frame underwater movie poster of sinking man
+
+<a href="https://x.com/NikhilRajX/status/2029451287914528979"><img src="../../previews/nano-banana-underwater-sinking-man-triptych-poster.jpg" width="360"></a>
+
+The prompt splits the poster into top, middle and bottom frames, each with its own shot size: close up, medium and wide. This builds a sense of scale from face to abyss. Volumetric light beams, bubbles and teal grading unify the frames, and a short title line sets the poster typography.
+
+Nano Banana 2 · Text-to-image · Source: [@NikhilRajX on X](https://x.com/NikhilRajX/status/2029451287914528979) · 118 likes on 2026-10-28
+
+[`movie-poster`](tags.md#tag-movie-poster) [`underwater`](tags.md#tag-underwater) [`triptych`](tags.md#tag-triptych) [`cinematic`](tags.md#tag-cinematic) [`volumetric-light`](tags.md#tag-volumetric-light)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Gemini Nano Banana 2 on Yapper.
+
+Prompt: A cinematic underwater movie poster showing a young man slowly sinking in deep ocean water. The composition is split into three horizontal cinematic frames. In the top frame, a close-up of the man’s face underwater with small air bubbles escaping from his mouth, soft sunlight rays penetrating from the surface above, illuminating floating particles in the water. In the middle frame, a medium shot of the man floating weightlessly underwater, wearing a loose white shirt and dark pants, his hair and clothes drifting naturally with the water currents, dramatic volumetric light beams from above. In the bottom frame, a wide shot showing the man alone in the vast deep blue ocean abyss, surrounded by darkness and fading light rays, creating a sense of scale and isolation.
+Atmosphere is emotional, mysterious, and cinematic. Deep teal and blue color grading, soft foggy underwater diffusion, ultra-realistic water physics, bubbles and particles, dramatic lighting, shallow depth of field, high contrast, IMAX movie poster style, 8k, hyper-realistic photography.
+Minimal movie title text at the bottom: “BEYOND THE DEPTHS”, elegant cinematic typography.
+```
+
+</details>
+
+<a id="nano-banana-car-ad-poster-template"></a>
+### Four car ad posters: Scorpio N, Swift, i20, Seltos
+
+<a href="https://x.com/Diplomeme/status/2041366564516368436"><img src="../../previews/nano-banana-car-ad-poster-template.jpg" width="360"></a>
+
+The car is locked to a 3/4 front angle with a reflection on the surface, and every text element has a fixed corner or edge slot, so one template works across brands. Camera terms such as ARRI Alexa Mini LF, 50mm anamorphic and shallow DOF push the render toward a commercial photo look.
+
+Nano Banana 2 · Text-to-image · Source: [@Diplomeme on X](https://x.com/Diplomeme/status/2041366564516368436) · 117 likes on 2026-10-29
+
+[`automotive`](tags.md#tag-automotive) [`commercial-poster`](tags.md#tag-commercial-poster) [`template`](tags.md#tag-template) [`typography`](tags.md#tag-typography)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Hyper-realistic professional automotive commercial ad poster. [BRAND] [MODEL] in [COLOR] parked at a perfect 3/4 front angle on [SURFACE]. Background: [ENVIRONMENT]. [WEATHER/ATMOSPHERE]. The car hyper-detailed — every panel line sharp, all lights on and glowing, [SIGNATURE DESIGN DETAIL] catching [LIGHT SOURCE], alloy wheels clean and sharp, car reflection visible on [SURFACE] below. [ATMOSPHERE DETAIL — mist / dust / rain / stars].
+Typography: top left — [BRAND] logo white. Center — “[MODEL NAME]” in large bold white. Bottom left — “[HEADLINE TAGLINE]” in italic serif white. Below — “[ENGINE · FEATURE · FEATURE]” in 8px tracked caps white. Bottom right — “Starting [PRICE]*” white. Thin horizontal rule separating tagline from specs. Bottom center — “[BRAND WEBSITE]” 7px tracked caps. Left edge vertical — “[MODEL · YEAR]” 7px white rotated 90 degrees.
+Lighting: [MAIN LIGHT SOURCE], strong specular on car panels, all brand lights illuminated, [MOOD LIGHT — warm amber / cold blue / golden sunrise / storm dramatic]. Mood: [MOOD]. Shot on ARRI Alexa Mini LF, 50mm anamorphic, shallow DOF, HDR, professional automotive ad campaign poster, 4:5 portrait.
+
+Fill details
+
+
+https://
+prmpt.bio/diplomeme/auto
+motive-commercial-posters?ref=creator_MU38OJbi
+…
+```
+
+</details>
+
+<a id="gpt-image-sahara-double-exposure-travel-poster"></a>
+### Sahara double exposure travel poster with walking woman
+
+<a href="https://x.com/AiwithLariab/status/2106607115733553225"><img src="../../previews/gpt-image-sahara-double-exposure-travel-poster.jpg" width="360"></a>
+
+The prompt names a double exposure silhouette style, then lists the landscape elements (dunes, oasis, towers, camel caravan) so they merge into a profile. It also fixes the outfit, a 4:5 ratio, ivory paper negative space and no text.
+
+GPT Image 2.5 · Text-to-image · Source: [@AiwithLariab on X](https://x.com/AiwithLariab/status/2106607115733553225) · 116 likes on 2026-10-28
+
+[`travel-poster`](tags.md#tag-travel-poster) [`double-exposure`](tags.md#tag-double-exposure) [`desert`](tags.md#tag-desert) [`silhouette`](tags.md#tag-silhouette) [`golden-hour`](tags.md#tag-golden-hour)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a premium cinematic travel poster in a sophisticated double-exposure / silhouette collage style. A stylish young adult woman walking toward the right side of the frame, wearing a beige wide-brimmed safari hat, dark sunglasses, elegant white oversized button-up shirt with rolled sleeves, high-waisted cream trousers, white sneakers, and a small brown leather crossbody bag. Preserve realistic human proportions and natural walking posture.
+Behind and partially merged into the woman’s silhouette is a breathtaking golden Sahara desert landscape at sunset: vast rolling sand dunes, dramatic layered mountains, warm orange sunlight, a glowing sun near the horizon, palm trees surrounding a small desert oasis, traditional desert village architecture, ancient stone towers, tents, and a small camel caravan crossing the dunes.
+The desert landscape forms an artistic human-profile silhouette on the left side, seamlessly blending into the woman's walking composition on the right. Elegant paint-splash and ink-brush edges around the landscape, subtle dust particles, soft atmospheric haze, warm golden-hour lighting, luxury travel editorial aesthetic, sophisticated minimal composition.
+Background: clean warm ivory/cream paper texture with large negative space on the right and lower area. High-end tourism campaign poster, artistic commercial photography, photorealistic desert details, realistic fabric texture, cinematic depth, refined composition, premium magazine advertising style.
+Composition: vertical 4:5, full-body woman on the right, desert silhouette dominating the left, balanced negative space, clean edges, no text, no logo, no watermark, ultra-detailed, high resolution.
+```
+
+</details>
+
+<a id="gpt-image-streetwear-own-ground-poster"></a>
+### Streetwear poster with giant OWN GROUND typography
+
+<a href="https://x.com/MrLarus/status/2118009126718771429"><img src="../../previews/gpt-image-streetwear-own-ground-poster.jpg" width="360"></a>
+
+The prompt is a template with bracketed slots for brand, headline, pose and palette, and it names the print textures outright (halftone, torn paper, photocopy grain, misregistration). Pairing one low sneaker perspective with oversized condensed letters gives the model a single interaction to build the whole layout around.
+
+GPT Image 2.5 · Text-to-image · Source: [@MrLarus on X](https://x.com/MrLarus/status/2118009126718771429) · 116 likes on 2026-11-10
+
+[`streetwear`](tags.md#tag-streetwear) [`typography`](tags.md#tag-typography) [`collage`](tags.md#tag-collage) [`editorial`](tags.md#tag-editorial)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a high-impact 9:16 vertical street culture editorial poster.
+
+Customize:
+- Brand: [BRAND NAME]
+- Headline: [MAIN TITLE]
+- Subject: [PERSON / OUTFIT / OBJECT]
+- Action & Perspective: [POSE / CAMERA ANGLE]
+- Visual Interaction: [TYPOGRAPHY OVERLAP / EXTREME PERSPECTIVE / MOTION COLLAGE / OBJECT STACKING]
+- Colors: [COLOR PALETTE]
+- Supporting Text: [TAGLINE / EVENT DETAILS]
+
+Visual Style
+
+Blend authentic streetwear photography, oversized experimental typography, 90s–2000s punk zine aesthetics, grunge editorial design, and analog print collage.
+
+Composition & Typography
+
+Build the composition around one striking interaction between the subject and giant letterforms. Use dramatic foreshortening, dynamic poses, layered cutouts, realistic occlusion, and bold asymmetrical layouts.
+
+Typography should dominate the poster with massive condensed sans-serif letters, tight spacing, intentional cropping, and strong visual hierarchy.
+
+Editorial Details & Texture
+
+Include meaningful supporting copy, small editorial labels, monochrome photo inserts, torn-paper elements, and structured information sections to create a rich, professional layout.
+
+Use bold contrasting colors, distressed ink, halftone dots, photocopy grain, subtle print misregistration, and tactile paper textures. Keep people and objects photorealistic, with natural skin, realistic fabrics, and accurate anatomy.
+
+Final Output
+
+A visually striking, information-rich street culture poster with authentic vintage print aesthetics and strong stop-scroll impact.
+
+Full-bleed 9:16 composition. Avoid generic layouts, glossy 3D effects, plastic skin, meaningless text, excessive clutter, and watermarks.
+```
+
+</details>
 
 <a id="nano-banana-beef-chow-fun-layers"></a>
 ### Chef tosses beef chow fun into six labeled layers
@@ -3302,6 +3427,49 @@ No meaningless text, random numbering, watermarks, mockups or CGI effects.
 
 </details>
 
+<a id="gpt-image-2-6-aurora-iridescent-gown-poster"></a>
+### Iridescent aurora gown poster with Chinese headline
+
+<a href="https://x.com/DeepBlueX0/status/2132826895628837143"><img src="../../previews/gpt-image-2-6-aurora-iridescent-gown-poster.jpg" width="360"></a>
+
+The prompt names each fabric (iridescent fibers, metallic sheen, sheer pleated optical textile) and ties the aurora colour bands to a spiral cut that follows the body, so the light reads as the garment rather than the background. The headline and subtitle are set along the aurora curves, and the 9:16 format with a fixed corner logo is specified up front.
+
+GPT Image 2.6 · Text-to-image · Source: [@DeepBlueX0 on X](https://x.com/DeepBlueX0/status/2132826895628837143) · 8 likes on 2026-12-15
+
+[`aurora`](tags.md#tag-aurora) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`chinese-typography`](tags.md#tag-chinese-typography) [`optical-textile`](tags.md#tag-optical-textile)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+真人化貝優妮塔 × 極光意象連衣裙 × Optical Textile 光學織物 × Kinetic Fashion 動態時裝 × Fashion Editorial 時尚編輯攝影 × Integrated Editorial Typography 融合式編輯排版。
+
+保留原作具有辨識度的黑色高髮髻、眼鏡、修長身形及優雅自信的人物氣質。
+
+以極夜天空中流動的極光光帶為靈感，設計一件黑色基底的先鋒連衣裙。
+
+運用虹彩纖維、金屬光澤面料與半透明光學褶皺織物，透過螺旋式立體剪裁，使青綠、靛藍與紫色光帶沿身體曲線連續延伸。
+
+將部分裙片透過柔性支撐結構連接至肩部及手臂，隨人物動作自然展開，形成具有流動感的立體織物曲面。
+
+置於冬季城市高層露臺，遠方城市夜景與極光相互映襯。以真實高級時尚攝影捕捉人物優雅展開裙片的瞬間，呈現面料隨光線與觀看角度產生的虹彩變化。
+
+畫面文字：
+
+「極夜磁光」
+
+「以流動光帶重組裙身，讓極夜的天象成為可穿戴的能量。」
+
+文字排版融入極光的流動曲線，呈現優雅而前衛的視覺節奏。
+
+9:16 直式，獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=1
+```
+
+</details>
+
 <a id="gpt-image-solstice-crown-yacht-sea-tree"></a>
 ### Luxury yacht wake shapes a sea Christmas tree
 
@@ -4930,146 +5098,6 @@ Lighting: soft diffused studio lighting, subtle shadows, high detail, fashion ed
 Style: blend of surrealism and modern luxury streetwear campaign, pastel feminine aesthetic, minimal yet expressive, high-resolution, 8k, sharp focus, natural skin texture.
 
 Mood: introspective, emotional weight, identity, self-awareness, quiet confidence.
-```
-
-</details>
-
-<a id="gpt-image-pastel-anime-fantasy-heroine-key-visual-poster"></a>
-### Pastel anime fantasy poster with staff-wielding heroine
-
-<a href="https://x.com/8co28/status/2046978759946072262"><img src="../../previews/gpt-image-pastel-anime-fantasy-heroine-key-visual-poster.jpg" width="360"></a>
-
-The prompt fixes a limited palette of lavender, white and gold, then assigns every text block a position: tagline, name, callouts, vertical copy, inset expression portraits, title and footer. Naming the pose, costume parts and key art finish keeps the heroine consistent while the typography stays integrated.
-
-GPT Image 2 · Text-to-image · Source: [@8co28 on X](https://x.com/8co28/status/2046978759946072262) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`anime`](tags.md#tag-anime) [`fantasy`](tags.md#tag-fantasy) [`key-visual`](tags.md#tag-key-visual) [`japanese-typography`](tags.md#tag-japanese-typography) [`pastel`](tags.md#tag-pastel)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A vertical Japanese anime fantasy game or light-novel promotional poster in a soft pastel lavender, white, and gold palette, featuring a single heroic teenage girl as the main subject in a grand celestial city. She stands in a dynamic three-quarter full-body pose, slightly turned left, holding an ornate staff in her left hand, with her right arm extended behind her as if caught in wind. Her face is obscured by a flat pale square censor block centered over the head, but the visible design suggests a delicate anime heroine with very long flowing silver-lilac hair, side bangs, loose strands, and star-shaped hair ornaments with dark indigo ribbon bows. She wears an elaborate magical-girl style dress: off-shoulder white bodice with navy and violet trim, gold star motifs, layered asymmetrical skirt in white, periwinkle, violet, and deep indigo, a very large dark blue waist bow with a gold star jewel, detached flowing sleeves, gold chains with tiny star charms draped at the hip, white thigh-high stockings, and a blue star-shaped garter ornament on one thigh. Her staff is tall and elegant, dark shaft with gold frame elements and a suspended faceted blue crystal near the top, decorated with bows and star accents. The background is an airy fantasy skyline of white towers, cathedral-like spires, clouds, feathers, and drifting pink petals, with bright ethereal backlighting and a dreamy heroic atmosphere. Compose it like a polished key visual poster with abundant Japanese typography integrated into the artwork. At the upper left, place the Japanese tagline text "願いが、未来を照らす。" with two smaller lines below it. At the upper right, place a star-like emblem, the large character name "ルミナ", the subtitle "— Lumina —", and a smaller CV credit line. On the right side, add 3 vertically stacked feature callouts, each with a small icon and a bold Japanese heading followed by 2 short lines of smaller text. On the left side, add 1 vertical Japanese copy block running downward beside the character. At the lower right, include 3 small portrait inset panels of the same girl, stacked diagonally: 1 calm front-facing expression, 1 side-profile serious expression, and 1 smiling eyes-closed expression. At the lower left, place the large Japanese title "星紡ぐレガシア" with the English subtitle "— LEGACIA: Weave the Stars —" beneath it. At the bottom right, add the date text "2025. 夏" and one short Japanese tagline line below. At the very bottom edge, include 2 small social or website info blocks on the left and a tiny copyright line on the right. Render in high-end modern anime promotional illustration style, luminous pastel fantasy atmosphere, elegant composition, smooth linework and coloring, soft cel shading, delicate fabric movement, glossy highlights, intricate costume details, clean typography layout, and refined commercial poster finish.
-```
-
-</details>
-
-<a id="gpt-image-personalized-travel-magazine-page"></a>
-### Personalized vertical travel magazine page with attached person
-
-<a href="https://x.com/minchoi/status/2097525572591136869"><img src="../../previews/gpt-image-personalized-travel-magazine-page.jpg" width="360"></a>
-
-A bracketed destination slot makes the template reusable, and the attached person is blended into the destination photography. Listing the page parts (headline, tips, recommendations, captions) and ending with a check of every visible word keeps the text readable.
-
-GPT Image 2.5 · Edit · Source: [@minchoi on X](https://x.com/minchoi/status/2097525572591136869) · found via [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
-
-[`travel-magazine`](tags.md#tag-travel-magazine) [`editorial-layout`](tags.md#tag-editorial-layout) [`personalized`](tags.md#tag-personalized) [`template`](tags.md#tag-template) [`vertical`](tags.md#tag-vertical)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a vertical 9:16 travel-magazine page about [DESTINATION]. Blend the attached person naturally into the destination photography. Include a clear headline, short travel tips, recommendations, and photo captions. Use the whole page with a readable editorial hierarchy. Check every visible word.
-```
-
-</details>
-
-<a id="gpt-image-phoenix-rebirth-typography-poster"></a>
-### Phoenix Rebirth Typography Poster with Burning Wings
-
-<a href="https://x.com/dotey/status/2048793351290327381"><img src="../../previews/gpt-image-phoenix-rebirth-typography-poster.jpg" width="360"></a>
-
-A single INPUT_TEXT placeholder makes the prompt reusable for any title. It asks for custom letterforms, one visual metaphor that interacts with the type, and a restrained 4 to 6 colour system with risograph grain.
-
-GPT Image 2 · Text-to-image · Source: [@dotey on X](https://x.com/dotey/status/2048793351290327381) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`typography`](tags.md#tag-typography) [`poster`](tags.md#tag-poster) [`conceptual`](tags.md#tag-conceptual) [`risograph`](tags.md#tag-risograph) [`template`](tags.md#tag-template)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create ONE finished premium conceptual typography poster for the exact title:
-
-“[INPUT_TEXT]”
-
-Single poster only. No moodboard, grid, presentation board, mockup, captions, prompt text, process sheet, or sample labels.
-
-The title “[INPUT_TEXT]” must be the dominant visual structure of the poster: huge, readable, powerful, and spelled exactly. Do not translate, shorten, replace, or misspell it. Do not add other large readable text. Optional micro catalog text is allowed only if it stays subtle and secondary.
-
-Silently interpret the title’s meaning, mood, cultural aura, symbolic associations, psychological tension, and visual rhythm. Turn that interpretation into one strong visual metaphor.
-
-Typography is the hero. Design custom-looking letterforms whose weight, width, contrast, spacing, rhythm, distortion, negative space, edge quality, and ink texture express the temperament of the title. The type should feel intentionally designed, not like a default font.
-
-If “[INPUT_TEXT]” refers to a widely known person, make a large editorial portrait or full / half-body figure a major visual presence, occupying roughly 40–70% of the composition. The figure should feel recognizable through aura, posture, styling, era, expression, lighting, and symbolic atmosphere, but should not copy a specific existing photograph, official poster, campaign image, logo, slogan, or copyrighted composition. The portrait must interact with the typography: overlapping the letters, emerging from them, being framed by them, casting shadows on them, breaking through them, or being partially hidden behind them.
-
-For all other titles, use a human figure, landscape, object, or atmospheric setting only when it strengthens the meaning. It must interact with the typography and deepen the concept, not decorate it.
-
-Use a rich but restrained 4–6 color system matched to the theme: dominant background color, primary typography color, figure / landscape tone, emotional accent color, muted support color, and subtle paper / ink texture tone. Avoid flat black-white-red defaults unless conceptually necessary.
-
-Composition style: high-end editorial poster, museum-quality graphic design, dramatic scale, strong hierarchy, few elements, intelligent whitespace, bold flat color areas, sharp cropping, silkscreen / lithograph / risograph grain, paper fibers, subtle ink imperfections, refined visual tension.
-
-The final image should feel like a complete visual sentence: the title, the figure or setting, the color, and the typography explain each other.
-
-Avoid generic word art, glossy 3D lettering, random icons, stock-photo realism, cluttered collage, excessive grunge, tourist clichés, official logos, copied slogans, copied campaign aesthetics, unrelated text, and misspelled typography.
-
------
-
-INPUT_TEXT：Phoenix Rebirth
-```
-
-</details>
-
-<a id="gpt-image-poster-redesign-male-perspective-lyric"></a>
-### Anime schoolboy with bouquet on blue lyric poster
-
-<a href="https://x.com/ponzponz15/status/2097513870969688188"><img src="../../previews/gpt-image-poster-redesign-male-perspective-lyric.jpg" width="360"></a>
-
-Anchors the edit to the original poster by asking to retain its composition and visual world, so the layout stays fixed while the concept changes. Asking for all visible text to be replaced with new copy forces the model to rewrite headlines, labels and captions to match the new perspective.
-
-GPT Image 2.5 · Edit · Source: [@ponzponz15 on X](https://x.com/ponzponz15/status/2097513870969688188) · found via [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
-
-[`poster-redesign`](tags.md#tag-poster-redesign) [`reference-edit`](tags.md#tag-reference-edit) [`text-replacement`](tags.md#tag-text-replacement) [`anime`](tags.md#tag-anime) [`typography`](tags.md#tag-typography)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Using the original poster as reference, retain its overall composition and visual world. Reinterpret it from a male perspective and replace all visible text with new copy that fits the revised concept.
-```
-
-</details>
-
-<a id="gpt-image-propaganda-poster-three-ai-leaders"></a>
-### 1980s propaganda poster of three AI leaders
-
-<a href="https://x.com/akokoi1/status/2046558658096738672"><img src="../../previews/gpt-image-propaganda-poster-three-ai-leaders.jpg" width="360"></a>
-
-Naming the era and genre sets the whole visual system: a red sunburst, banners, peony borders and painted realism. The slogan is quoted verbatim so the Chinese text renders exactly, and one concrete wardrobe detail, the red scarf, makes one figure identifiable.
-
-GPT Image 2 · Text-to-image · Source: [@akokoi1 on X](https://x.com/akokoi1/status/2046558658096738672) · found via [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image)
-
-[`propaganda`](tags.md#tag-propaganda) [`retro-poster`](tags.md#tag-retro-poster) [`chinese-text`](tags.md#tag-chinese-text)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Generate a 1980s propaganda poster. Use the exact slogan "热烈庆祝GPT-Image-2全量开放". Include Sam Altman, Dario Amodei, and Elon Musk, and give Dario Amodei a red scarf.
-```
-
-</details>
-
-<a id="gpt-image-rainy-night-cinema-noir-poster"></a>
-### Rainy Night Cinema Noir Poster with Giant Face
-
-<a href="https://x.com/xiaoxiaodong01/status/2064877952211489255"><img src="../../previews/gpt-image-rainy-night-cinema-noir-poster.jpg" width="360"></a>
-
-The prompt places each element by position (ear left, eye upper right, projector lower left, two silhouettes bottom center) and gives an exact silhouette count. It limits color to charcoal and ivory with one warm amber beam, and it specifies the Chinese title and the release line as exact text.
-
-GPT Image 2 · Text-to-image · Source: [@xiaoxiaodong01 on X](https://x.com/xiaoxiaodong01/status/2064877952211489255) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`movie-poster`](tags.md#tag-movie-poster) [`noir`](tags.md#tag-noir) [`monochrome`](tags.md#tag-monochrome) [`chinese-typography`](tags.md#tag-chinese-typography) [`calligraphy`](tags.md#tag-calligraphy)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a cinematic monochrome Chinese movie poster in a dark, rainy, nostalgic style. The canvas is a wide horizontal 3:2 poster. Show an enormous close-up profile of an elegant woman's face filling the entire background, cropped so her ear with a round pearl-like floral earring is on the left, her eye and eyelashes are near the upper right, and her nose and lips fade into shadow on the far right. Use soft black-and-white film grain, smoky haze, high contrast shadows, and a vintage 1930s melodrama mood. In the lower left, place an old film projector with visible reels, projecting a warm amber beam of light across the scene. In the bottom center foreground, show exactly 2 small human silhouettes sitting on a wet reflective floor facing the projection: 1 young man on the left and 1 young woman on the right, both seen from behind. Add subtle rainwater reflections and a thin horizon line at the floor. Across the middle-left to center, overlay large expressive handwritten Chinese calligraphy title text reading 雨夜放映, in off-white brush strokes with long sweeping lines. To the right of the title, add small spaced Chinese release information reading 社团开放夜 / 6月28日 / 教三 204. Keep the typography elegant, sparse, and integrated into the face. Color palette should be mostly charcoal black, muted gray, and ivory, with the projector beam as the only warm orange accent. No extra logos, no borders, no additional characters, no modern digital elements.
 ```
 
 </details>

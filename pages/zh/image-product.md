@@ -1,6 +1,6 @@
 # 产品图与电商
 
-[返回目录](../../README_zh.md) · 全部 80 条
+[返回目录](../../README_zh.md) · 全部 81 条
 
 <a id="gpt-image-giant-pepsi-can-seated-model-ad"></a>
 ### 女性倚靠巨型百事可乐罐广告
@@ -178,6 +178,46 @@ Nano Banana 2 · 文生图 · 出处: [@mr_farman_ai on X](https://x.com/mr_farm
 
 ```text
 First-person perspective, one hand holding a surreal ice cream bar with a transparent blue shell revealing an underwater scene inside, featuring a small diver, a few small fish, floating bubbles, and churning waves. A green ice stick runs through the center. The ice bar is slightly melted, with a wooden stick at the bottom, which the hand is holding. The background is a blurred New York cityscape street, captured in a high-end product photography style.
+```
+
+</details>
+
+<a id="nano-banana-adidas-acoustic-speaker"></a>
+### 阿迪达斯概念音箱，鼠尾草绿格栅网罩
+
+<a href="https://x.com/AmirMushich/status/2131158061243105457"><img src="../../previews/nano-banana-adidas-acoustic-speaker.jpg" width="360"></a>
+
+提示词先让模型根据品牌的材质语汇发明一件实用产品，再用中画幅百毫米微距镜头、极浅景深和柔和的浅色无缝背景锁定画面质感。固定的右下角标志与左下角说明文字模板，让版式保持统一的杂志编辑风格。
+
+Nano Banana 3 · 文生图 · 出处: [@AmirMushich on X](https://x.com/AmirMushich/status/2131158061243105457) · 241 赞，统计于 2026-12-15
+
+[`adidas`](tags.md#tag-adidas) [`concept-product`](tags.md#tag-concept-product) [`studio-photo`](tags.md#tag-studio-photo)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+(free & pro tools from me:
+https://
+amirmushich.gumroad.com)
+
+[BRAND NAME]:
+A high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional object conceptualized and designed by the brand.
+
+**1. The Concept & Object (AI Invention):**
+Based on the design philosophy, heritage, and material vocabulary of the specified brand, the AI must invent a novel utility product (NOT standard clothing, shoes, or bags). Examples could be home goods, tech accessories, tools, or sporting equipment, reinterpretated through the brand's lens. The object should feel sculptural yet functional.
+
+**2. Materials & Details (Hyper-Premium):**
+The object is constructed from ultra-premium, highly tactile materials characteristic of the brand (e.g., patinated exotic leathers, brushed aerospace-grade titanium, sculpted matte ceramics, molded carbon fiber, or technical high-fashion textiles). Every detail is hyper-realistic: visible stitching, microscopic material grain, precision engravings, and complex texture contrasts.
+
+**3. Photography & Lighting (Cinematic Studio):**
+Shot on a medium format Phase One camera with a 100mm macro lens. Extremely shallow depth of field, with sharp focus on the hero details of the object and a creamy, smooth bokeh background. The lighting is sophisticated studio softbox lighting: gentle, enveloping fill light with precise rim lighting to accentuate contours and material textures.
+
+**4. Environment:**
+A seamless, impeccably clean studio cyclorama background in a pure, ultra-light pastel tone (e.g., desaturated mint, pale blush, or off-white), free of shadows.
+
+**5. Layout & UI Elements (Strict Placement):**
+**Bottom Right Corner:** A small, understated, monochrome gray logo of the brand.
+**Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: "CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25."
 ```
 
 </details>

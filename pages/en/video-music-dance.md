@@ -1,6 +1,6 @@
 # Music and dance
 
-[Back to the list](../../README.md) · All 52 entries
+[Back to the list](../../README.md) · All 53 entries
 
 <a id="h3-pink-panic-punk-mv"></a>
 ### Anime girl in plaid boots slides into punk MV
@@ -2534,6 +2534,45 @@ The result should look like the original video was filmed with <image_1> instead
 ONE MAIN CHARACTER ONLY.
 NO IDENTITY DRIFT.
 NO EXTRA VERSION OF <image_1>.
+```
+
+</details>
+
+<a id="seedance-mirror-studio-arrival-handheld"></a>
+### Woman arrives at mirrored dance studio, filmed handheld
+
+<a href="https://x.com/mehvishs25/status/2129428168599855445"><img src="../../previews/seedance-mirror-studio-arrival-handheld.jpg" width="360"></a>
+
+It names a capture format (early 2000s MiniDV with grain and soft sharpness) and the camera operator's role, a friend filming handheld with autofocus hunting and crooked mirror shots, so the clip reads as a candid home video rather than a music video. A reference photo plus an explicit list of traits to hold constant locks the identity, and audio cues like squeaking sneakers, breathing and a Bluetooth speaker ground the scene.
+
+Seedance 2.5 · Reference-to-video · Source: [@mehvishs25 on X](https://x.com/mehvishs25/status/2129428168599855445) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`k-pop`](tags.md#tag-k-pop) [`dance`](tags.md#tag-dance) [`found-footage`](tags.md#tag-found-footage) [`minidv`](tags.md#tag-minidv)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 30-second ultra-realistic personal home-video capturing a young Korean woman in her early 20s practicing choreography inside a modern dance studio. Use the uploaded reference photo as the exact character reference. Maintain her facial identity, hairstyle, eye color, skin tone, makeup, and natural body proportions consistently throughout the video.
+
+Visual Style: Authentic early-2000s MiniDV footage, photorealistic live-action, casual handheld filming by a friend, slightly shaky camera movements, imperfect framing, occasional autofocus adjustments, subtle exposure fluctuations, natural digital grain, soft camcorder sharpness, and an intimate behind-the-scenes atmosphere.
+
+Scene & Action:
+
+She arrives at the dance studio wearing a fitted white baby tee, relaxed low-rise dark grey sweatpants, and comfortable white sneakers. Her long black hair is loosely tied in a high ponytail, with a few strands falling naturally around her face. She drops her small shoulder bag near the wall, connects her phone to the studio speaker, and starts stretching.
+
+As the music begins, she practices a lively K-pop-inspired dance routine in front of a large studio mirror. She starts slowly, marking the choreography with her hands and feet, then gradually performs the moves with more confidence and energy.
+
+Show her practicing rhythmic footwork, sharp arm movements, smooth body transitions, turns, and coordinated hip-hop dance steps. She occasionally stops to replay a section, watches herself in the mirror, adjusts her positioning, and tries the choreography again.
+
+Include a moment where she gets one move wrong, laughs at herself, shakes her head playfully, and immediately attempts it again. The camera captures spontaneous close-ups of her expressions, her sneakers moving across the wooden floor, and her reflection in the mirror.
+
+Towards the end, she performs the entire short routine with more confidence, finishes with a playful pose, and laughs breathlessly while looking directly at the camera.
+
+She casually says, “Wait, let me do that one more time!” before laughing.
+
+Camera Direction: Footage recorded by a friend standing around the studio, casually following her movements. Mix wide shots showing the full choreography, slightly crooked mirror shots, spontaneous close-ups, occasional zoom-ins, and imperfect camera repositioning. Keep the filming spontaneous and personal, like a friend documenting an ordinary dance practice session rather than a professionally produced music video.
+
+Audio: Natural studio ambience, sneakers squeaking against the wooden floor, footsteps, clothing movement, breathing, occasional laughter, distant voices, and music playing softly from a Bluetooth speaker. The music should feel like an original upbeat K-pop-inspired instrumental without recognizable copyrighted songs.
 ```
 
 </details>

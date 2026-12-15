@@ -1,6 +1,127 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 230 条 · [1](image-poster.md) · [2](image-poster-2.md) · **3**
+[返回目录](../../README_zh.md) · 全部 234 条 · [1](image-poster.md) · [2](image-poster-2.md) · **3**
+
+<a id="gpt-image-phoenix-rebirth-typography-poster"></a>
+### 凤凰涅槃字体海报，火焰羽翼与碎裂石质字母
+
+<a href="https://x.com/dotey/status/2048793351290327381"><img src="../../previews/gpt-image-phoenix-rebirth-typography-poster.jpg" width="360"></a>
+
+用单一占位符 INPUT_TEXT 让提示词可套用任意标题。要求定制字形、一个与文字互动的视觉隐喻，并限定 4 到 6 色的克制配色和孔版颗粒质感。
+
+GPT Image 2 · 文生图 · 出处: [@dotey on X](https://x.com/dotey/status/2048793351290327381) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`typography`](tags.md#tag-typography) [`poster`](tags.md#tag-poster) [`conceptual`](tags.md#tag-conceptual) [`risograph`](tags.md#tag-risograph) [`template`](tags.md#tag-template)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create ONE finished premium conceptual typography poster for the exact title:
+
+“[INPUT_TEXT]”
+
+Single poster only. No moodboard, grid, presentation board, mockup, captions, prompt text, process sheet, or sample labels.
+
+The title “[INPUT_TEXT]” must be the dominant visual structure of the poster: huge, readable, powerful, and spelled exactly. Do not translate, shorten, replace, or misspell it. Do not add other large readable text. Optional micro catalog text is allowed only if it stays subtle and secondary.
+
+Silently interpret the title’s meaning, mood, cultural aura, symbolic associations, psychological tension, and visual rhythm. Turn that interpretation into one strong visual metaphor.
+
+Typography is the hero. Design custom-looking letterforms whose weight, width, contrast, spacing, rhythm, distortion, negative space, edge quality, and ink texture express the temperament of the title. The type should feel intentionally designed, not like a default font.
+
+If “[INPUT_TEXT]” refers to a widely known person, make a large editorial portrait or full / half-body figure a major visual presence, occupying roughly 40–70% of the composition. The figure should feel recognizable through aura, posture, styling, era, expression, lighting, and symbolic atmosphere, but should not copy a specific existing photograph, official poster, campaign image, logo, slogan, or copyrighted composition. The portrait must interact with the typography: overlapping the letters, emerging from them, being framed by them, casting shadows on them, breaking through them, or being partially hidden behind them.
+
+For all other titles, use a human figure, landscape, object, or atmospheric setting only when it strengthens the meaning. It must interact with the typography and deepen the concept, not decorate it.
+
+Use a rich but restrained 4–6 color system matched to the theme: dominant background color, primary typography color, figure / landscape tone, emotional accent color, muted support color, and subtle paper / ink texture tone. Avoid flat black-white-red defaults unless conceptually necessary.
+
+Composition style: high-end editorial poster, museum-quality graphic design, dramatic scale, strong hierarchy, few elements, intelligent whitespace, bold flat color areas, sharp cropping, silkscreen / lithograph / risograph grain, paper fibers, subtle ink imperfections, refined visual tension.
+
+The final image should feel like a complete visual sentence: the title, the figure or setting, the color, and the typography explain each other.
+
+Avoid generic word art, glossy 3D lettering, random icons, stock-photo realism, cluttered collage, excessive grunge, tourist clichés, official logos, copied slogans, copied campaign aesthetics, unrelated text, and misspelled typography.
+
+-----
+
+INPUT_TEXT：Phoenix Rebirth
+```
+
+</details>
+
+<a id="gpt-image-poster-redesign-male-perspective-lyric"></a>
+### 蓝色歌词海报中手捧花束的动漫男生
+
+<a href="https://x.com/ponzponz15/status/2097513870969688188"><img src="../../previews/gpt-image-poster-redesign-male-perspective-lyric.jpg" width="360"></a>
+
+先要求保留原海报的构图和视觉世界,让版式不变而概念改变。再要求把所有可见文字换成新文案,模型会按新视角重写标题、标签和说明文字。
+
+GPT Image 2.5 · 上传图改图 · 出处: [@ponzponz15 on X](https://x.com/ponzponz15/status/2097513870969688188) · 发现于 [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
+
+[`poster-redesign`](tags.md#tag-poster-redesign) [`reference-edit`](tags.md#tag-reference-edit) [`text-replacement`](tags.md#tag-text-replacement) [`anime`](tags.md#tag-anime) [`typography`](tags.md#tag-typography)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Using the original poster as reference, retain its overall composition and visual world. Reinterpret it from a male perspective and replace all visible text with new copy that fits the revised concept.
+```
+
+</details>
+
+<a id="gpt-image-propaganda-poster-three-ai-leaders"></a>
+### 三位AI领袖的80年代宣传海报
+
+<a href="https://x.com/akokoi1/status/2046558658096738672"><img src="../../previews/gpt-image-propaganda-poster-three-ai-leaders.jpg" width="360"></a>
+
+点明年代与海报类型即可定下整套视觉：红色旭日、标语旗帜、牡丹边框和写实绘画风格。引号中的标语原样保留，中文文字因此能准确呈现；红领巾这一具体服饰细节则让其中一人可以被辨认。
+
+GPT Image 2 · 文生图 · 出处: [@akokoi1 on X](https://x.com/akokoi1/status/2046558658096738672) · 发现于 [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image)
+
+[`propaganda`](tags.md#tag-propaganda) [`retro-poster`](tags.md#tag-retro-poster) [`chinese-text`](tags.md#tag-chinese-text)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Generate a 1980s propaganda poster. Use the exact slogan "热烈庆祝GPT-Image-2全量开放". Include Sam Altman, Dario Amodei, and Elon Musk, and give Dario Amodei a red scarf.
+```
+
+</details>
+
+<a id="gpt-image-rainy-night-cinema-noir-poster"></a>
+### 雨夜放映电影感黑白海报,巨幅人脸与放映机
+
+<a href="https://x.com/xiaoxiaodong01/status/2064877952211489255"><img src="../../previews/gpt-image-rainy-night-cinema-noir-poster.jpg" width="360"></a>
+
+提示词按位置逐一安排元素(左侧耳环、右上眼睛、左下放映机、底部中央两个剪影),并明确剪影数量。色彩限定为炭黑与象牙白,只留一束琥珀色光,同时给出中文标题和放映信息的确切文字。
+
+GPT Image 2 · 文生图 · 出处: [@xiaoxiaodong01 on X](https://x.com/xiaoxiaodong01/status/2064877952211489255) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`movie-poster`](tags.md#tag-movie-poster) [`noir`](tags.md#tag-noir) [`monochrome`](tags.md#tag-monochrome) [`chinese-typography`](tags.md#tag-chinese-typography) [`calligraphy`](tags.md#tag-calligraphy)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a cinematic monochrome Chinese movie poster in a dark, rainy, nostalgic style. The canvas is a wide horizontal 3:2 poster. Show an enormous close-up profile of an elegant woman's face filling the entire background, cropped so her ear with a round pearl-like floral earring is on the left, her eye and eyelashes are near the upper right, and her nose and lips fade into shadow on the far right. Use soft black-and-white film grain, smoky haze, high contrast shadows, and a vintage 1930s melodrama mood. In the lower left, place an old film projector with visible reels, projecting a warm amber beam of light across the scene. In the bottom center foreground, show exactly 2 small human silhouettes sitting on a wet reflective floor facing the projection: 1 young man on the left and 1 young woman on the right, both seen from behind. Add subtle rainwater reflections and a thin horizon line at the floor. Across the middle-left to center, overlay large expressive handwritten Chinese calligraphy title text reading 雨夜放映, in off-white brush strokes with long sweeping lines. To the right of the title, add small spaced Chinese release information reading 社团开放夜 / 6月28日 / 教三 204. Keep the typography elegant, sparse, and integrated into the face. Color palette should be mostly charcoal black, muted gray, and ivory, with the projector beam as the only warm orange accent. No extra logos, no borders, no additional characters, no modern digital elements.
+```
+
+</details>
+
+<a id="gpt-image-raw-sketchy-portrait-poster-with-animal"></a>
+### 粗粝手绘墨线人物与爱犬肖像海报
+
+<a href="https://x.com/kingofdairyque/status/2093279729717780736"><img src="../../previews/gpt-image-raw-sketchy-portrait-poster-with-animal.jpg" width="360"></a>
+
+模板用 HUMAN、CLOTHING、ANIMAL、SCENERY、COLORS 五个槽位便于替换。断续墨线、平涂阴影块、一暖一冷的色域对比,再把场景压缩成两三个剪影,让大脸成为视觉中心。
+
+GPT Image 2 · 文生图 · 出处: [@kingofdairyque on X](https://x.com/kingofdairyque/status/2093279729717780736) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`sketchy-ink`](tags.md#tag-sketchy-ink) [`portrait-poster`](tags.md#tag-portrait-poster) [`animal-companion`](tags.md#tag-animal-companion) [`limited-palette`](tags.md#tag-limited-palette) [`template`](tags.md#tag-template)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Raw sketchy graphic portrait poster of [HUMAN] wearing [CLOTHING], half-body and large in frame, accompanied closely by [ANIMAL], with a minimal [SCENERY] background. Render in a rough expressive illustrated style with broken black ink contours, loose sketch lines, scratchy hatching, irregular stroke weight, imperfect line edges, fast gestural mark-making, simplified anatomy, flat cel-like shadow blocks, and reduced detail. Use a restrained [COLORS] palette with one dominant warm field, one cool counter-field, dark inked shadows, and a few pale highlight accents. Keep the face oversized and central, crop around mid-torso, and place the animal in the lower foreground or tucked beside the subject, drawn with the same simplified raw linework. Reduce the scenery into only 2 or 3 bold silhouette shapes behind the subject, with no detailed environment rendering. Add a narrow warm off-white poster border and very light print texture. Strong attitude, graphic poster energy, intentionally imperfect strokes, raw and sketchy finish, ar 4:5
+```
+
+</details>
 
 <a id="gpt-image-red-beam-editorial-portrait-poster"></a>
 ### 红色光束实验编辑人像海报

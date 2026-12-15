@@ -1,6 +1,108 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 230 条 · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+[返回目录](../../README_zh.md) · 全部 234 条 · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+
+<a id="nano-banana-car-ad-poster-template"></a>
+### 四款汽车广告海报：Scorpio N、Swift、i20、Seltos
+
+<a href="https://x.com/Diplomeme/status/2041366564516368436"><img src="../../previews/nano-banana-car-ad-poster-template.jpg" width="360"></a>
+
+将车辆锁定在 3/4 前视角并在地面加入倒影，每段文字都有固定的角落或边缘位置，因此同一模板可以套用到不同品牌。ARRI Alexa Mini LF、50mm 变形镜头和浅景深等摄影参数让成片接近商业广告摄影。
+
+Nano Banana 2 · 文生图 · 出处: [@Diplomeme on X](https://x.com/Diplomeme/status/2041366564516368436) · 117 赞，统计于 2026-10-29
+
+[`automotive`](tags.md#tag-automotive) [`commercial-poster`](tags.md#tag-commercial-poster) [`template`](tags.md#tag-template) [`typography`](tags.md#tag-typography)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Hyper-realistic professional automotive commercial ad poster. [BRAND] [MODEL] in [COLOR] parked at a perfect 3/4 front angle on [SURFACE]. Background: [ENVIRONMENT]. [WEATHER/ATMOSPHERE]. The car hyper-detailed — every panel line sharp, all lights on and glowing, [SIGNATURE DESIGN DETAIL] catching [LIGHT SOURCE], alloy wheels clean and sharp, car reflection visible on [SURFACE] below. [ATMOSPHERE DETAIL — mist / dust / rain / stars].
+Typography: top left — [BRAND] logo white. Center — “[MODEL NAME]” in large bold white. Bottom left — “[HEADLINE TAGLINE]” in italic serif white. Below — “[ENGINE · FEATURE · FEATURE]” in 8px tracked caps white. Bottom right — “Starting [PRICE]*” white. Thin horizontal rule separating tagline from specs. Bottom center — “[BRAND WEBSITE]” 7px tracked caps. Left edge vertical — “[MODEL · YEAR]” 7px white rotated 90 degrees.
+Lighting: [MAIN LIGHT SOURCE], strong specular on car panels, all brand lights illuminated, [MOOD LIGHT — warm amber / cold blue / golden sunrise / storm dramatic]. Mood: [MOOD]. Shot on ARRI Alexa Mini LF, 50mm anamorphic, shallow DOF, HDR, professional automotive ad campaign poster, 4:5 portrait.
+
+Fill details
+
+
+https://
+prmpt.bio/diplomeme/auto
+motive-commercial-posters?ref=creator_MU38OJbi
+…
+```
+
+</details>
+
+<a id="gpt-image-sahara-double-exposure-travel-poster"></a>
+### 撒哈拉双重曝光旅行海报与行走的女子
+
+<a href="https://x.com/AiwithLariab/status/2106607115733553225"><img src="../../previews/gpt-image-sahara-double-exposure-travel-poster.jpg" width="360"></a>
+
+提示词先指定双重曝光剪影风格，再逐项列出沙丘、绿洲、石塔和驼队，让风景融进人物侧脸轮廓。同时锁定服装、4:5 比例、象牙色纸张留白和无文字。
+
+GPT Image 2.5 · 文生图 · 出处: [@AiwithLariab on X](https://x.com/AiwithLariab/status/2106607115733553225) · 116 赞，统计于 2026-10-28
+
+[`travel-poster`](tags.md#tag-travel-poster) [`double-exposure`](tags.md#tag-double-exposure) [`desert`](tags.md#tag-desert) [`silhouette`](tags.md#tag-silhouette) [`golden-hour`](tags.md#tag-golden-hour)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a premium cinematic travel poster in a sophisticated double-exposure / silhouette collage style. A stylish young adult woman walking toward the right side of the frame, wearing a beige wide-brimmed safari hat, dark sunglasses, elegant white oversized button-up shirt with rolled sleeves, high-waisted cream trousers, white sneakers, and a small brown leather crossbody bag. Preserve realistic human proportions and natural walking posture.
+Behind and partially merged into the woman’s silhouette is a breathtaking golden Sahara desert landscape at sunset: vast rolling sand dunes, dramatic layered mountains, warm orange sunlight, a glowing sun near the horizon, palm trees surrounding a small desert oasis, traditional desert village architecture, ancient stone towers, tents, and a small camel caravan crossing the dunes.
+The desert landscape forms an artistic human-profile silhouette on the left side, seamlessly blending into the woman's walking composition on the right. Elegant paint-splash and ink-brush edges around the landscape, subtle dust particles, soft atmospheric haze, warm golden-hour lighting, luxury travel editorial aesthetic, sophisticated minimal composition.
+Background: clean warm ivory/cream paper texture with large negative space on the right and lower area. High-end tourism campaign poster, artistic commercial photography, photorealistic desert details, realistic fabric texture, cinematic depth, refined composition, premium magazine advertising style.
+Composition: vertical 4:5, full-body woman on the right, desert silhouette dominating the left, balanced negative space, clean edges, no text, no logo, no watermark, ultra-detailed, high resolution.
+```
+
+</details>
+
+<a id="gpt-image-streetwear-own-ground-poster"></a>
+### 街头海报，巨型 OWN GROUND 字体与仰拍球鞋
+
+<a href="https://x.com/MrLarus/status/2118009126718771429"><img src="../../previews/gpt-image-streetwear-own-ground-poster.jpg" width="360"></a>
+
+提示词是带方括号槽位的模板，可替换品牌、标题、姿势和配色，并直接点名印刷质感（网点、撕纸、复印颗粒、套印错位）。把仰拍的运动鞋透视与超大窄体字母组合成一个互动焦点，模型就能围绕它搭建整张版面。
+
+GPT Image 2.5 · 文生图 · 出处: [@MrLarus on X](https://x.com/MrLarus/status/2118009126718771429) · 116 赞，统计于 2026-11-10
+
+[`streetwear`](tags.md#tag-streetwear) [`typography`](tags.md#tag-typography) [`collage`](tags.md#tag-collage) [`editorial`](tags.md#tag-editorial)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a high-impact 9:16 vertical street culture editorial poster.
+
+Customize:
+- Brand: [BRAND NAME]
+- Headline: [MAIN TITLE]
+- Subject: [PERSON / OUTFIT / OBJECT]
+- Action & Perspective: [POSE / CAMERA ANGLE]
+- Visual Interaction: [TYPOGRAPHY OVERLAP / EXTREME PERSPECTIVE / MOTION COLLAGE / OBJECT STACKING]
+- Colors: [COLOR PALETTE]
+- Supporting Text: [TAGLINE / EVENT DETAILS]
+
+Visual Style
+
+Blend authentic streetwear photography, oversized experimental typography, 90s–2000s punk zine aesthetics, grunge editorial design, and analog print collage.
+
+Composition & Typography
+
+Build the composition around one striking interaction between the subject and giant letterforms. Use dramatic foreshortening, dynamic poses, layered cutouts, realistic occlusion, and bold asymmetrical layouts.
+
+Typography should dominate the poster with massive condensed sans-serif letters, tight spacing, intentional cropping, and strong visual hierarchy.
+
+Editorial Details & Texture
+
+Include meaningful supporting copy, small editorial labels, monochrome photo inserts, torn-paper elements, and structured information sections to create a rich, professional layout.
+
+Use bold contrasting colors, distressed ink, halftone dots, photocopy grain, subtle print misregistration, and tactile paper textures. Keep people and objects photorealistic, with natural skin, realistic fabrics, and accurate anatomy.
+
+Final Output
+
+A visually striking, information-rich street culture poster with authentic vintage print aesthetics and strong stop-scroll impact.
+
+Full-bleed 9:16 composition. Avoid generic layouts, glossy 3D effects, plastic skin, meaningless text, excessive clutter, and watermarks.
+```
+
+</details>
 
 <a id="nano-banana-beef-chow-fun-layers"></a>
 ### 厨师颠锅把干炒河粉拆成六层标注
@@ -3302,6 +3404,49 @@ No meaningless text, random numbering, watermarks, mockups or CGI effects.
 
 </details>
 
+<a id="gpt-image-2-6-aurora-iridescent-gown-poster"></a>
+### 極光虹彩長裙海報配中文標題
+
+<a href="https://x.com/DeepBlueX0/status/2132826895628837143"><img src="../../previews/gpt-image-2-6-aurora-iridescent-gown-poster.jpg" width="360"></a>
+
+提示詞逐一點明面料（虹彩纖維、金屬光澤、半透明光學褶皺），並讓青綠、靛藍、紫色光帶順著螺旋剪裁延伸到身體曲線上，使極光像是裙子本身而非背景。標題與副題沿極光曲線排版，並預先指定 9:16 單圖與左下角品牌字樣，讓構圖與版式一次到位。
+
+GPT Image 2.6 · 文生图 · 出处: [@DeepBlueX0 on X](https://x.com/DeepBlueX0/status/2132826895628837143) · 8 赞，统计于 2026-12-15
+
+[`aurora`](tags.md#tag-aurora) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`chinese-typography`](tags.md#tag-chinese-typography) [`optical-textile`](tags.md#tag-optical-textile)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+真人化貝優妮塔 × 極光意象連衣裙 × Optical Textile 光學織物 × Kinetic Fashion 動態時裝 × Fashion Editorial 時尚編輯攝影 × Integrated Editorial Typography 融合式編輯排版。
+
+保留原作具有辨識度的黑色高髮髻、眼鏡、修長身形及優雅自信的人物氣質。
+
+以極夜天空中流動的極光光帶為靈感，設計一件黑色基底的先鋒連衣裙。
+
+運用虹彩纖維、金屬光澤面料與半透明光學褶皺織物，透過螺旋式立體剪裁，使青綠、靛藍與紫色光帶沿身體曲線連續延伸。
+
+將部分裙片透過柔性支撐結構連接至肩部及手臂，隨人物動作自然展開，形成具有流動感的立體織物曲面。
+
+置於冬季城市高層露臺，遠方城市夜景與極光相互映襯。以真實高級時尚攝影捕捉人物優雅展開裙片的瞬間，呈現面料隨光線與觀看角度產生的虹彩變化。
+
+畫面文字：
+
+「極夜磁光」
+
+「以流動光帶重組裙身，讓極夜的天象成為可穿戴的能量。」
+
+文字排版融入極光的流動曲線，呈現優雅而前衛的視覺節奏。
+
+9:16 直式，獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=1
+```
+
+</details>
+
 <a id="gpt-image-solstice-crown-yacht-sea-tree"></a>
 ### 豪华游艇尾迹勾勒出海上圣诞树
 
@@ -4968,127 +5113,6 @@ GPT Image 2.5 · 上传图改图 · 出处: [@minchoi on X](https://x.com/mincho
 
 ```text
 Create a vertical 9:16 travel-magazine page about [DESTINATION]. Blend the attached person naturally into the destination photography. Include a clear headline, short travel tips, recommendations, and photo captions. Use the whole page with a readable editorial hierarchy. Check every visible word.
-```
-
-</details>
-
-<a id="gpt-image-phoenix-rebirth-typography-poster"></a>
-### 凤凰涅槃字体海报，火焰羽翼与碎裂石质字母
-
-<a href="https://x.com/dotey/status/2048793351290327381"><img src="../../previews/gpt-image-phoenix-rebirth-typography-poster.jpg" width="360"></a>
-
-用单一占位符 INPUT_TEXT 让提示词可套用任意标题。要求定制字形、一个与文字互动的视觉隐喻，并限定 4 到 6 色的克制配色和孔版颗粒质感。
-
-GPT Image 2 · 文生图 · 出处: [@dotey on X](https://x.com/dotey/status/2048793351290327381) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`typography`](tags.md#tag-typography) [`poster`](tags.md#tag-poster) [`conceptual`](tags.md#tag-conceptual) [`risograph`](tags.md#tag-risograph) [`template`](tags.md#tag-template)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create ONE finished premium conceptual typography poster for the exact title:
-
-“[INPUT_TEXT]”
-
-Single poster only. No moodboard, grid, presentation board, mockup, captions, prompt text, process sheet, or sample labels.
-
-The title “[INPUT_TEXT]” must be the dominant visual structure of the poster: huge, readable, powerful, and spelled exactly. Do not translate, shorten, replace, or misspell it. Do not add other large readable text. Optional micro catalog text is allowed only if it stays subtle and secondary.
-
-Silently interpret the title’s meaning, mood, cultural aura, symbolic associations, psychological tension, and visual rhythm. Turn that interpretation into one strong visual metaphor.
-
-Typography is the hero. Design custom-looking letterforms whose weight, width, contrast, spacing, rhythm, distortion, negative space, edge quality, and ink texture express the temperament of the title. The type should feel intentionally designed, not like a default font.
-
-If “[INPUT_TEXT]” refers to a widely known person, make a large editorial portrait or full / half-body figure a major visual presence, occupying roughly 40–70% of the composition. The figure should feel recognizable through aura, posture, styling, era, expression, lighting, and symbolic atmosphere, but should not copy a specific existing photograph, official poster, campaign image, logo, slogan, or copyrighted composition. The portrait must interact with the typography: overlapping the letters, emerging from them, being framed by them, casting shadows on them, breaking through them, or being partially hidden behind them.
-
-For all other titles, use a human figure, landscape, object, or atmospheric setting only when it strengthens the meaning. It must interact with the typography and deepen the concept, not decorate it.
-
-Use a rich but restrained 4–6 color system matched to the theme: dominant background color, primary typography color, figure / landscape tone, emotional accent color, muted support color, and subtle paper / ink texture tone. Avoid flat black-white-red defaults unless conceptually necessary.
-
-Composition style: high-end editorial poster, museum-quality graphic design, dramatic scale, strong hierarchy, few elements, intelligent whitespace, bold flat color areas, sharp cropping, silkscreen / lithograph / risograph grain, paper fibers, subtle ink imperfections, refined visual tension.
-
-The final image should feel like a complete visual sentence: the title, the figure or setting, the color, and the typography explain each other.
-
-Avoid generic word art, glossy 3D lettering, random icons, stock-photo realism, cluttered collage, excessive grunge, tourist clichés, official logos, copied slogans, copied campaign aesthetics, unrelated text, and misspelled typography.
-
------
-
-INPUT_TEXT：Phoenix Rebirth
-```
-
-</details>
-
-<a id="gpt-image-poster-redesign-male-perspective-lyric"></a>
-### 蓝色歌词海报中手捧花束的动漫男生
-
-<a href="https://x.com/ponzponz15/status/2097513870969688188"><img src="../../previews/gpt-image-poster-redesign-male-perspective-lyric.jpg" width="360"></a>
-
-先要求保留原海报的构图和视觉世界,让版式不变而概念改变。再要求把所有可见文字换成新文案,模型会按新视角重写标题、标签和说明文字。
-
-GPT Image 2.5 · 上传图改图 · 出处: [@ponzponz15 on X](https://x.com/ponzponz15/status/2097513870969688188) · 发现于 [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
-
-[`poster-redesign`](tags.md#tag-poster-redesign) [`reference-edit`](tags.md#tag-reference-edit) [`text-replacement`](tags.md#tag-text-replacement) [`anime`](tags.md#tag-anime) [`typography`](tags.md#tag-typography)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Using the original poster as reference, retain its overall composition and visual world. Reinterpret it from a male perspective and replace all visible text with new copy that fits the revised concept.
-```
-
-</details>
-
-<a id="gpt-image-propaganda-poster-three-ai-leaders"></a>
-### 三位AI领袖的80年代宣传海报
-
-<a href="https://x.com/akokoi1/status/2046558658096738672"><img src="../../previews/gpt-image-propaganda-poster-three-ai-leaders.jpg" width="360"></a>
-
-点明年代与海报类型即可定下整套视觉：红色旭日、标语旗帜、牡丹边框和写实绘画风格。引号中的标语原样保留，中文文字因此能准确呈现；红领巾这一具体服饰细节则让其中一人可以被辨认。
-
-GPT Image 2 · 文生图 · 出处: [@akokoi1 on X](https://x.com/akokoi1/status/2046558658096738672) · 发现于 [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image)
-
-[`propaganda`](tags.md#tag-propaganda) [`retro-poster`](tags.md#tag-retro-poster) [`chinese-text`](tags.md#tag-chinese-text)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Generate a 1980s propaganda poster. Use the exact slogan "热烈庆祝GPT-Image-2全量开放". Include Sam Altman, Dario Amodei, and Elon Musk, and give Dario Amodei a red scarf.
-```
-
-</details>
-
-<a id="gpt-image-rainy-night-cinema-noir-poster"></a>
-### 雨夜放映电影感黑白海报,巨幅人脸与放映机
-
-<a href="https://x.com/xiaoxiaodong01/status/2064877952211489255"><img src="../../previews/gpt-image-rainy-night-cinema-noir-poster.jpg" width="360"></a>
-
-提示词按位置逐一安排元素(左侧耳环、右上眼睛、左下放映机、底部中央两个剪影),并明确剪影数量。色彩限定为炭黑与象牙白,只留一束琥珀色光,同时给出中文标题和放映信息的确切文字。
-
-GPT Image 2 · 文生图 · 出处: [@xiaoxiaodong01 on X](https://x.com/xiaoxiaodong01/status/2064877952211489255) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`movie-poster`](tags.md#tag-movie-poster) [`noir`](tags.md#tag-noir) [`monochrome`](tags.md#tag-monochrome) [`chinese-typography`](tags.md#tag-chinese-typography) [`calligraphy`](tags.md#tag-calligraphy)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a cinematic monochrome Chinese movie poster in a dark, rainy, nostalgic style. The canvas is a wide horizontal 3:2 poster. Show an enormous close-up profile of an elegant woman's face filling the entire background, cropped so her ear with a round pearl-like floral earring is on the left, her eye and eyelashes are near the upper right, and her nose and lips fade into shadow on the far right. Use soft black-and-white film grain, smoky haze, high contrast shadows, and a vintage 1930s melodrama mood. In the lower left, place an old film projector with visible reels, projecting a warm amber beam of light across the scene. In the bottom center foreground, show exactly 2 small human silhouettes sitting on a wet reflective floor facing the projection: 1 young man on the left and 1 young woman on the right, both seen from behind. Add subtle rainwater reflections and a thin horizon line at the floor. Across the middle-left to center, overlay large expressive handwritten Chinese calligraphy title text reading 雨夜放映, in off-white brush strokes with long sweeping lines. To the right of the title, add small spaced Chinese release information reading 社团开放夜 / 6月28日 / 教三 204. Keep the typography elegant, sparse, and integrated into the face. Color palette should be mostly charcoal black, muted gray, and ivory, with the projector beam as the only warm orange accent. No extra logos, no borders, no additional characters, no modern digital elements.
-```
-
-</details>
-
-<a id="gpt-image-raw-sketchy-portrait-poster-with-animal"></a>
-### 粗粝手绘墨线人物与爱犬肖像海报
-
-<a href="https://x.com/kingofdairyque/status/2093279729717780736"><img src="../../previews/gpt-image-raw-sketchy-portrait-poster-with-animal.jpg" width="360"></a>
-
-模板用 HUMAN、CLOTHING、ANIMAL、SCENERY、COLORS 五个槽位便于替换。断续墨线、平涂阴影块、一暖一冷的色域对比,再把场景压缩成两三个剪影,让大脸成为视觉中心。
-
-GPT Image 2 · 文生图 · 出处: [@kingofdairyque on X](https://x.com/kingofdairyque/status/2093279729717780736) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`sketchy-ink`](tags.md#tag-sketchy-ink) [`portrait-poster`](tags.md#tag-portrait-poster) [`animal-companion`](tags.md#tag-animal-companion) [`limited-palette`](tags.md#tag-limited-palette) [`template`](tags.md#tag-template)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Raw sketchy graphic portrait poster of [HUMAN] wearing [CLOTHING], half-body and large in frame, accompanied closely by [ANIMAL], with a minimal [SCENERY] background. Render in a rough expressive illustrated style with broken black ink contours, loose sketch lines, scratchy hatching, irregular stroke weight, imperfect line edges, fast gestural mark-making, simplified anatomy, flat cel-like shadow blocks, and reduced detail. Use a restrained [COLORS] palette with one dominant warm field, one cool counter-field, dark inked shadows, and a few pale highlight accents. Keep the face oversized and central, crop around mid-torso, and place the animal in the lower foreground or tucked beside the subject, drawn with the same simplified raw linework. Reduce the scenery into only 2 or 3 bold silhouette shapes behind the subject, with no detailed environment rendering. Add a narrow warm off-white poster border and very light print texture. Strong attitude, graphic poster energy, intentionally imperfect strokes, raw and sketchy finish, ar 4:5
 ```
 
 </details>

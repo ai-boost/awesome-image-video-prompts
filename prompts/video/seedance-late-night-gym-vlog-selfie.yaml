@@ -1,0 +1,44 @@
+id: seedance-late-night-gym-vlog-selfie
+title:
+  en: Late night gym vlog with selfie dialogue
+  zh: 深夜健身房自拍 vlog
+model: Seedance 2.5
+mode: text-to-video
+category: vlog
+tags:
+- vlog
+- gym
+- selfie
+- handheld camera
+source:
+  name: '@MissDelulu9 on X'
+  url: https://x.com/MissDelulu9/status/2129550089215672533
+  credit: MissDelulu9
+  captured: '2026-12-15'
+  posted: '2026-12-06'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/MissDelulu9/status/2129550089215672533
+notes:
+  en: Each timed beat is paired with a specific camera setup (arm length selfie, mirror shot, fixed medium), and the continuity block locks face, outfit and setting across cuts. Handheld shake and 16mm DV grain are spelled out so the look holds across the whole clip.
+  zh: 每个时间段的台词都对应具体机位（自拍、镜子、固定中景），连续性段落锁定人物、服装和场景。手持晃动与 16mm DV 颗粒感写得很具体，整段画面风格能保持一致。
+prompt: |
+  Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adult European brunette fitness influencer in her mid-20s. She has long glossy dark-brown hair in a high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam makeup and an athletic feminine figure. She wears a stylish fitted athletic crop top, matching high-waisted leggings and clean white sneakers.
+
+  CAMERA & VISUAL STYLE: Handheld 16mm DV camcorder aesthetic, natural camera shake, imperfect framing, occasional zooms, slight motion blur, autofocus delays, subtle vintage tape grain and warm indoor lighting. Mix arm-length selfie footage, mirror shots and fixed external angles with smooth jump cuts. Never show the camera or its setup.
+
+  SETTING: A quiet, modern gym late at night with mirror walls, dumbbell racks, workout bench, stretching mat and water bottle. No other people.
+
+  - 0–3s: Walking selfie, smiling at the lens: “Okay… late-night gym vlog.”
+  - 3–6s: Shows the empty gym and returns to her face: “It's basically empty in here.”
+  - 6–9s: Mirror selfie, fixes her ponytail and smiles.
+  - 9–12s: Fixed medium shot, picks up dumbbells.
+  - 12–15s: Performs controlled shoulder presses: “That woke me up fast.”
+  - 15–18s: Walking selfie with towel over shoulder: “Upper body done!”
+  - 18–21s: Takes a water break: “Best part of the workout.”
+  - 21–24s: Performs a playful stretch in front of the mirror.
+  - 24–27s: Close-up selfie, smiling naturally: “Quick workout? Never!”
+  - 27–30s: Walks toward the gym exit, waves: “Okay, good night!”
+
+  CONTINUITY: Maintain identical facial features, hairstyle, outfit and appearance across every scene. Natural body movements, realistic breathing, believable workout form and consistent surroundings.
+
+  FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confident playful personality, cinematic composition, authentic vintage DV texture, natural expressions and professional scene continuity.

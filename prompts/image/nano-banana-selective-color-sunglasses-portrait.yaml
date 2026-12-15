@@ -1,0 +1,31 @@
+id: nano-banana-selective-color-sunglasses-portrait
+title:
+  en: Black and white portrait with golden sunglass lenses
+  zh: 黑白人像，金黄色太阳镜镜片
+model: Nano Banana 3
+mode: image-edit
+category: portrait
+tags:
+- portrait
+- selective color
+- monochrome
+- sunglasses
+source:
+  name: '@rovvmut_ on X'
+  url: https://x.com/rovvmut_/status/2131224394257305760
+  credit: Heisenberg
+  likes: 153
+  captured: '2026-12-15'
+  posted: '2026-12-11'
+notes:
+  en: Asking for grayscale everywhere except the lenses creates a selective color effect, and the uploaded reference locks identity, pose, and lighting so only the color treatment changes. The negative prompt blocks plastic skin and opaque lenses, which keeps the skin texture and lens transparency realistic.
+  zh: 要求除镜片外全部转为灰度，只保留镜片的金黄色，形成选择性上色效果。上传的参考图锁定人物身份、姿态和光线，只改变色彩处理。负面提示词排除塑料皮肤和不透明镜片，让皮肤质感与镜片透光感保持真实。
+prompt: |
+  Create an ultra-realistic, high-end editorial portrait of a young man with dark messy hair, and a well-groomed beard. He is wearing bold, rectangular black acetate sunglasses with thick angular frames and translucent golden-yellow lenses, allowing his eyes to remain faintly visible through the tinted glass.
+
+  He wears a plain oversized black crew-neck T-shirt with a thick ribbed collar. His head is turned slightly toward the right side of the frame in a three-quarter profile, with his chin subtly lowered and his gaze directed downward. His expression is serious, calm, confident, and effortlessly stylish.
+  Capture a tight chest-up portrait against a clean, light-gray studio background. Use soft, diffused studio lighting that gently illuminates his forehead, cheekbones, and facial contours while maintaining natural shadows and realistic skin texture.
+
+  Apply a selective-color monochrome effect, rendering the entire photograph in black and white except for the rich golden-yellow sunglass lenses. Preserve realistic reflections and subtle transparency within the lenses. Authentic skin pores, natural facial imperfections, individually defined hair curls, realistic beard texture, deep blacks, balanced grayscale tones, subtle analog film grain, understated contrast, luxury eyewear campaign aesthetic, contemporary streetwear fashion editorial, cinematic photography, 85mm portrait lens aesthetic, photorealistic, 8K resolution, vertical 3:4 aspect ratio. Use the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, pose, sunglasses, clothing, lighting, and composition as closely as possible.
+
+  Negative prompt: Plastic skin, excessive retouching, artificial skin texture, CGI, oversharpening, distorted sunglasses, opaque lenses, exaggerated muscles, smiling, colored skin, colored background, harsh shadows, text, logos, watermark.

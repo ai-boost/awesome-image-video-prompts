@@ -1,6 +1,88 @@
 # VFX and transformations
 
-[Back to the list](../../README.md) · All 103 entries · [1](video-vfx.md) · **2**
+[Back to the list](../../README.md) · All 104 entries · [1](video-vfx.md) · **2**
+
+<a id="seedance-tiny-chef-giant-kitchen"></a>
+### Tiny hand-drawn chef beside giant wooden spoon
+
+<a href="https://x.com/AIwithSynthia/status/2105129836750786993"><img src="../../previews/seedance-tiny-chef-giant-kitchen.jpg" width="360"></a>
+
+A mixed-reality structure pairs a 2D hand-drawn character with a photorealistic kitchen, and macro and low-angle shots sell the scale gap. Numbered visual beats in time order plus a separate audio list keep the multi-step sequence readable.
+
+Seedance 2.5 · Text-to-video · Source: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2105129836750786993)
+
+[`mixed-reality`](tags.md#tag-mixed-reality) [`2d-animation`](tags.md#tag-2d-animation) [`kitchen`](tags.md#tag-kitchen) [`macro`](tags.md#tag-macro)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Subject
+A miniature hand-drawn 2D animated girl with curly black hair, a yellow apron, red sneakers, and a tiny wooden spoon, cooking inside a realistic full-sized kitchen.
+
+Style
+Mixed-reality hybrid animation combining playful 2D hand-drawn doodle character art with a photorealistic live-action kitchen. Whimsical stop-motion physics, expressive line animation, exaggerated scale, warm cinematic lighting, and playful cooking sound effects.
+
+Camera & Framing
+Macro close-ups, low-angle tracking shots, overhead kitchen perspectives, dramatic push-ins, and shallow depth of field emphasizing the tiny chef against oversized kitchen objects.
+
+Audio & Scene Breakdown
+
+Visual: The tiny chef stands beside a giant mixing bowl, struggling to climb onto a wooden spoon before using it as a makeshift ladder.
+
+Visual: She jumps into the bowl and rapidly mixes pancake batter while the whisk spins around her like a giant amusement-park ride.
+
+Visual: She slides down a stream of pancake batter onto a massive frying pan, narrowly avoiding a falling blueberry.
+
+Visual: The pancake suddenly flips into the air. She jumps onto it and rides it like a surfboard as it spins above the pan.
+
+Visual: She lands on a giant plate, then uses a strawberry as a trampoline to bounce onto a stack of pancakes.
+
+Visual: She proudly places a tiny strawberry on top, but the strawberry rolls away. She chases it across the enormous plate.
+
+Visual: The camera pulls back to reveal the finished pancake breakfast. The tiny chef sits on the edge holding her spoon proudly—then a giant fork suddenly enters frame and lifts the entire pancake stack away. She freezes in disbelief.
+
+Audio: Playful kitchen ambience, whisking, batter splashes, pancake flip, tiny footsteps, comedic impact sounds, subtle upbeat music, no dialogue.
+```
+
+</details>
+
+<a id="seedance-tokyo-platform-snap-anime-manga"></a>
+### Snap transforms Tokyo platform through anime and manga styles
+
+<a href="https://x.com/Zyrellix/status/2096961937770697155"><img src="../../previews/seedance-tokyo-platform-snap-anime-manga.jpg" width="360"></a>
+
+Each finger snap is the physical trigger for one style change, so every beat pairs a concrete action with a named look in a fixed order. The low angle tracking shot toward camera keeps the subject centered through the transitions.
+
+Seedance 2.5 · Text-to-video · Source: [@Zyrellix on X](https://x.com/Zyrellix/status/2096961937770697155) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`style-transition`](tags.md#tag-style-transition) [`anime`](tags.md#tag-anime) [`manga`](tags.md#tag-manga) [`tokyo`](tags.md#tag-tokyo) [`finger-snap`](tags.md#tag-finger-snap)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A stylish young woman wearing a bright green bomber jacket, a colorful striped crop top, cargo pants, and pink sneakers walking on an open-air train station platform in Tokyo, Japan. Low-angle medium tracking shot following her as she walks towards the camera. She snaps her fingers, and with each snap, the environment and visual style instantly transform: first into a vibrant anime fantasy sky with clouds and a rainbow sunset, then into a black-and-white manga sketch art style with colored accents, and finally back to realistic live-action. She then laughs and covers her mouth with her hand. Cinematic lighting, smooth motion transitions, 8k resolution, photorealistic detail.
+```
+
+</details>
+
+<a id="seedance-tokyo-skyline-confetti-motion-graphics"></a>
+### Tokyo skyline assembling from raining geometric shapes
+
+<a href="https://x.com/noorwithwifi/status/2091194579689394463"><img src="../../previews/seedance-tokyo-skyline-confetti-motion-graphics.jpg" width="360"></a>
+
+The prompt sets out the scene in time order: shapes rain in, assemble into the skyline, scatter, reform around Skytree, then settle into a row of circles. Naming five exact colour groups and a final flat-circle row gives the model a defined ending frame.
+
+Seedance 2.5 · Text-to-video · Source: [@noorwithwifi on X](https://x.com/noorwithwifi/status/2091194579689394463)
+
+[`motion-graphics`](tags.md#tag-motion-graphics) [`3d-animation`](tags.md#tag-3d-animation) [`tokyo`](tags.md#tag-tokyo) [`abstract`](tags.md#tag-abstract)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a vibrant 3D motion graphics animation where colorful spheres, bars, and cylinders rain onto a neutral background and assemble into a stylized Tokyo skyline with Tokyo Tower, pagodas, and floating orbs. The cityscape scatters into geometric confetti, then rapidly reforms around Tokyo Skytree before dissolving again into five color groups red, dark blue, pink, teal, and yellow that settle into a clean row of flat circles. Smooth transitions, dynamic motion, polished 3D lighting, and a modern minimalist aesthetic.
+```
+
+</details>
 
 <a id="seedance-watercolor-chinese-girl-timelapse"></a>
 ### Hand paints a Chinese style watercolor girl timelapse

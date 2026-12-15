@@ -1,6 +1,6 @@
 # 人像
 
-[返回目录](../../README_zh.md) · 全部 300 条 · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
+[返回目录](../../README_zh.md) · 全部 306 条 · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
 
 <a id="chatgpt-bw-editorial-portrait-hand-on-chin"></a>
 ### 黑白肖像，男子手托下巴
@@ -2409,6 +2409,35 @@ Captured with natural wide-angle perspective stretching height from head to feet
 
 </details>
 
+<a id="nano-banana-iphone-selfie-ceiling-close-up"></a>
+### 低角度手机自拍，女子仰望天花板吊灯
+
+<a href="https://x.com/brestho/status/2130967099887796440"><img src="../../previews/nano-banana-iphone-selfie-ceiling-close-up.jpg" width="360"></a>
+
+9:16 的极致特写配合低机位和微微后仰的头部定下构图，再要求画面像未经编辑的 iPhone 前置摄像头截图，颗粒感、顶光和皮肤质感因此更接近真实手机拍摄。两张参考图分别锁定人物长相和姿势，便于在多个镜头中复用同一人物。
+
+Nano Banana 3 · 上传图改图 · 出处: [@brestho on X](https://x.com/brestho/status/2130967099887796440) · 208 赞，统计于 2026-12-15
+
+[`selfie`](tags.md#tag-selfie) [`portrait`](tags.md#tag-portrait) [`ugc`](tags.md#tag-ugc) [`photorealistic`](tags.md#tag-photorealistic)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+1. La first frame, avec Nano Banana 3 :
+
+"Using the exact woman from the uploaded reference sheet @ image1 (identical face, dark hair, freckles). Recreate the exact pose, framing, and background from @ image2.
+
+Generate a single 9:16 vertical image. Extreme close-up selfie video frame, low camera angle looking up towards the ceiling. Her head is slightly tilted back, looking down into the camera lens with a raw, neutral expression. Her hand is resting softly near her chin and lower lip. Background is a blurry white ceiling with a metallic light fixture and a hint of a room behind her.
+
+The image must look like a paused frame from an unedited iPhone front-facing video—authentic, slightly grainy, indoor overhead lighting, photorealistic skin texture. NO text, NO TikTok logos, NO watermarks."
+
+2. Le face swap vidéo, avec Wan 4 :
+
+"Replace the person in @ video1 with the character in @ image1. Keep the reference character's face, hair and clothing. Follow the source performance's pose, gaze, expression and movement. Preserve the scene, the camera and the background."
+```
+
+</details>
+
 <a id="nano-banana-hibiscus-film-portrait"></a>
 ### 粉色木槿花环绕的复古胶片人像
 
@@ -3261,6 +3290,31 @@ Keep the Chryzleen branding physically integrated into the jewelry and visually 
 
 </details>
 
+<a id="gpt-image-2-6-red-tinted-sunglasses-portrait"></a>
+### 红色墨镜男士的低调棚拍人像
+
+<a href="https://x.com/rovvmut_/status/2130514411542696435"><img src="../../previews/gpt-image-2-6-red-tinted-sunglasses-portrait.jpg" width="360"></a>
+
+提示词把光线固定为一盏偏暖的顶部主光，背景纯黑，因此黑色外套融入暗部，颜色只留给镜片。85mm、f/2.8 的镜头参数加上居中的胸像构图，让人像保持正面、克制的时尚大片质感。
+
+GPT Image 2.6 · 文生图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/status/2130514411542696435) · 156 赞，统计于 2026-12-15
+
+[`fashion`](tags.md#tag-fashion) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.
+
+Shot from a slightly low camera angle, with his chin raised, head facing directly forward, and a confident, serious expression. Perfectly centered, symmetrical chest-up composition against a completely pitch-black studio background.
+
+Dramatic low-key studio lighting with a soft, warm overhead key light illuminating his face, highlighting natural skin texture, facial contours, and individual hair strands. Deep shadows around the neck and shoulders, with the black outfit gradually blending into the background. Subtle rectangular softbox reflections visible on the sunglasses.
+
+Luxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.
+```
+
+</details>
+
 <a id="nano-banana-headphones-hoodie-motion-blur-portrait"></a>
 ### 居中黑卫衣男子，周围是动态模糊人影
 
@@ -3419,6 +3473,32 @@ Nano Banana Pro · 上传图改图 · 出处: [@ecommartinez on X](https://x.com
     "aesthetic": "warm, chaotic, holiday-playful, surreal"
   }
 }
+```
+
+</details>
+
+<a id="nano-banana-selective-color-sunglasses-portrait"></a>
+### 黑白人像，金黄色太阳镜镜片
+
+<a href="https://x.com/rovvmut_/status/2131224394257305760"><img src="../../previews/nano-banana-selective-color-sunglasses-portrait.jpg" width="360"></a>
+
+要求除镜片外全部转为灰度，只保留镜片的金黄色，形成选择性上色效果。上传的参考图锁定人物身份、姿态和光线，只改变色彩处理。负面提示词排除塑料皮肤和不透明镜片，让皮肤质感与镜片透光感保持真实。
+
+Nano Banana 3 · 上传图改图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/status/2131224394257305760) · 153 赞，统计于 2026-12-15
+
+[`portrait`](tags.md#tag-portrait) [`selective color`](tags.md#tag-selectivecolor) [`monochrome`](tags.md#tag-monochrome) [`sunglasses`](tags.md#tag-sunglasses)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create an ultra-realistic, high-end editorial portrait of a young man with dark messy hair, and a well-groomed beard. He is wearing bold, rectangular black acetate sunglasses with thick angular frames and translucent golden-yellow lenses, allowing his eyes to remain faintly visible through the tinted glass.
+
+He wears a plain oversized black crew-neck T-shirt with a thick ribbed collar. His head is turned slightly toward the right side of the frame in a three-quarter profile, with his chin subtly lowered and his gaze directed downward. His expression is serious, calm, confident, and effortlessly stylish.
+Capture a tight chest-up portrait against a clean, light-gray studio background. Use soft, diffused studio lighting that gently illuminates his forehead, cheekbones, and facial contours while maintaining natural shadows and realistic skin texture.
+
+Apply a selective-color monochrome effect, rendering the entire photograph in black and white except for the rich golden-yellow sunglass lenses. Preserve realistic reflections and subtle transparency within the lenses. Authentic skin pores, natural facial imperfections, individually defined hair curls, realistic beard texture, deep blacks, balanced grayscale tones, subtle analog film grain, understated contrast, luxury eyewear campaign aesthetic, contemporary streetwear fashion editorial, cinematic photography, 85mm portrait lens aesthetic, photorealistic, 8K resolution, vertical 3:4 aspect ratio. Use the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, pose, sunglasses, clothing, lighting, and composition as closely as possible.
+
+Negative prompt: Plastic skin, excessive retouching, artificial skin texture, CGI, oversharpening, distorted sunglasses, opaque lenses, exaggerated muscles, smiling, colored skin, colored background, harsh shadows, text, logos, watermark.
 ```
 
 </details>
@@ -4861,87 +4941,6 @@ Make both portraits look like they were photographed for a rare 1998 internation
 No modern influencer look, no heavy makeup, no bold/revealing clothes, no artificial CGI appearance, no plastic skin, no excessive blur, no text or logos.
 
 Vibe: “A forgotten summer somewhere by the sea — 1998.”
-```
-
-</details>
-
-<a id="gpt-image-low-angle-selfie-bucket-hat-sky"></a>
-### 仰拍自拍，破边渔夫帽配蓝天背景
-
-<a href="https://x.com/Zoyavelle/status/2096105094425240028"><img src="../../previews/gpt-image-low-angle-selfie-bucket-hat-sky.jpg" width="360"></a>
-
-指定仰视机位、逆光形成发丝轮廓光，并把云层集中在画面一侧，构图方向感明确。加入智能手机摄影和不要美颜等限定词，让画面接近随手拍的真实质感。
-
-GPT Image 2 · 文生图 · 出处: [@Zoyavelle on X](https://x.com/Zoyavelle/status/2096105094425240028) · 118 赞，统计于 2026-10-29
-
-[`selfie`](tags.md#tag-selfie) [`portrait`](tags.md#tag-portrait) [`backlight`](tags.md#tag-backlight) [`outdoor`](tags.md#tag-outdoor)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Ultra-realistic high-resolution outdoor selfie portrait of a young adult woman, shot from a low-angle perspective with a smartphone camera. She has long, straight, dark brown hair flowing naturally in the wind, soft natural facial features, smooth realistic skin, subtle pink lips, and a calm neutral expression. She is wearing a black distressed/frayed bucket hat with a small white Nike-style logo on the front, narrow black oval sunglasses with dark reflective lenses, and a light pastel sage-green ribbed tank top with wide straps. Bright sunlight is positioned behind her head, creating a natural glowing rim light and subtle lens flare around her hair and hat. The background is a vivid deep blue summer sky filled with large fluffy white cumulus clouds, with dramatic cloud formations mainly on the right side and scattered clouds near the lower edges. Natural outdoor daylight, realistic skin texture, detailed individual hair strands, authentic smartphone photography, sharp facial details, high dynamic range, balanced exposure, cinematic sunlight, realistic shadows, vibrant but natural colors, slight wide-angle perspective, shallow atmospheric depth, photorealistic, 8K detail, no artificial beauty filter, candid Instagram-style aesthetic. Vertical composition, subject centered and filling most of the frame, low-angle close-up selfie.
-```
-
-</details>
-
-<a id="nano-banana-neon-cyberpunk-bearded-man-portrait"></a>
-### 粉色墨镜络腮胡男子的霓虹肖像
-
-<a href="https://x.com/Sheldon056/status/2033335996889379057"><img src="../../previews/nano-banana-neon-cyberpunk-bearded-man-portrait.jpg" width="360"></a>
-
-先写明人物、神态和服装，再用青色与洋红色光源在脸上打出强烈明暗。结尾的风格句（赛博朋克风格影棚摄影）定下整体气质，反光镜片则增加了霓虹细节。
-
-Nano Banana 2 · 文生图 · 出处: [@Sheldon056 on X](https://x.com/Sheldon056/status/2033335996889379057) · 117 赞，统计于 2026-10-28
-
-[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`boys-photo`](tags.md#tag-boys-photo)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Generated with Nano Banana 2 on
-@yapper_so
-.
-
-Prompt: Create a bold, cinematic portrait 8k ultra HD high details resulation of a confident young man a well groomed beard, looking upward with purpose. He wears vibrant pink sunglasses reflecting neon lights, He wears a black t-shirts. Dramatic lighting in teal and magenta casts bold shadows and highlights across his face. Style: edgy, modern, cyberpunk-inspired studio photography.
-```
-
-</details>
-
-<a id="nano-banana-venice-lagoon-suited-man-balustrade"></a>
-### 威尼斯泻湖栏杆旁穿西装的男子
-
-<a href="https://x.com/pictsbyai/status/2060272145377235381"><img src="../../previews/nano-banana-venice-lagoon-suited-man-balustrade.jpg" width="360"></a>
-
-为前景、中景和背景的每一层都写明材质与位置，让植物、船只和乔治教堂的位置固定。相机、镜头、光圈、快门和ISO参数，加上指定的青橙调色，共同塑造真实的编辑风格摄影效果。
-
-Nano Banana 2 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2060272145377235381) · 117 赞，统计于 2026-10-29
-
-[`venice`](tags.md#tag-venice) [`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A handsome young male adult leans casually with shifted weight against a weathered stone balustrade, facing the camera with a candid, serious expression, his dark, messy, wind-swept hair catching the sunlight. His direct gaze, unsmiling neutral mouth, and relaxed neutral eyebrows convey a confident calm. He is dressed in a well-fitted dark charcoal grey suit jacket and matching trousers over a crisp white t-shirt. His relaxed left hand is tucked inside his left trouser pocket, pushing the jacket back slightly to reveal the shirt, while his right arm rests casually at his side, hanging naturally out of frame against his leg. He interacts with an intricate foreground featuring a flat-topped, off-white matte stone balustrade with classical carved pillars showing slight discoloration, patchy warm cream undertones, and weathered water stains, flanked by the stiff, dark green feather-like fronds of a thriving cycad plant extending into the frame on the bottom left and a palm on the bottom right above medium warm brown striped wooden decking. In the midground, a vibrant turquoise lagoon ripples with boat wakes as a pristine classic wooden motorboat with a white interior glides across the right, balanced by a white vaporetto to the left. The deep background opens up to the stunning historical architecture of San Giorgio Maggiore, showcasing a vintage white marble facade and brick bell tower alongside other classical buildings with warm terracotta roofs. Bright, hard, highly directional natural midday sunlight floods the scene from the front, casting deep black, harshly defined shadows under the subject's chin, beneath the balustrade railing, and from the lush plant leaves. Radiant specular highlights glimmer across the rippling water surface, the tips of the man's hair, his right cheekbone, and his bright white shirt, creating a high-contrast, energetic, and sophisticated upscale Mediterranean travel atmosphere. Shot straight-on as realistic, tack-sharp digital photography using a 35mm to 50mm lens at an aperture between f/8 and f/11 with a fast 1/1000s shutter speed and ISO 100 to freeze the boat motion and maintain a deep depth of field across the layered composition, this clean luxury menswear editorial image features contrast enhancement, highlight recovery, and a subtle teal and orange color grade to elevate the cool tones against the warm architecture, all naturally framed in a 4:5 aspect ratio.
-```
-
-</details>
-
-<a id="nano-banana-wet-pool-portrait-pearl-heart-necklace"></a>
-### 绿松石泳池中佩戴珍珠项链的雀斑女子
-
-<a href="https://x.com/Just_sharon7/status/2044359258008113552"><img src="../../previews/nano-banana-wet-pool-portrait-pearl-heart-necklace.jpg" width="360"></a>
-
-开头用锁脸指令保持参考图人物不变，再叠加雀斑、水珠和湿润肌肤等细节，并写明首饰与手部姿势。结尾的浅景深、35mm镜头和柔和日光营造出护肤广告质感。
-
-Nano Banana 2 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2044359258008113552) · 116 赞，统计于 2026-10-29
-
-[`portrait`](tags.md#tag-portrait) [`reference-face`](tags.md#tag-reference-face) [`wet-skin`](tags.md#tag-wet-skin) [`skincare-commercial`](tags.md#tag-skincare-commercial) [`shallow-depth-of-field`](tags.md#tag-shallow-depth-of-field)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Use the same face from the reference image without changing facial features.
-Cinematic fashion portrait of a young western woman with light freckles across her nose and cheeks, striking bright blue eyes, and fair skin. She is emerging gracefully from a turquoise swimming pool, water dripping from her wet, dark curly hair that clings to her shoulders. Her skin is glistening and damp under soft natural daylight. She wears a delicate light blue pearl necklace featuring a small glass heart pendant and matching diamond stud earrings. One hand is softly touching her cheek, displaying elegant white manicured nails. The image has a luxurious high-end skincare commercial aesthetic, shallow depth of field with a beautifully blurred water background, hyper-realistic details, 8k resolution, shot on a 35mm lens, cinematic lighting.
 ```
 
 </details>

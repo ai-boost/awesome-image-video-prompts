@@ -1,6 +1,6 @@
 # Portraits
 
-[Back to the list](../../README.md) · All 300 entries · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
+[Back to the list](../../README.md) · All 306 entries · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
 
 <a id="chatgpt-bw-editorial-portrait-hand-on-chin"></a>
 ### Black and white portrait, man with hand on chin
@@ -2409,6 +2409,35 @@ Captured with natural wide-angle perspective stretching height from head to feet
 
 </details>
 
+<a id="nano-banana-iphone-selfie-ceiling-close-up"></a>
+### Low angle iPhone selfie of woman under ceiling light
+
+<a href="https://x.com/brestho/status/2130967099887796440"><img src="../../previews/nano-banana-iphone-selfie-ceiling-close-up.jpg" width="360"></a>
+
+A 9:16 extreme close up with a low camera angle and tilted head sets the framing, and the request for an unedited iPhone front camera frame adds grain, overhead light and skin texture. Two reference images lock the identity and the pose so the same woman can be reused across shots.
+
+Nano Banana 3 · Edit · Source: [@brestho on X](https://x.com/brestho/status/2130967099887796440) · 208 likes on 2026-12-15
+
+[`selfie`](tags.md#tag-selfie) [`portrait`](tags.md#tag-portrait) [`ugc`](tags.md#tag-ugc) [`photorealistic`](tags.md#tag-photorealistic)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+1. La first frame, avec Nano Banana 3 :
+
+"Using the exact woman from the uploaded reference sheet @ image1 (identical face, dark hair, freckles). Recreate the exact pose, framing, and background from @ image2.
+
+Generate a single 9:16 vertical image. Extreme close-up selfie video frame, low camera angle looking up towards the ceiling. Her head is slightly tilted back, looking down into the camera lens with a raw, neutral expression. Her hand is resting softly near her chin and lower lip. Background is a blurry white ceiling with a metallic light fixture and a hint of a room behind her.
+
+The image must look like a paused frame from an unedited iPhone front-facing video—authentic, slightly grainy, indoor overhead lighting, photorealistic skin texture. NO text, NO TikTok logos, NO watermarks."
+
+2. Le face swap vidéo, avec Wan 4 :
+
+"Replace the person in @ video1 with the character in @ image1. Keep the reference character's face, hair and clothing. Follow the source performance's pose, gaze, expression and movement. Preserve the scene, the camera and the background."
+```
+
+</details>
+
 <a id="nano-banana-hibiscus-film-portrait"></a>
 ### Vintage film portrait framed by pink hibiscus flowers
 
@@ -3261,6 +3290,31 @@ Keep the Chryzleen branding physically integrated into the jewelry and visually 
 
 </details>
 
+<a id="gpt-image-2-6-red-tinted-sunglasses-portrait"></a>
+### Man in red tinted sunglasses, low key studio portrait
+
+<a href="https://x.com/rovvmut_/status/2130514411542696435"><img src="../../previews/gpt-image-2-6-red-tinted-sunglasses-portrait.jpg" width="360"></a>
+
+The prompt pins the light to one warm overhead key on a pitch black backdrop, so the black outfit fades into the dark and the lenses carry the only colour. The 85mm f/2.8 lens and the centred chest-up frame keep the portrait straight-on and editorial.
+
+GPT Image 2.6 · Text-to-image · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2130514411542696435) · 156 likes on 2026-12-15
+
+[`fashion`](tags.md#tag-fashion) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.
+
+Shot from a slightly low camera angle, with his chin raised, head facing directly forward, and a confident, serious expression. Perfectly centered, symmetrical chest-up composition against a completely pitch-black studio background.
+
+Dramatic low-key studio lighting with a soft, warm overhead key light illuminating his face, highlighting natural skin texture, facial contours, and individual hair strands. Deep shadows around the neck and shoulders, with the black outfit gradually blending into the background. Subtle rectangular softbox reflections visible on the sunglasses.
+
+Luxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.
+```
+
+</details>
+
 <a id="nano-banana-headphones-hoodie-motion-blur-portrait"></a>
 ### Centered man in black hoodie with motion blurred figures
 
@@ -3419,6 +3473,32 @@ Nano Banana Pro · Edit · Source: [@ecommartinez on X](https://x.com/ecommartin
     "aesthetic": "warm, chaotic, holiday-playful, surreal"
   }
 }
+```
+
+</details>
+
+<a id="nano-banana-selective-color-sunglasses-portrait"></a>
+### Black and white portrait with golden sunglass lenses
+
+<a href="https://x.com/rovvmut_/status/2131224394257305760"><img src="../../previews/nano-banana-selective-color-sunglasses-portrait.jpg" width="360"></a>
+
+Asking for grayscale everywhere except the lenses creates a selective color effect, and the uploaded reference locks identity, pose, and lighting so only the color treatment changes. The negative prompt blocks plastic skin and opaque lenses, which keeps the skin texture and lens transparency realistic.
+
+Nano Banana 3 · Edit · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2131224394257305760) · 153 likes on 2026-12-15
+
+[`portrait`](tags.md#tag-portrait) [`selective color`](tags.md#tag-selectivecolor) [`monochrome`](tags.md#tag-monochrome) [`sunglasses`](tags.md#tag-sunglasses)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create an ultra-realistic, high-end editorial portrait of a young man with dark messy hair, and a well-groomed beard. He is wearing bold, rectangular black acetate sunglasses with thick angular frames and translucent golden-yellow lenses, allowing his eyes to remain faintly visible through the tinted glass.
+
+He wears a plain oversized black crew-neck T-shirt with a thick ribbed collar. His head is turned slightly toward the right side of the frame in a three-quarter profile, with his chin subtly lowered and his gaze directed downward. His expression is serious, calm, confident, and effortlessly stylish.
+Capture a tight chest-up portrait against a clean, light-gray studio background. Use soft, diffused studio lighting that gently illuminates his forehead, cheekbones, and facial contours while maintaining natural shadows and realistic skin texture.
+
+Apply a selective-color monochrome effect, rendering the entire photograph in black and white except for the rich golden-yellow sunglass lenses. Preserve realistic reflections and subtle transparency within the lenses. Authentic skin pores, natural facial imperfections, individually defined hair curls, realistic beard texture, deep blacks, balanced grayscale tones, subtle analog film grain, understated contrast, luxury eyewear campaign aesthetic, contemporary streetwear fashion editorial, cinematic photography, 85mm portrait lens aesthetic, photorealistic, 8K resolution, vertical 3:4 aspect ratio. Use the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, pose, sunglasses, clothing, lighting, and composition as closely as possible.
+
+Negative prompt: Plastic skin, excessive retouching, artificial skin texture, CGI, oversharpening, distorted sunglasses, opaque lenses, exaggerated muscles, smiling, colored skin, colored background, harsh shadows, text, logos, watermark.
 ```
 
 </details>
@@ -4828,81 +4908,6 @@ Skin is the complete obsession — rendered at a level that makes dermatologists
 Lighting is a single narrow Fresnel spotlight from high above and sharply to one side — the most brutal and revealing light possible, a column of cold white-blue light cutting across the face at a steep diagonal angle. The lit side of the face mercilessly exposed — every pore every follicle every skin surface variation caught by the raking light and made three-dimensional by micro-shadows. The light transition across the nose bridge razor sharp — lit side in brilliant cold detail, shadow side dissolving gradually into absolute black. No fill light anywhere — the shadow side is genuine darkness, total and final, only the faintest ghost of a razor-thin cold rim light from directly behind tracing the ear edge and jaw line with a thread of blue-white light — the only evidence the shadow side of the face exists.
 
 The lit areas of skin catch the cold spotlight with scientific precision — the nose tip the highest highlight point, the forehead plane catching a wide sweep of light, the cheekbone a sharp bright ridge, the upper lip a subtle highlight above the sealed mouth. Every surface variation between these points creating its own micro-shadow under the raking light — the face as a topographic map of human biology.
-```
-
-</details>
-
-<a id="gpt-image-1998-coastal-summer-travel-editorial"></a>
-### Late 1990s coastal summer travel portrait
-
-<a href="https://x.com/AIwithWania/status/2098773641303310647"><img src="../../previews/gpt-image-1998-coastal-summer-travel-editorial.jpg" width="360"></a>
-
-Fixes an era, a real-world location mood and a film look (Kodak grain, faded highlights, golden light) so the whole frame reads as one period magazine shoot. Detailed outfit, pose and setting lists plus a negative list keep the result candid and realistic.
-
-GPT Image 2.5 · Text-to-image · Source: [@AIwithWania on X](https://x.com/AIwithWania/status/2098773641303310647) · 118 likes on 2026-10-28
-
-[`travel-editorial`](tags.md#tag-travel-editorial) [`film-photography`](tags.md#tag-film-photography) [`1990s`](tags.md#tag-1990s) [`coastal`](tags.md#tag-coastal) [`fashion`](tags.md#tag-fashion)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create an ultra-realistic late-1990s summer travel editorial featuring a stylish young woman and a stylish young man in two separate portrait frames with the exact same visual theme and color grading.
-
-The setting is a dreamy coastal destination inspired by Jeju Island and the Greek islands, with crystal-blue sea, rocky coastline, white seaside cafés, flowering plants, distant mountains, small boats, warm wooden furniture, and bright clear summer skies.
-
-The woman is seated naturally at a charming seaside café. She wears a modest but fashionable pastel-blue puff-sleeve blouse with a flowing cream floral midi skirt, elegant minimal jewelry, and a relaxed straw hat. Her outfit must be tasteful and not revealing. Give her soft, slightly wavy shoulder-length hair with natural movement. Her pose should feel spontaneous and stylish—one hand resting lightly near her hat or hair, the other relaxed beside her, with a gentle natural smile.
-
-The man is seated casually in the same coastal atmosphere, wearing a cream linen shirt, relaxed beige trousers, classic sunglasses, minimal wristwatch, and clean white sneakers. Give him naturally messy wavy hair and an effortless vintage European summer look. One arm rests casually on the chair while the other hand is near his face, creating a relaxed editorial pose.
-
-Use warm 1990s film photography, subtle Kodak-style grain, slightly faded highlights, soft golden sunlight, realistic skin texture, gentle shadows, natural imperfections, rich ocean blues, creamy whites, muted pastels, and nostalgic analog color grading.
-
-Make both portraits look like they were photographed for a rare 1998 international summer travel magazine, candid rather than posed, sophisticated but effortless, cinematic yet completely realistic.
-
-No modern influencer look, no heavy makeup, no bold/revealing clothes, no artificial CGI appearance, no plastic skin, no excessive blur, no text or logos.
-
-Vibe: “A forgotten summer somewhere by the sea — 1998.”
-```
-
-</details>
-
-<a id="gpt-image-low-angle-selfie-bucket-hat-sky"></a>
-### Low angle selfie in frayed bucket hat against blue sky
-
-<a href="https://x.com/Zoyavelle/status/2096105094425240028"><img src="../../previews/gpt-image-low-angle-selfie-bucket-hat-sky.jpg" width="360"></a>
-
-A low camera angle, backlit sun for rim light and clouds grouped on one side give the frame a clear direction. Naming smartphone photography and no beauty filter pushes the result toward a candid phone snapshot look.
-
-GPT Image 2 · Text-to-image · Source: [@Zoyavelle on X](https://x.com/Zoyavelle/status/2096105094425240028) · 118 likes on 2026-10-29
-
-[`selfie`](tags.md#tag-selfie) [`portrait`](tags.md#tag-portrait) [`backlight`](tags.md#tag-backlight) [`outdoor`](tags.md#tag-outdoor)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Ultra-realistic high-resolution outdoor selfie portrait of a young adult woman, shot from a low-angle perspective with a smartphone camera. She has long, straight, dark brown hair flowing naturally in the wind, soft natural facial features, smooth realistic skin, subtle pink lips, and a calm neutral expression. She is wearing a black distressed/frayed bucket hat with a small white Nike-style logo on the front, narrow black oval sunglasses with dark reflective lenses, and a light pastel sage-green ribbed tank top with wide straps. Bright sunlight is positioned behind her head, creating a natural glowing rim light and subtle lens flare around her hair and hat. The background is a vivid deep blue summer sky filled with large fluffy white cumulus clouds, with dramatic cloud formations mainly on the right side and scattered clouds near the lower edges. Natural outdoor daylight, realistic skin texture, detailed individual hair strands, authentic smartphone photography, sharp facial details, high dynamic range, balanced exposure, cinematic sunlight, realistic shadows, vibrant but natural colors, slight wide-angle perspective, shallow atmospheric depth, photorealistic, 8K detail, no artificial beauty filter, candid Instagram-style aesthetic. Vertical composition, subject centered and filling most of the frame, low-angle close-up selfie.
-```
-
-</details>
-
-<a id="nano-banana-neon-cyberpunk-bearded-man-portrait"></a>
-### Bearded man in pink sunglasses, neon portrait
-
-<a href="https://x.com/Sheldon056/status/2033335996889379057"><img src="../../previews/nano-banana-neon-cyberpunk-bearded-man-portrait.jpg" width="360"></a>
-
-Names the subject, expression and wardrobe, then sets teal and magenta lighting to cast bold shadows across the face. A closing style line (cyberpunk-inspired studio photography) fixes the mood, and the reflective lenses add neon detail.
-
-Nano Banana 2 · Text-to-image · Source: [@Sheldon056 on X](https://x.com/Sheldon056/status/2033335996889379057) · 117 likes on 2026-10-28
-
-[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`boys-photo`](tags.md#tag-boys-photo)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Generated with Nano Banana 2 on
-@yapper_so
-.
-
-Prompt: Create a bold, cinematic portrait 8k ultra HD high details resulation of a confident young man a well groomed beard, looking upward with purpose. He wears vibrant pink sunglasses reflecting neon lights, He wears a black t-shirts. Dramatic lighting in teal and magenta casts bold shadows and highlights across his face. Style: edgy, modern, cyberpunk-inspired studio photography.
 ```
 
 </details>

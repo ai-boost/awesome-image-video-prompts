@@ -1,0 +1,32 @@
+id: gpt-image-2-6-vintage-christmas-couple-card
+title:
+  en: Vintage Christmas card of a couple kissing cheek
+  zh: 亲吻脸颊的情侣复古圣诞贺卡插画
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- christmas
+- greeting-card
+- couple
+- vintage
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2132390490477896119
+  credit: Saul Goodman
+  likes: 62
+  captured: '2026-12-15'
+  posted: '2026-12-14'
+notes:
+  en: The reference photo is uploaded and the prompt locks both faces with an explicit likeness clause, so the couple stays recognizable. Naming the medium (gouache, colored pencil), the palette and the exact lettering keeps the style and title text stable, and the no photorealism clause stops the output drifting into a photo.
+  zh: 上传参考照并用明确条款锁定两人的面部特征，让人物保持可辨认。指定水粉与彩铅质感、配色和标题字样，风格与文字更稳定，禁止照片写实的条款避免结果变成照片。
+prompt: |
+  Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
+
+  Illustrate the couple in a cute, romantic cartoon-storybook style, with warm expressions, soft rosy cheeks, and natural poses. Surround them with a decorated Christmas tree, red bows, golden stars, poinsettia flowers, festive lights, and a cozy Christmas atmosphere.
+
+  Add large, bold, hand-painted red lettering at the top reading "MERRY CHRISTMAS".
+
+  Use a warm cream paper background, rich Christmas red, forest green, golden yellow, and dark brown. Vintage gouache and colored-pencil texture, visible brush strokes, slightly imperfect hand-drawn outlines, and nostalgic handmade greeting-card aesthetics.
+
+  Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.

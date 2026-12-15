@@ -1,6 +1,6 @@
 # 音乐与舞蹈
 
-[返回目录](../../README_zh.md) · 全部 52 条
+[返回目录](../../README_zh.md) · 全部 53 条
 
 <a id="h3-pink-panic-punk-mv"></a>
 ### 红格靴动漫少女滑入朋克MV画面
@@ -2534,6 +2534,45 @@ The result should look like the original video was filmed with <image_1> instead
 ONE MAIN CHARACTER ONLY.
 NO IDENTITY DRIFT.
 NO EXTRA VERSION OF <image_1>.
+```
+
+</details>
+
+<a id="seedance-mirror-studio-arrival-handheld"></a>
+### 女子走进镜面舞蹈室，手持摄像机拍摄
+
+<a href="https://x.com/mehvishs25/status/2129428168599855445"><img src="../../previews/seedance-mirror-studio-arrival-handheld.jpg" width="360"></a>
+
+提示词指定了拍摄格式（2000年代初的 MiniDV，带颗粒感和柔和锐度）以及拍摄者的角色，即朋友手持跟拍、自动对焦反复调整、镜子画面略歪，让画面像日常录像而不是音乐视频。参考照片加上需要保持不变的外貌特征列表来锁定人物形象，运动鞋摩擦地板声、呼吸声和蓝牙音箱等音频细节让场景更真实。
+
+Seedance 2.5 · 参考生视频 · 出处: [@mehvishs25 on X](https://x.com/mehvishs25/status/2129428168599855445) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`k-pop`](tags.md#tag-k-pop) [`dance`](tags.md#tag-dance) [`found-footage`](tags.md#tag-found-footage) [`minidv`](tags.md#tag-minidv)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second ultra-realistic personal home-video capturing a young Korean woman in her early 20s practicing choreography inside a modern dance studio. Use the uploaded reference photo as the exact character reference. Maintain her facial identity, hairstyle, eye color, skin tone, makeup, and natural body proportions consistently throughout the video.
+
+Visual Style: Authentic early-2000s MiniDV footage, photorealistic live-action, casual handheld filming by a friend, slightly shaky camera movements, imperfect framing, occasional autofocus adjustments, subtle exposure fluctuations, natural digital grain, soft camcorder sharpness, and an intimate behind-the-scenes atmosphere.
+
+Scene & Action:
+
+She arrives at the dance studio wearing a fitted white baby tee, relaxed low-rise dark grey sweatpants, and comfortable white sneakers. Her long black hair is loosely tied in a high ponytail, with a few strands falling naturally around her face. She drops her small shoulder bag near the wall, connects her phone to the studio speaker, and starts stretching.
+
+As the music begins, she practices a lively K-pop-inspired dance routine in front of a large studio mirror. She starts slowly, marking the choreography with her hands and feet, then gradually performs the moves with more confidence and energy.
+
+Show her practicing rhythmic footwork, sharp arm movements, smooth body transitions, turns, and coordinated hip-hop dance steps. She occasionally stops to replay a section, watches herself in the mirror, adjusts her positioning, and tries the choreography again.
+
+Include a moment where she gets one move wrong, laughs at herself, shakes her head playfully, and immediately attempts it again. The camera captures spontaneous close-ups of her expressions, her sneakers moving across the wooden floor, and her reflection in the mirror.
+
+Towards the end, she performs the entire short routine with more confidence, finishes with a playful pose, and laughs breathlessly while looking directly at the camera.
+
+She casually says, “Wait, let me do that one more time!” before laughing.
+
+Camera Direction: Footage recorded by a friend standing around the studio, casually following her movements. Mix wide shots showing the full choreography, slightly crooked mirror shots, spontaneous close-ups, occasional zoom-ins, and imperfect camera repositioning. Keep the filming spontaneous and personal, like a friend documenting an ordinary dance practice session rather than a professionally produced music video.
+
+Audio: Natural studio ambience, sneakers squeaking against the wooden floor, footsteps, clothing movement, breathing, occasional laughter, distant voices, and music playing softly from a Bluetooth speaker. The music should feel like an original upbeat K-pop-inspired instrumental without recognizable copyrighted songs.
 ```
 
 </details>

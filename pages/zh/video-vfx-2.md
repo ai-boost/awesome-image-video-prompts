@@ -1,6 +1,44 @@
 # 特效与变身转场
 
-[返回目录](../../README_zh.md) · 全部 103 条 · [1](video-vfx.md) · **2**
+[返回目录](../../README_zh.md) · 全部 104 条 · [1](video-vfx.md) · **2**
+
+<a id="seedance-tokyo-skyline-confetti-motion-graphics"></a>
+### 雨落几何图形拼成东京天际线
+
+<a href="https://x.com/noorwithwifi/status/2091194579689394463"><img src="../../previews/seedance-tokyo-skyline-confetti-motion-graphics.jpg" width="360"></a>
+
+提示词按时间顺序写出场景：先下雨，再拼成天际线，散开后围绕晴空塔重组，最后落成一排圆点。明确指定五种颜色和结束画面，让动效有可预期的收尾。
+
+Seedance 2.5 · 文生视频 · 出处: [@noorwithwifi on X](https://x.com/noorwithwifi/status/2091194579689394463)
+
+[`motion-graphics`](tags.md#tag-motion-graphics) [`3d-animation`](tags.md#tag-3d-animation) [`tokyo`](tags.md#tag-tokyo) [`abstract`](tags.md#tag-abstract)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a vibrant 3D motion graphics animation where colorful spheres, bars, and cylinders rain onto a neutral background and assemble into a stylized Tokyo skyline with Tokyo Tower, pagodas, and floating orbs. The cityscape scatters into geometric confetti, then rapidly reforms around Tokyo Skytree before dissolving again into five color groups red, dark blue, pink, teal, and yellow that settle into a clean row of flat circles. Smooth transitions, dynamic motion, polished 3D lighting, and a modern minimalist aesthetic.
+```
+
+</details>
+
+<a id="seedance-watercolor-chinese-girl-timelapse"></a>
+### 手绘延时中国风水彩少女插画
+
+<a href="https://x.com/leo_xiaolei/status/2100043047857729721"><img src="../../previews/seedance-watercolor-chinese-girl-timelapse.jpg" width="360"></a>
+
+按秒分段，依次完成轮廓、黑线分格、散点上色和最后金色点亮，让模型有清晰的时序。俯视镜头只拍双手，并以参考图锁定最终构图，画面更稳定。
+
+Seedance 2.5 · 参考生视频 · 出处: [@leo_xiaolei on X](https://x.com/leo_xiaolei/status/2100043047857729721)
+
+[`watercolor`](tags.md#tag-watercolor) [`timelapse`](tags.md#tag-timelapse) [`hand-drawn`](tags.md#tag-hand-drawn) [`illustration`](tags.md#tag-illustration)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+俯视镜头对准桌面上的一本白色水彩画册，纸张起初完全空白，侧上方照射着柔和自然光，桌面摆放铅笔、黑色代针笔、细水彩笔与调色盘。画面中仅出现一双女性纤细的手，无人脸出现。 前 2 秒，女性右手拿起铅笔以高节奏缩时画出轮廓：中央是粉红长发的国风少女，右手比出 V 字手势，左手持一把小团扇，身穿白色交领上衣搭配粉红马面裙，发间佩戴花簪，头顶有带缠枝莲纹的圆形彩窗光环；左侧描出中式牌楼轮廓，右侧勾出青瓦水榭与锦鲤池塘，远方浮现云雾缭绕的连绵青山，左右上角同步画出两朵如意形祥云，外围以中式圆拱花窗边框与海棠枝条环绕。 第 3 秒，手持黑色代针笔快速描绘，将所有轮廓收整成如彩色玻璃镶嵌般粗黑利落的分格线条，线条分割出头发、交领上衣、马面裙、团扇、光环、牌楼、水榭、池塘、远山、祥云与外框花朵等独立色块区域。 第 4 至 7 秒进入上色阶段，女性右手握着水彩笔进行跳跃式、不连续、多区域同时推进的分散上色：笔尖先落在中央少女的粉红头发涂抹渐层色块，随即跳至右上角祥云点上淡黄色；接着笔尖跳转到左侧牌楼刷上朱红，再跳至右下角池塘涂上湛蓝水色与橘白锦鲤；随后又跳回腰间系带染上金黄，跳至左上角祥云补色，再分散跳去外框海棠点上粉白，最后随机补上远山的灰蓝与天空的紫粉色洗色。整体上色过程刻意呈现东一块、西一块、无固定顺序的散点推进节奏，色彩在黑色分格线内自然晕染重叠。 最后 1 秒，女性的手在光环与花簪细节处点上金色亮部收尾，水彩笔放下并移出画面，镜头缓慢拉远，完整展示画册上精致完成、色彩斑斓、带有浓烈手绘温度的国风少女花窗玻璃水彩插画。人物位置、景物分布与画面层次参照参考图片，服饰、建筑、山景和装饰均以以上中国元素描述为准。
+```
+
+</details>
 
 <a id="seedance-witch-tea-spell-spat-back"></a>
 ### 魔法茶过热，又被吐回杯中

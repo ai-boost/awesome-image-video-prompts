@@ -1,0 +1,34 @@
+id: nano-banana-iphone-selfie-ceiling-close-up
+title:
+  en: Low angle iPhone selfie of woman under ceiling light
+  zh: 低角度手机自拍，女子仰望天花板吊灯
+model: Nano Banana 3
+mode: image-edit
+category: portrait
+tags:
+- selfie
+- portrait
+- ugc
+- photorealistic
+source:
+  name: '@brestho on X'
+  url: https://x.com/brestho/status/2130967099887796440
+  credit: Thomas Bres
+  likes: 208
+  captured: '2026-12-15'
+  posted: '2026-12-10'
+notes:
+  en: A 9:16 extreme close up with a low camera angle and tilted head sets the framing, and the request for an unedited iPhone front camera frame adds grain, overhead light and skin texture. Two reference images lock the identity and the pose so the same woman can be reused across shots.
+  zh: 9:16 的极致特写配合低机位和微微后仰的头部定下构图，再要求画面像未经编辑的 iPhone 前置摄像头截图，颗粒感、顶光和皮肤质感因此更接近真实手机拍摄。两张参考图分别锁定人物长相和姿势，便于在多个镜头中复用同一人物。
+prompt: |
+  1. La first frame, avec Nano Banana 3 :
+
+  "Using the exact woman from the uploaded reference sheet @ image1 (identical face, dark hair, freckles). Recreate the exact pose, framing, and background from @ image2.
+
+  Generate a single 9:16 vertical image. Extreme close-up selfie video frame, low camera angle looking up towards the ceiling. Her head is slightly tilted back, looking down into the camera lens with a raw, neutral expression. Her hand is resting softly near her chin and lower lip. Background is a blurry white ceiling with a metallic light fixture and a hint of a room behind her.
+
+  The image must look like a paused frame from an unedited iPhone front-facing video—authentic, slightly grainy, indoor overhead lighting, photorealistic skin texture. NO text, NO TikTok logos, NO watermarks."
+
+  2. Le face swap vidéo, avec Wan 4 :
+
+  "Replace the person in @ video1 with the character in @ image1. Keep the reference character's face, hair and clothing. Follow the source performance's pose, gaze, expression and movement. Preserve the scene, the camera and the background."

@@ -1,0 +1,326 @@
+id: seedance-locker-corridor-bully-takedown
+title:
+  en: Student fends off three bullies at lockers
+  zh: 女学生在储物柜前击退三名欺凌者
+model: Seedance 2.5
+mode: reference-to-video
+category: action
+tags:
+- martial-arts
+- korean-drama
+- slow-motion
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2122318706965459290
+  credit: Just_sharon7
+  captured: '2026-12-15'
+  posted: '2026-11-16'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Just_sharon7/status/2122318706965459290
+notes:
+  en: Four reference images lock each character's identity, and a second-by-second timeline with a camera move for each beat keeps the 30 second choreography readable. Key impacts get a 120 FPS slow motion insert while the rest plays in real time handheld, which sells the hits without cartoon physics.
+  zh: 四张参考图锁定每个角色的身份，逐秒分镜并为每个节拍指定镜头运动，让 30 秒的格斗编排清晰可读。关键撞击处插入 120 帧慢动作，其余部分保持实时手持拍摄的节奏感，让打击更有力量又不显得卡通。
+prompt: |
+  Ultra-realistic Korean K-Drama action thriller featuring Hollywood-level stunt choreography, brutal-looking close-range combat, explosive counterattacks, intense emotional expressions, realistic body physics, powerful impacts, dynamic handheld cinematography, rapid tracking shots, dramatic whip pans, and 120 FPS slow-motion impact inserts.
+  Professional cinematic lighting, realistic sound design, grounded martial arts choreography, natural human movement, and physically believable collisions.
+
+  Every fight sequence must feel intense, aggressive, unpredictable, and visually spectacular without supernatural abilities or cartoon physics.
+
+  CHARACTERS
+
+  FEMALE LEAD — @[Image 1]\(image_1)
+
+  A beautiful 23-year-old Korean college student. Maintain her exact facial identity, hairstyle, clothing, body proportions, and overall appearance from the reference image throughout the entire video.
+
+  She initially appears quiet, innocent, and vulnerable, but possesses exceptional martial arts skills, lightning-fast reflexes, extraordinary precision, and controlled aggression.
+
+  MAIN BULLY — @[Image 2]\(image_2)
+
+  An arrogant 24-year-old Korean male college student with a tall, muscular physique, messy platinum-blonde hair, a black leather jacket, white shirt, dark jeans, and black boots.
+
+  Extremely aggressive personality, cruel facial expressions, intimidating body language, and explosive anger.
+
+  BULLY 2 — @[Image 3]\(image_3)
+
+  A tall, athletic Korean male student with short black hair, wearing a grey school blazer and black trousers. Aggressive, confident, and physically intimidating.
+
+  BULLY 3 — @[Image 4]\(image_4)
+
+  A muscular Korean male student with brown hair, wearing a black varsity jacket and dark pants. Violent, impulsive, and aggressive.
+
+  SCENE 1 (0–4 SEC) — THE PUBLIC HUMILIATION
+
+  A long corridor inside a modern Korean college. Metallic blue lockers line both sides of the hallway. Students walk through the corridor under bright overhead lighting.
+
+  The female lead @[Image 1]\(image_1) stands beside her open locker, quietly taking out her books.
+
+  Suddenly, the platinum-blonde bully @[Image 2]\(image_2) aggressively approaches her.
+
+  BOOOOM!
+
+  He violently slams her locker door shut with his hand.
+
+  The girl instinctively steps backward, visibly startled.
+
+  Without warning, the bully snatches the books from her hands and aggressively throws them into the air.
+
+  Books and notebooks scatter across the polished corridor floor.
+
+  The bully shouts angrily in English:
+
+  "HEY! PICK THEM UP!"
+
+  His two friends @[Image 3]\(image_3) and @[Image 4]\(image_4) burst into mocking laughter.
+
+  The camera rapidly pushes toward the girl's face, capturing her shocked expression in an extreme close-up.
+
+  Camera: Aggressive handheld movement, fast push-in, dramatic facial close-up.
+
+  SCENE 2 (4–8 SEC) — THE FIRST ATTACK
+
+  The girl quietly kneels to collect her scattered books.
+
+  Suddenly, the main bully raises his right leg and launches a powerful kick toward her shoulder.
+
+  WHOOOOSH!
+
+  With lightning-fast reflexes, the girl instantly raises her left forearm and blocks the incoming kick.
+
+  THUUUD!
+
+  A brief 120 FPS slow-motion insert captures the precise moment of impact.
+
+  The bully's expression immediately changes from arrogance to shock.
+
+  Before he can recover, the girl explosively rises to her feet.
+
+  She controls his extended leg, pivots sharply, and executes a rapid rotational sweep that destroys his balance.
+
+  BAAAAM!
+
+  The bully crashes sideways onto the floor beside the lockers.
+
+  The metallic locker doors shake violently from the nearby collision.
+
+  The camera follows his fall with a fast downward tracking movement.
+
+  Camera: Extreme close-up, slow-motion kick block, explosive tracking shot.
+
+  SCENE 3 (8–13 SEC) — THE LOCKER DOMINO
+
+  Bully 2 angrily screams:
+
+  "YOU'RE DEAD!"
+
+  He charges directly toward the girl at full speed and throws a powerful right-hand punch.
+
+  The girl instantly moves her head sideways, narrowly avoiding the strike.
+
+  Without hesitation, she counters with a rapid body punch toward his ribs.
+
+  THUD!
+
+  She immediately follows with a powerful palm strike to his shoulder.
+
+  THUD!
+
+  The bully stumbles backward.
+
+  The girl plants her supporting foot, rotates her hips, and delivers a lightning-fast spinning back kick.
+
+  BOOOOOOM!
+
+  The kick drives him backward into the metallic blue lockers.
+
+  Three adjacent locker doors swing open from the vibration and collide against one another in rapid succession.
+
+  CLANG! CLANG! CLANG!
+
+  The metallic impacts create a spectacular domino-like chain reaction.
+
+  The camera captures the entire collision in a low-angle lateral tracking shot.
+
+  Camera: Rapid sideways tracking, low-angle impact framing, realistic metallic vibration.
+
+  SCENE 4 (13–19 SEC) — TWO AGAINST ONE
+
+  The main bully struggles back to his feet.
+
+  At the same moment, Bully 3 charges forward.
+
+  Both attackers rush toward the girl simultaneously.
+
+  The main bully throws a violent left hook.
+
+  The girl instantly ducks beneath the punch.
+
+  Bully 3 launches a powerful front kick.
+
+  She pivots sharply to the side.
+
+  The kick misses its intended target, causing Bully 3 to collide awkwardly with his own friend.
+
+  The girl immediately launches an explosive counterattack.
+
+  Rapid combat choreography:
+
+  A lightning-fast defensive block redirects an incoming strike.
+
+  A powerful right palm strike forces the first attacker backward.
+
+  A rapid spinning kick interrupts the second attacker's forward momentum.
+
+  A low sweeping takedown knocks one bully off balance.
+  A close-range shoulder throw sends the remaining attacker crashing onto the floor.
+  BAM! THUD! CRASH!
+  One bully collapses beside the lockers.
+  The other slides across the polished corridor floor.
+
+  The camera continuously circles the female lead, following every block, pivot, strike, and throw without unnecessary pauses.
+
+  All movements must connect naturally, with believable momentum, realistic footwork, and clear cause-and-effect choreography.
+
+  Camera: Continuous dynamic orbit, aggressive handheld tracking, fast impact framing.
+
+  SCENE 5 (19–25 SEC) — THE FINAL EXPLOSIVE COMBO
+
+  The platinum-blonde main bully pushes himself off the floor, trembling with anger.
+
+  His face twists into a furious expression.
+
+  He screams:
+
+  "I'LL KILL YOU!"
+
+  He charges toward the girl at full speed and launches a powerful straight punch.
+
+  At the very last moment, she sharply dodges sideways.
+
+  The bully's fist slams directly into a metallic locker door.
+
+  CLAAAAANG!
+
+  The locker door bends inward slightly from the impact.
+
+  The girl instantly controls his extended wrist.
+
+  Using his forward momentum, she executes a powerful rotational throw.
+
+  BOOOOOOM!
+
+  The bully crashes onto the corridor floor.
+
+  He desperately attempts to stand and throws another punch.
+
+  The girl blocks it with exceptional precision.
+
+  She immediately delivers two rapid, controlled body strikes.
+
+  THUD! THUD!
+
+  Without giving him time to recover, she rotates into a spectacular spinning hook kick, making controlled contact near his shoulder.
+
+  WHOOOOOSH — THUUUUD!
+
+  The bully loses his balance completely and collapses onto the floor.
+
+  A brief 120 FPS slow-motion insert emphasizes the final kick, followed immediately by a return to real-time speed.
+
+  The camera drops into a dramatic low-angle shot, revealing the girl standing in a powerful martial arts stance.
+
+  Her breathing is controlled.
+
+  Her expression is cold and fearless.
+
+  Camera: Explosive whip pans, close-range impacts, brief slow-motion final kick, dramatic low-angle hero shot.
+
+  SCENE 6 (25–30 SEC) — THE WRONG STUDENT
+
+  All three bullies sit defeated on the corridor floor, shocked and visibly frightened.
+
+  The surrounding students stand completely silent.
+
+  The main bully looks up at the girl with fear in his eyes.
+
+  She calmly bends down and collects her scattered books.
+
+  She straightens her clothes and slowly approaches him.
+
+  The camera moves into an extreme close-up of her face.
+
+  Maintaining a cold, confident expression, she looks directly into his eyes and says in English:
+
+  "You picked the wrong girl."
+
+  The bully instinctively moves backward in fear.
+
+  Without another word, she turns around and calmly walks down the corridor, carrying her books.
+
+  The camera slowly pulls backward.
+
+  Final cinematic shot:
+
+  The three defeated bullies remain on the floor, surrounded by rattling metallic lockers, scattered notebooks, and stunned students.
+
+  The female lead disappears into the distance without looking back.
+
+  CUT TO BLACK.
+
+  SOUND DESIGN
+
+  Highly realistic, aggressive cinematic sound effects throughout the entire sequence.
+
+  Explosive metallic locker slams and vibrations.
+
+  Rapid footsteps and realistic shoe friction.
+
+  Sharp punch and kick whooshes.
+
+  Heavy, grounded body impacts.
+  Clothing movement and fabric friction.
+  Realistic breathing and exertion.
+  Students gasping and reacting.
+  Loud metallic crashes during the locker domino sequence.
+  Dramatic bass drops synchronized with major impacts.
+  Rising tension effects during the final confrontation.
+  BACKGROUND MUSIC: Dark Korean action-thriller soundtrack featuring aggressive percussion, deep cinematic bass, escalating tension, rapid rhythmic beats, and explosive impact accents.
+  Reduce the music briefly during the final dialogue to emphasize the girl's voice.
+  CAMERA DIRECTION
+
+  Time
+
+  Camera movement
+
+  0–4s
+  Handheld medium shots, aggressive push-in, extreme facial close-up
+  4–8s
+  Close-range tracking, 120 FPS slow-motion kick block
+  8–13s
+  Rapid lateral tracking, low-angle locker collision
+  13–19s
+  Continuous dynamic camera orbit during the two-on-one fight
+  19–25s
+  Fast whip pans, close-range impact shots, brief slow-motion final kick
+  25–30s
+  Dramatic facial close-up, slow cinematic dolly-out
+  STRICT GENERATION RULES
+  1. Character identity lock: Maintain the exact facial identities, hairstyles, outfits, and body proportions of all four reference characters throughout the entire 30 seconds.
+  2. Realistic martial arts: Every punch, kick, block, sweep, and throw must feature physically believable movement, grounded footwork, natural momentum, and realistic impact reactions.
+  3. Maximum fighting intensity: The female lead must fight with exceptional speed, precision, agility, and controlled aggression. Avoid unnecessary pauses, repetitive attacks, or slow choreography.
+  4. Clear action continuity: Maintain consistent character positions and spatial relationships throughout the fight. Every movement must connect logically to the next.
+
+  5. Realistic collisions: Locker impacts, falling bodies, and metallic vibrations must follow believable physics. No flying bodies or exaggerated supernatural force.
+
+  6. Precise combat timing: Every strike must have clear physical contact or a realistic near miss. Avoid punches passing through bodies or disconnected reactions.
+
+  7. Camera consistency: Use professional cinematic camera movements that emphasize action intensity while keeping the choreography readable.
+
+  8. Dialogue accuracy: All spoken dialogue must be in English, with accurate lip synchronization and natural Korean-accented English delivery.
+
+  9. Visual consistency: Maintain the same Korean college corridor, metallic blue lockers, lighting conditions, and background environment throughout the video.
+
+  10. No generation errors: No character swapping, facial distortion, extra limbs, disappearing objects, teleportation, unnatural body movement, cartoon physics, excessive blood, or gore.
+
+  FINAL PRIORITY: Maximum action intensity, explosive close-range martial arts, ultra-realistic Korean revenge-thriller cinematography, seamless fight choreography, realistic physical impacts, nonstop momentum, satisfying revenge, and a powerful final dialogue:
+
+  "You picked the wrong girl."

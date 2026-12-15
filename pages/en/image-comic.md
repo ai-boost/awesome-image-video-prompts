@@ -1,6 +1,6 @@
 # Comics and storyboards
 
-[Back to the list](../../README.md) · All 21 entries
+[Back to the list](../../README.md) · All 22 entries
 
 <a id="nano-banana-fluffy-creatures-treehouse-story"></a>
 ### Three Fluffy Creatures Planning a Treehouse
@@ -354,6 +354,55 @@ Comic-Book version art
 Gemini Nano Banana 2
 
 Prompt: Dynamic split-face concept art in detailed pencil & ink style: handsome young adult male, half his face calm realistic human with messy hair, intense gaze and natural skin texture; the other half explodes into a powerful superhero mask inspired by urban vigilante - black base with crimson red accents, sharp geometric patterns, reflective white eye lenses, subtle web cracks. Vertical divide looks like torn paper or shattered glass effect, strong side lighting with deep shadows, artistic cross-hatching and stippling, high contrast, epic movie poster mood, dark smoky background, intricate linework, masterpiece illustration
+```
+
+</details>
+
+<a id="nano-banana-weekly-shonen-japan-cover"></a>
+### Manga cover of crowned hero on convenience store shelf
+
+<a href="https://x.com/tokyo_Valentine/status/1974686323345854527"><img src="../../previews/nano-banana-weekly-shonen-japan-cover.jpg" width="360"></a>
+
+Attach a character image as the reference, then give the model a full magazine layout (title position, feature text, issue number, price, barcode) so it builds a believable cover rather than a loose illustration. Placing the cover on a convenience store shelf with a low camera angle makes the result read as a photographed physical magazine.
+
+Nano Banana Pro · Edit · Source: [@tokyo_Valentine on X](https://x.com/tokyo_Valentine/status/1974686323345854527) · 73 likes on 2026-12-15
+
+[`manga`](tags.md#tag-manga) [`magazine-cover`](tags.md#tag-magazine-cover) [`character`](tags.md#tag-character) [`japan`](tags.md#tag-japan)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Illustration processing:
+The background of the attached image will be removed, and the character will be converted into an embroidery piece and placed on the cover.
+(The illustration will be output and reconstructed as the cover of a boys' manga magazine.)
+Theme / Overview:
+The character depicted in the image will be reconstructed
+for the cover of the fictional manga magazine "Weekly Shonen JAPAN."
+With the theme of "talent that will heat up the world," the illustrations will be drawn with a composition that conveys a sense of speed, passion, and dynamism.
+The entire magazine will have an energetic design typical of Japanese boys' magazines,
+maximizing the appeal of the characters and the passion of the story.
+Illustration processing / conversion rules:
+The character's design will follow the illustration in the image.
+Costumes: While respecting the colors of the original illustration, they will be reconstructed with bright colors that suit a Jump-style boys' magazine.
+Background: A sense of dynamism will be created using concentration lines, explosions, lightning, gradients, speed effects, etc.
+Magazine layout:
+- The title logo "Weekly Shonen JAPAN" will be placed at the top center.
+- Subtitles and feature headlines (e.g., "New series starts!", "Front page in color!") are boldly placed in the bottom right or left.
+- Catchphrases (e.g., "The curtain rises on the legend!!", "The birth of the next generation hero!!") are boldly placed.
+
+Printing style: Realistic reproduction of glossy paper, ink reflection, fluorescent colors, and printing dots.
+Character settings:
+Design: Faithful to the illustration (including hairstyle, eyes, clothing, and accessories).
+Color: High contrast and clear tones. Colors are emphasized while balancing with the background.
+Camera/Direction:
+Angle: A shot from slightly below emphasizes the heroic nature. The gaze is as if looking down on the reader.
+Magazine Design:
+Top: Magazine name "Weekly Shonen Japan" + "WEEKLY SHONEN JAPAN" in English
+Right: Issue number (e.g., No. 45), release date, price (e.g., ¥320)
+Left: Feature text (e.g., "New series starts!!", "16 pages in color on the front page!!", "Shocking developments in the next issue!!")
+Bottom: Catchphrase, barcode area, etc.
+Location: The generated weekly manga magazine is lined up in the magazine section of a Japanese convenience store.
+*Check* The magazine is designed like a Japanese weekly manga magazine.
 ```
 
 </details>

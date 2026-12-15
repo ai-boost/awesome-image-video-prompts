@@ -1,6 +1,6 @@
 # VFX and transformations
 
-[Back to the list](../../README.md) · All 103 entries · **1** · [2](video-vfx-2.md)
+[Back to the list](../../README.md) · All 104 entries · **1** · [2](video-vfx-2.md)
 
 <a id="veo-giant-girl-shibuya-crossing"></a>
 ### Giant girl kneeling over a Tokyo crossing
@@ -2806,6 +2806,49 @@ Photorealistic, ultra-detailed fluid and object physics, perfect volume and surf
 
 </details>
 
+<a id="seedance-giant-woman-park-workers-cleanup"></a>
+### Giant woman lying in park, workers cleaning her face
+
+<a href="https://x.com/devgetsit/status/2131404233379353037"><img src="../../previews/seedance-giant-woman-park-workers-cleanup.jpg" width="360"></a>
+
+A timed shot list with hard cuts sets the structure, and the real documentary phone footage block with explicit not CGI anchors pushes the realism. The scale sells because the tiny workers are framed against the giant's shoulder and eyelashes, and the sealed mouth and always-alive face rules keep the character consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@devgetsit on X](https://x.com/devgetsit/status/2131404233379353037) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`giantess`](tags.md#tag-giantess) [`scale-illusion`](tags.md#tag-scale-illusion) [`handheld`](tags.md#tag-handheld) [`documentary-style`](tags.md#tag-documentary-style)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Horizontal 16:9 video, 20 seconds, a series of handheld close-up shots with hard cuts, filmed on a bright sunny day in a city park. Real documentary phone footage: slight shake, natural sunlight, real shadows, slight video compression, everything sharp, photorealistic, like real footage, not CGI, not a 3D render, not cartoon, not stylized, no music, only real sound: water hissing from hoses, foam spraying, squeaky brushes, workers shouting, birds.
+
+The scene: a giant woman, a real living giantess as tall as a ten-story building, lies flat on her back on the huge green grass lawn of the park, relaxed, her whole body stretched out on the grass, her head resting on the grass, turned slightly to one side: her left cheek lies on the muddy wet grass and is hidden from view, her right cheek and her face point up at the sky. She wears a simple light summer tank top and denim shorts, barefoot. Her head alone is as big as a house. She is a gorgeous woman with hugely overfilled, giant, plump rosy-red lips, three times the size of normal lips, the most striking thing on her face, long lashes, light glam makeup, long hair spread out on the grass. Her mouth is sealed shut the entire video: her lips are pressed tightly together with no gap, her teeth are never visible, not even for a moment.
+
+Her face is fully alive in every single shot, never frozen for even a second: she blinks, her eyes move and follow the workers, her eyebrows move, her nostrils flare, her cheeks twitch, and she reacts to every touch instantly with a new facial expression.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not smooth: visible pores, fine lines, fine vertical lip creases, soft peach fuzz on her cheeks, slightly uneven natural skin tone, real water droplets beading and running down her skin. The soft skin dents under the workers' boots and tools and springs back.
+
+The same giant woman with the same face in every shot. The workers: three real adult men over 25 with normal human proportions, in crinkled yellow raincoats and rubber boots, real people, not toy figurines. Three clearly different men: a tall bald guy with a black beard, a short stocky redhead, a skinny guy in a backwards cap. They use ladders, hoses, a foam cannon, push brooms, mops, a pressure washer and a window squeegee. The foam is light pink car wash suds, airy bubbles that pop and run off with the water.
+
+Shot 1 (0-2.5s), low handheld shot from the grass right behind the running workers: the three tiny workers in yellow raincoats sprint along her giant bare shoulder and the strap of her tank top toward her face, dragging hoses and carrying ladders and a foam cannon, like a rescue crew rushing to help. Her shoulder in the foreground, her neck rising from it, her giant face above seen from the side; next to her the workers are no bigger than her eyelashes. Her eye turns toward them and she raises one eyebrow suspiciously, lips pressed closed.
+
+Shot 2 (2.5-5s), over the shoulder of a worker, close-up of her forehead: the foam cannon covers her forehead in suds. She frowns, her eyebrows pull together, her forehead wrinkles into folds and the worker standing on it sways on the wrinkles. She rolls her eyes.
+
+Shot 3 (5-7.5s), extreme macro close-up of one eye: a push broom sweeps through her long lashes. Her eye blinks fast and gets watery, her pupil darts after the broom, her lashes flap and push the worker back.
+
+Shot 4 (7.5-10s), three-quarter side close-up of her nose: a pressure washer jet hits the tip of her nose. She wrinkles her nose, her nostrils flare, her whole face scrunches up like she is about to sneeze; instead she blows out hard through her nose and the worker's cap flies off.
+
+Shot 5 (10-12s), side profile close-up of her lips: two workers scrub her lips with mops, the lip skin dents under the mops. Her lips twitch and the corners curl down in annoyance, her lips stay pressed flat together, never puckered; her eyes glance down at the workers.
+
+Shot 6 (12-14.5s), close-up of her right cheek and eye: a worker drags a squeegee down her wet right cheek. It tickles: her eye squints with a held-back laugh, her cheek lifts into a smile while her lips stay pressed shut, and the worker slides down her rising cheek.
+
+Shot 7 (14.5-20s), medium shot from above of her whole face: her face is clean and glistening, the workers next to her head high-five, proud. Then she slowly turns her head the other way, and the left side of her face that was lying on the ground comes into view: her left cheek, temple and jaw are covered in thick brown mud, dirt and stuck blades of grass, while her lips stay clean. The workers freeze and drop their mops. She looks straight into the camera and flutters her lashes innocently.
+
+Realistic physics: real water, real mud, real body weight, people slip and fall naturally. Never gross: no spitting, no drool, no snot, her mouth never opens, nobody goes into her mouth or nostrils.
+```
+
+</details>
+
 <a id="seedance-giant-woman-pool-comedy"></a>
 ### Giant woman in pool, tiny man climbs ladder
 
@@ -4238,88 +4281,6 @@ Visual: The camera pulls back to reveal the giant bowl of popcorn. The tiny chef
 She stares at the empty countertop in complete disbelief.
 
 Audio: Kernel rattles, spoon clinks, popcorn popping, tiny footsteps, bowl vibrations, salt shaker sounds, sliding effects, comedic impacts, playful upbeat music, no dialogue.
-```
-
-</details>
-
-<a id="seedance-tiny-chef-giant-kitchen"></a>
-### Tiny hand-drawn chef beside giant wooden spoon
-
-<a href="https://x.com/AIwithSynthia/status/2105129836750786993"><img src="../../previews/seedance-tiny-chef-giant-kitchen.jpg" width="360"></a>
-
-A mixed-reality structure pairs a 2D hand-drawn character with a photorealistic kitchen, and macro and low-angle shots sell the scale gap. Numbered visual beats in time order plus a separate audio list keep the multi-step sequence readable.
-
-Seedance 2.5 · Text-to-video · Source: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2105129836750786993)
-
-[`mixed-reality`](tags.md#tag-mixed-reality) [`2d-animation`](tags.md#tag-2d-animation) [`kitchen`](tags.md#tag-kitchen) [`macro`](tags.md#tag-macro)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Subject
-A miniature hand-drawn 2D animated girl with curly black hair, a yellow apron, red sneakers, and a tiny wooden spoon, cooking inside a realistic full-sized kitchen.
-
-Style
-Mixed-reality hybrid animation combining playful 2D hand-drawn doodle character art with a photorealistic live-action kitchen. Whimsical stop-motion physics, expressive line animation, exaggerated scale, warm cinematic lighting, and playful cooking sound effects.
-
-Camera & Framing
-Macro close-ups, low-angle tracking shots, overhead kitchen perspectives, dramatic push-ins, and shallow depth of field emphasizing the tiny chef against oversized kitchen objects.
-
-Audio & Scene Breakdown
-
-Visual: The tiny chef stands beside a giant mixing bowl, struggling to climb onto a wooden spoon before using it as a makeshift ladder.
-
-Visual: She jumps into the bowl and rapidly mixes pancake batter while the whisk spins around her like a giant amusement-park ride.
-
-Visual: She slides down a stream of pancake batter onto a massive frying pan, narrowly avoiding a falling blueberry.
-
-Visual: The pancake suddenly flips into the air. She jumps onto it and rides it like a surfboard as it spins above the pan.
-
-Visual: She lands on a giant plate, then uses a strawberry as a trampoline to bounce onto a stack of pancakes.
-
-Visual: She proudly places a tiny strawberry on top, but the strawberry rolls away. She chases it across the enormous plate.
-
-Visual: The camera pulls back to reveal the finished pancake breakfast. The tiny chef sits on the edge holding her spoon proudly—then a giant fork suddenly enters frame and lifts the entire pancake stack away. She freezes in disbelief.
-
-Audio: Playful kitchen ambience, whisking, batter splashes, pancake flip, tiny footsteps, comedic impact sounds, subtle upbeat music, no dialogue.
-```
-
-</details>
-
-<a id="seedance-tokyo-platform-snap-anime-manga"></a>
-### Snap transforms Tokyo platform through anime and manga styles
-
-<a href="https://x.com/Zyrellix/status/2096961937770697155"><img src="../../previews/seedance-tokyo-platform-snap-anime-manga.jpg" width="360"></a>
-
-Each finger snap is the physical trigger for one style change, so every beat pairs a concrete action with a named look in a fixed order. The low angle tracking shot toward camera keeps the subject centered through the transitions.
-
-Seedance 2.5 · Text-to-video · Source: [@Zyrellix on X](https://x.com/Zyrellix/status/2096961937770697155) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`style-transition`](tags.md#tag-style-transition) [`anime`](tags.md#tag-anime) [`manga`](tags.md#tag-manga) [`tokyo`](tags.md#tag-tokyo) [`finger-snap`](tags.md#tag-finger-snap)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A stylish young woman wearing a bright green bomber jacket, a colorful striped crop top, cargo pants, and pink sneakers walking on an open-air train station platform in Tokyo, Japan. Low-angle medium tracking shot following her as she walks towards the camera. She snaps her fingers, and with each snap, the environment and visual style instantly transform: first into a vibrant anime fantasy sky with clouds and a rainbow sunset, then into a black-and-white manga sketch art style with colored accents, and finally back to realistic live-action. She then laughs and covers her mouth with her hand. Cinematic lighting, smooth motion transitions, 8k resolution, photorealistic detail.
-```
-
-</details>
-
-<a id="seedance-tokyo-skyline-confetti-motion-graphics"></a>
-### Tokyo skyline assembling from raining geometric shapes
-
-<a href="https://x.com/noorwithwifi/status/2091194579689394463"><img src="../../previews/seedance-tokyo-skyline-confetti-motion-graphics.jpg" width="360"></a>
-
-The prompt sets out the scene in time order: shapes rain in, assemble into the skyline, scatter, reform around Skytree, then settle into a row of circles. Naming five exact colour groups and a final flat-circle row gives the model a defined ending frame.
-
-Seedance 2.5 · Text-to-video · Source: [@noorwithwifi on X](https://x.com/noorwithwifi/status/2091194579689394463)
-
-[`motion-graphics`](tags.md#tag-motion-graphics) [`3d-animation`](tags.md#tag-3d-animation) [`tokyo`](tags.md#tag-tokyo) [`abstract`](tags.md#tag-abstract)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a vibrant 3D motion graphics animation where colorful spheres, bars, and cylinders rain onto a neutral background and assemble into a stylized Tokyo skyline with Tokyo Tower, pagodas, and floating orbs. The cityscape scatters into geometric confetti, then rapidly reforms around Tokyo Skytree before dissolving again into five color groups red, dark blue, pink, teal, and yellow that settle into a clean row of flat circles. Smooth transitions, dynamic motion, polished 3D lighting, and a modern minimalist aesthetic.
 ```
 
 </details>

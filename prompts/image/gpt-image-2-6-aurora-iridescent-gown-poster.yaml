@@ -1,0 +1,48 @@
+id: gpt-image-2-6-aurora-iridescent-gown-poster
+title:
+  en: Iridescent aurora gown poster with Chinese headline
+  zh: 極光虹彩長裙海報配中文標題
+model: GPT Image 2.6
+mode: text-to-image
+category: poster
+tags:
+- aurora
+- fashion-editorial
+- chinese-typography
+- optical-textile
+source:
+  name: '@DeepBlueX0 on X'
+  url: https://x.com/DeepBlueX0/status/2132826895628837143
+  credit: DeepBlue深藍
+  likes: 8
+  captured: '2026-12-15'
+  posted: '2026-12-14'
+notes:
+  en: The prompt names each fabric (iridescent fibers, metallic sheen, sheer pleated optical textile) and ties the aurora colour bands to a spiral cut that follows the body, so the light reads as the garment rather than the background. The headline and subtitle are set along the aurora curves, and the 9:16 format with a fixed corner logo is specified up front.
+  zh: 提示詞逐一點明面料（虹彩纖維、金屬光澤、半透明光學褶皺），並讓青綠、靛藍、紫色光帶順著螺旋剪裁延伸到身體曲線上，使極光像是裙子本身而非背景。標題與副題沿極光曲線排版，並預先指定 9:16 單圖與左下角品牌字樣，讓構圖與版式一次到位。
+prompt: |
+  真人化貝優妮塔 × 極光意象連衣裙 × Optical Textile 光學織物 × Kinetic Fashion 動態時裝 × Fashion Editorial 時尚編輯攝影 × Integrated Editorial Typography 融合式編輯排版。
+
+  保留原作具有辨識度的黑色高髮髻、眼鏡、修長身形及優雅自信的人物氣質。
+
+  以極夜天空中流動的極光光帶為靈感，設計一件黑色基底的先鋒連衣裙。
+
+  運用虹彩纖維、金屬光澤面料與半透明光學褶皺織物，透過螺旋式立體剪裁，使青綠、靛藍與紫色光帶沿身體曲線連續延伸。
+
+  將部分裙片透過柔性支撐結構連接至肩部及手臂，隨人物動作自然展開，形成具有流動感的立體織物曲面。
+
+  置於冬季城市高層露臺，遠方城市夜景與極光相互映襯。以真實高級時尚攝影捕捉人物優雅展開裙片的瞬間，呈現面料隨光線與觀看角度產生的虹彩變化。
+
+  畫面文字：
+
+  「極夜磁光」
+
+  「以流動光帶重組裙身，讓極夜的天象成為可穿戴的能量。」
+
+  文字排版融入極光的流動曲線，呈現優雅而前衛的視覺節奏。
+
+  9:16 直式，獨立單圖。
+
+  左下深藍小圓點，後接白色極細體 DeepBlue。
+
+  n=1

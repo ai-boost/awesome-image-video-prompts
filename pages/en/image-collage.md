@@ -1,6 +1,6 @@
 # Collage
 
-[Back to the list](../../README.md) · All 112 entries
+[Back to the list](../../README.md) · All 113 entries
 
 <a id="gpt-image-failed-photos-grid"></a>
 ### Nine accidental phone snapshots of any character
@@ -3945,6 +3945,53 @@ Balanced aesthetic across the grid (feels like a unified Christmas card set)
 Final Deliverable
 
 A 3×3 Instagram-style grid of nine separate 3:4 ratio hyperrealistic Christmas-themed portraits featuring ONLY the dog.
+```
+
+</details>
+
+<a id="gpt-image-2-6-y2k-burgundy-leather-editorial-collage"></a>
+### Three panel Y2K burgundy and leather fashion collage
+
+<a href="https://x.com/john_my07/status/2132835570527395973"><img src="../../previews/gpt-image-2-6-y2k-burgundy-leather-editorial-collage.jpg" width="360"></a>
+
+Each panel is described separately with its pose, outfit and furniture, then one shared block locks the same face, hair and camera style across all three framings. The Y2K look comes from naming direct flash, warm amber light and film grain.
+
+GPT Image 2.6 · Text-to-image · Source: [@john_my07 on X](https://x.com/john_my07/status/2132835570527395973) · 28 likes on 2026-12-15
+
+[`y2k`](tags.md#tag-y2k) [`fashion`](tags.md#tag-fashion) [`burgundy`](tags.md#tag-burgundy) [`collage`](tags.md#tag-collage)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired fashion editorial collage featuring an exceptionally beautiful adult woman with warm olive-toned skin, expressive brown eyes, naturally defined eyebrows, softly glossy lips, subtle freckles, and long, voluminous dark chocolate-brown hair styled in loose, tousled waves. Her appearance is naturally attractive, sophisticated, and effortlessly confident.
+
+TOP PANEL — THE INTENSE EDITORIAL CLOSE-UP
+
+A captivating close-up portrait of her leaning forward against a vintage brown leather chair, resting her chin gently on her folded hands. She looks directly into the camera with a confident, mysterious expression. Loose strands of hair fall naturally across her forehead. She wears an oversized dark chocolate-brown leather jacket, elegant gold hoop earrings, and vintage statement rings.
+
+MIDDLE PANEL — THE CONFIDENT FASHION POSE
+
+A striking wider photograph of her sitting comfortably in a vintage olive-green armchair, one knee raised naturally, one hand resting against her hair, and the other relaxed on the armrest. She wears a fitted deep burgundy ribbed turtleneck sweater with full sleeves, charcoal-grey high-waisted denim jeans, and a vintage black leather belt with an antique metallic buckle. Her expression is composed, confident, and effortlessly stylish.
+
+BOTTOM PANEL — THE OVER-THE-SHOULDER PORTRAIT
+
+An elegant close-up captured beside a vintage wooden-framed mirror. She turns slightly away from the camera, looking back over her shoulder with a subtle, captivating smile. Her voluminous wavy hair cascades naturally down her back. She wears the same burgundy turtleneck sweater and gold hoop earrings. Her reflection appears subtly in the mirror, adding artistic depth to the composition.
+
+PHOTOGRAPHY & AESTHETIC
+
+Authentic early-2000s digital-camera photography, direct camera flash, warm amber lighting, rich burgundy and chocolate-brown tones, realistic skin pores, delicate natural imperfections, glossy hair, subtle vintage film grain, warm shadows, retro furniture, and nostalgic luxury fashion magazine aesthetics. Beautifully imperfect candid framing with photorealistic details.
+
+FINAL LOCK:
+
+- Exactly the same woman, facial identity, hairstyle, and skin tone across all three panels.
+- Three distinctly different, creative, and confident poses.
+- Bold through expressions, posture, styling, and camera angles rather than skin exposure.
+- Fully covered, elegant clothing with no cleavage, exposed midriff, sheer fabrics, or revealing outfits.
+- Natural body proportions and realistic facial features.
+- No artificial beauty filters, plastic skin, text, borders, logos, watermarks, or excessive blur.
+- Seamless three-panel vertical 9:16 composition.
+
+The final result should resemble an authentic vintage luxury fashion photoshoot with a sophisticated, attractive, and slightly mysterious Y2K aesthetic.
 ```
 
 </details>
