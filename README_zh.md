@@ -3144,6 +3144,7 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 - [smixs/visual-skills](https://github.com/smixs/visual-skills): 给 Agent 的电影导演 skill，从戏剧结构、走位到各模型的提示词语法。
 - [UnderleveledBuilder/awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills): AI 短剧、漫剧 skill 精选，从剧本、分镜到视频提示词。
 - [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts): 用 Claude Opus 5.5 写代码渲染视频的案例和提示词。
+- [Photo AI Prompts](https://photoaiprompts.com/): 免费 AI 摄影提示词库，收录 100 条实测提示词与成图示例、镜头布光拆解及六槽位相机提示词生成器（免登录）。
 
 <a id="threed"></a>
 ## 用 Agent 做 3D
