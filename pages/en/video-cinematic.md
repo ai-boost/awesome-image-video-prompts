@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 201 entries · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 202 entries · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
 
 <a id="h3-character-detail-montage"></a>
 ### Twenty shot character detail montage, face revealed last
@@ -4074,6 +4074,31 @@ Show me in this story. Follow the story exactly in order starting top left. Enti
 </details>
 
 Inputs: [1](https://storage.googleapis.com/deepmind-media/DeepMind.com/Models/gemini-omni/prompt-guide/gemini-omni__reference-anything-storyboard-ingredient-01.webp) · [2](https://storage.googleapis.com/deepmind-media/DeepMind.com/Models/gemini-omni/prompt-guide/gemini-omni__reference-anything-storyboard-ingredient-02.webp)
+
+<a id="seedance-25-tokyo-midnight-single-take"></a>
+### Tokyo midnight 3-beat anamorphic single take in rain
+
+<a href="https://seedanceai.tv/showcase/seedance-25-cinema.mp4"><img src="../../previews/seedance-25-tokyo-midnight-single-take.jpg" width="360"></a>
+
+Uses chronological beat framing on a 15-second unbroken 35mm anamorphic steadicam track so Seedance maintains consistent rain reflections, lighting palette, and layered spatial foley across three spatial beats without cutting.
+
+Seedance 2.5 · Text-to-video · Source: [SeedanceAI.tv 6-Beat Prompt Guide](https://seedanceai.tv/seedance-prompts)
+
+[`cinematic`](tags.md#tag-cinematic) [`single-take`](tags.md#tag-single-take) [`rain`](tags.md#tag-rain) [`neon`](tags.md#tag-neon) [`anamorphic`](tags.md#tag-anamorphic) [`dialogue-free`](tags.md#tag-dialogue-free)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Continuous 35mm anamorphic steadicam tracking shot (15s unbroken single take) moving through a rain-drenched Tokyo midnight alley.
+
+[00-05s] Open behind a lone traveler holding a translucent umbrella as vermilion and teal neon signs reflect across wet asphalt. Soft steam rises from street grates along the curb.
+[05-10s] The camera glides smoothly past a glowing, steaming ramen stall where warm tungsten light spills across the rain-slicked pavement and raindrops ripple in curbside puddles.
+[10-15s] Tilt upward smoothly as the alley opens to reveal an elevated commuter train gliding across an iron overpass in the mist, headlights sweeping through the falling rain.
+
+AUDIO: Layered native spatial audio — steady heavy rainfall tapping on the translucent umbrella, distant sizzling steam from the ramen stall, and the rhythmic metallic rumble of the elevated commuter train passing overhead.
+```
+
+</details>
 
 <a id="seedance-3-17-cctv-doppelganger-apartment"></a>
 ### Seated man in dark Seoul apartment at 3:17 AM

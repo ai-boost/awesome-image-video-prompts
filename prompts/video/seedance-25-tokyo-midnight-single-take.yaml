@@ -1,0 +1,32 @@
+id: seedance-25-tokyo-midnight-single-take
+title:
+  en: Tokyo midnight 3-beat anamorphic single take in rain
+  zh: 东京午夜雨巷三段式变形宽银幕长镜头
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- cinematic
+- single-take
+- rain
+- neon
+- anamorphic
+- dialogue-free
+source:
+  name: SeedanceAI.tv 6-Beat Prompt Guide
+  url: https://seedanceai.tv/seedance-prompts
+  credit: SeedanceAI.tv
+  captured: '2026-12-19'
+  posted: '2026-12-14'
+video: https://seedanceai.tv/showcase/seedance-25-cinema.mp4
+notes:
+  en: Uses chronological beat framing on a 15-second unbroken 35mm anamorphic steadicam track so Seedance maintains consistent rain reflections, lighting palette, and layered spatial foley across three spatial beats without cutting.
+  zh: 采用按时间推进的三段式单镜头结构，在 15 秒 35mm 变形宽银幕跟拍中锁定雨面反光、霓虹色温与分层空间环境音（雨声、蒸汽、电车声），避免中途跳切。
+prompt: |
+  Continuous 35mm anamorphic steadicam tracking shot (15s unbroken single take) moving through a rain-drenched Tokyo midnight alley.
+
+  [00-05s] Open behind a lone traveler holding a translucent umbrella as vermilion and teal neon signs reflect across wet asphalt. Soft steam rises from street grates along the curb.
+  [05-10s] The camera glides smoothly past a glowing, steaming ramen stall where warm tungsten light spills across the rain-slicked pavement and raindrops ripple in curbside puddles.
+  [10-15s] Tilt upward smoothly as the alley opens to reveal an elevated commuter train gliding across an iron overpass in the mist, headlights sweeping through the falling rain.
+
+  AUDIO: Layered native spatial audio — steady heavy rainfall tapping on the translucent umbrella, distant sizzling steam from the ramen stall, and the rhythmic metallic rumble of the elevated commuter train passing overhead.
