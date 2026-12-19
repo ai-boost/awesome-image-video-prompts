@@ -104,8 +104,8 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1274 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (201)
+- [Video prompts](#video) (1275 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (202)
   - [Action, chases and sports](#vid-action) (258)
   - [Sci-fi and fantasy](#vid-scifi-fantasy) (116)
   - [Anime and animation](#vid-anime) (85)
@@ -141,24 +141,24 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
+- 2026-12-19 · [Tokyo midnight 3-beat anamorphic single take in rain](pages/en/video-cinematic.md#seedance-25-tokyo-midnight-single-take) · Seedance 2.5
+- 2026-12-15 · [Coca Cola tanker leaking beside Mentos truck](#gpt-image-coca-cola-tanker-leak-mentos-truck-dashcam) · GPT Image 2.5
+- 2026-12-15 · [Phone camera sketch of friends and a bedsheet ghost](#seedance-two-friends-bedsheet-ghost-prank) · Seedance 2.5
+- 2026-12-15 · [Bald man in kiddie pool beside balcony grill](#seedance-balcony-pool-phone-video-collapse) · Seedance 2.5
+- 2026-12-15 · [Black and white portrait, man with hand on chin](#chatgpt-bw-editorial-portrait-hand-on-chin) · ChatGPT
+- 2026-12-15 · [Seoul subway revenge comedy](#seedance-seoul-subway-revenge) · Seedance 2.5
+- 2026-12-15 · [Young man dribbling football in Nigeria jersey](#chatgpt-nigeria-jersey-football-dribble) · ChatGPT
+- 2026-12-15 · [Isometric Anime World Map Diorama Poster](#gpt-image-isometric-anime-world-map-diorama-poster) · GPT Image 2
+- 2026-12-15 · [A summer evening in Seoul, shot like a home video](#seedance-seoul-summer-evening-vlog) · Seedance 2.5
+- 2026-12-15 · [Tom restores fallen desktop icons one by one](#h3-tom-jerry-mac-desktop-icon-chaos) · MiniMax H3
+- 2026-12-15 · [Anime maid macOS desktop with app icons](#h3-anime-maid-macos-desktop) · MiniMax H3
 - 2026-12-15 · [Pixel cardinal sprite sheet with matching audio spectrogram](#nano-banana-cardinal-sprite-spectrogram) · Nano Banana 3
-- 2026-12-15 · [Cairo minarets split into photo and geometric poster](pages/en/image-poster.md#gpt-image-2-6-cairo-minarets-geometric-poster) · GPT Image 2.6
-- 2026-12-15 · [Adidas speaker concept with sage lattice grille](pages/en/image-product.md#nano-banana-adidas-acoustic-speaker) · Nano Banana 3
-- 2026-12-15 · [Man floats from cinema seat into movie screen](pages/en/video-scifi-fantasy.md#wan-telekinesis-cinema-screen-jump) · Wan 3.0
-- 2026-12-15 · [Low angle iPhone selfie of woman under ceiling light](pages/en/image-portrait.md#nano-banana-iphone-selfie-ceiling-close-up) · Nano Banana 3
-- 2026-12-15 · [Red gown model in photo and paper cut diorama](pages/en/image-poster.md#gpt-image-2-6-blooming-poise-split-panel-poster) · GPT Image 2.6
-- 2026-12-15 · [Chibi Santa girl with gift poster](pages/en/image-poster.md#gpt-image-2-6-holiday-cheer-poster) · GPT Image 2.6
-- 2026-12-15 · [Man in red tinted sunglasses, low key studio portrait](pages/en/image-portrait.md#gpt-image-2-6-red-tinted-sunglasses-portrait) · GPT Image 2.6
-- 2026-12-15 · [Black and white portrait with golden sunglass lenses](pages/en/image-portrait.md#nano-banana-selective-color-sunglasses-portrait) · Nano Banana 3
-- 2026-12-15 · [Cat and chickadee photo beside gold enamel pin](pages/en/image-photo-to-art.md#gpt-image-2-6-cat-chickadee-enamel-pin) · GPT Image 2.6
-- 2026-12-15 · [Woman smiling with eyes closed in car selfie](pages/en/image-portrait-2.md#gpt-image-2-6-car-selfie-eyes-closed-smile) · GPT Image 2.6
-- 2026-12-15 · [Manga cover of crowned hero on convenience store shelf](pages/en/image-comic.md#nano-banana-weekly-shonen-japan-cover) · Nano Banana Pro
 
 <a id="bymodel"></a>
 ## By model
 
 - [MAGI-2](https://agentcraft.dev/en/prompts/video/magi-2/): 14 prompts, each with its output and source
-- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 751 prompts, each with its output and source
+- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 752 prompts, each with its output and source
 - [MiniMax H3](https://agentcraft.dev/en/prompts/video/minimax-h3/): 316 prompts, each with its output and source
 - [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 68 prompts, each with its output and source
 - [Kling 4.0](https://agentcraft.dev/en/prompts/video/kling-4-0/): 43 prompts, each with its output and source
@@ -251,7 +251,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 201 entries](pages/en/video-cinematic.md)**
+**[All 202 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -3182,9 +3182,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 259 · [`fashion`](pages/en/tags.md#tag-fashion) 171 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 145 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 120 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 113 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 97 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 83 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 54
+[`portrait`](pages/en/tags.md#tag-portrait) 259 · [`fashion`](pages/en/tags.md#tag-fashion) 171 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 145 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 120 · [`cinematic`](pages/en/tags.md#tag-cinematic) 115 · [`handheld`](pages/en/tags.md#tag-handheld) 113 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 97 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 83 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 54
 
-**[All 3250 tags](pages/en/tags.md)**
+**[All 3251 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

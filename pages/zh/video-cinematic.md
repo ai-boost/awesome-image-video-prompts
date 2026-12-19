@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 201 条 · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 202 条 · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
 
 <a id="h3-character-detail-montage"></a>
 ### 二十镜头角色细节蒙太奇，最后才露脸
@@ -4074,6 +4074,31 @@ Show me in this story. Follow the story exactly in order starting top left. Enti
 </details>
 
 输入素材: [1](https://storage.googleapis.com/deepmind-media/DeepMind.com/Models/gemini-omni/prompt-guide/gemini-omni__reference-anything-storyboard-ingredient-01.webp) · [2](https://storage.googleapis.com/deepmind-media/DeepMind.com/Models/gemini-omni/prompt-guide/gemini-omni__reference-anything-storyboard-ingredient-02.webp)
+
+<a id="seedance-25-tokyo-midnight-single-take"></a>
+### 东京午夜雨巷三段式变形宽银幕长镜头
+
+<a href="https://seedanceai.tv/showcase/seedance-25-cinema.mp4"><img src="../../previews/seedance-25-tokyo-midnight-single-take.jpg" width="360"></a>
+
+采用按时间推进的三段式单镜头结构，在 15 秒 35mm 变形宽银幕跟拍中锁定雨面反光、霓虹色温与分层空间环境音（雨声、蒸汽、电车声），避免中途跳切。
+
+Seedance 2.5 · 文生视频 · 出处: [SeedanceAI.tv 6-Beat Prompt Guide](https://seedanceai.tv/seedance-prompts)
+
+[`cinematic`](tags.md#tag-cinematic) [`single-take`](tags.md#tag-single-take) [`rain`](tags.md#tag-rain) [`neon`](tags.md#tag-neon) [`anamorphic`](tags.md#tag-anamorphic) [`dialogue-free`](tags.md#tag-dialogue-free)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Continuous 35mm anamorphic steadicam tracking shot (15s unbroken single take) moving through a rain-drenched Tokyo midnight alley.
+
+[00-05s] Open behind a lone traveler holding a translucent umbrella as vermilion and teal neon signs reflect across wet asphalt. Soft steam rises from street grates along the curb.
+[05-10s] The camera glides smoothly past a glowing, steaming ramen stall where warm tungsten light spills across the rain-slicked pavement and raindrops ripple in curbside puddles.
+[10-15s] Tilt upward smoothly as the alley opens to reveal an elevated commuter train gliding across an iron overpass in the mist, headlights sweeping through the falling rain.
+
+AUDIO: Layered native spatial audio — steady heavy rainfall tapping on the translucent umbrella, distant sizzling steam from the ramen stall, and the rhythmic metallic rumble of the elevated commuter train passing overhead.
+```
+
+</details>
 
 <a id="seedance-3-17-cctv-doppelganger-apartment"></a>
 ### 凌晨3:17首尔昏暗公寓中独坐的男子
