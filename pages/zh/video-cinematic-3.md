@@ -1,6 +1,86 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 201 条 · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+[返回目录](../../README_zh.md) · 全部 203 条 · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+
+<a id="seedance-toddlers-mom-secret-snack-3d"></a>
+### 妈妈偷偷拿零食，两个小宝贝专心玩积木
+
+<a href="https://x.com/Zarnab_with_Ai/status/2117442957347606909"><img src="../../previews/seedance-toddlers-mom-secret-snack-3d.jpg" width="360"></a>
+
+前景固定的玩耍动作与背景里的偷吃动作形成对照，一个画面就能看懂笑点。镜头顺序、表情变化和运镜依次写明，给模型清晰的逐镜头节奏。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2117442957347606909) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`family-comedy`](tags.md#tag-family-comedy) [`3d-animation`](tags.md#tag-3d-animation) [`kids`](tags.md#tag-kids)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home.
+
+Two cute toddler girls with oversized expressive eyes, chubby cheeks, soft skin, and beautifully detailed hairstyles are sitting on a cozy living-room rug, playing with a wooden stacking block tower. One toddler wears a purple outfit with a pink hair clip, while the other wears a cream-colored outfit with a knitted cardigan.
+
+In the background, their young mother, wearing a cozy cream-colored outfit, secretly sneaks into the kitchen pantry and grabs a packet of crunchy snacks. She carefully opens the packet, trying not to make any noise because she doesn't want the toddlers to notice.
+
+Show cinematic close-up shots of her hands opening the shiny red snack packet, followed by an extreme close-up of her secretly eating a crunchy snack. Her cheeks puff up adorably as she chews, and her eyes look around nervously.
+
+Suddenly, she realizes someone might be watching her. Show a hilarious close-up of her wide-open eyes, surprised facial expression, and puffed cheeks.
+
+Use expressive facial animation, adorable character movements, realistic snack packaging details, smooth cinematic camera transitions, warm golden indoor lighting, soft shadows, detailed textures, and polished Pixar-inspired 3D animation.
+
+Style: Cinematic 3D animated family comedy, adorable characters, humorous storytelling, ultra-detailed rendering, expressive facial emotions, professional animation.
+
+Format: Vertical 9:16, 4K quality, smooth 24 FPS animation.
+```
+
+</details>
+
+<a id="seedance-train-zombie-outbreak-horror"></a>
+### 女子在火车上咳嗽，乘客担忧注视
+
+<a href="https://x.com/doctorwasif/status/2093550743945105687"><img src="../../previews/seedance-train-zombie-outbreak-horror.jpg" width="360"></a>
+
+带时间码的分镜表，每个时段都写明镜头或光线，控制30秒内的节奏。一张 @ 参考图锁定所有镜头中的人脸和服装。
+
+Seedance 2.5 · 参考生视频 · 出处: [@doctorwasif on X](https://x.com/doctorwasif/status/2093550743945105687)
+
+[`zombie`](tags.md#tag-zombie) [`horror`](tags.md#tag-horror) [`train`](tags.md#tag-train) [`reference-image`](tags.md#tag-reference-image)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+0–1.2s: @ (Image) matching reference face/outfit, sits on a train, pale, sweating, coughing weakly. Passengers glance over, concerned. Cinematic outbreak-horror realism.
+
+1.2–2.4s: Her breathing turns ragged; dark veins appear on her neck, eyes become glassy. Close-up, tense lighting.
+
+2.4–3.6s: She collapses and convulses as passengers rush to help. Handheld camera.
+
+3.6–4.8s: She suddenly snaps upright, bloodshot feral eyes, guttural snarl. Extreme close-up horror reveal.
+
+4.8–6s: She violently bites a helper’s forearm. Shock and panic. Slow-motion impact.
+
+6–7.2s: He stumbles back clutching the bloody bite. Passengers panic.
+
+7.2–8.5s: Dark veins rapidly spread from the wound up his arm and neck. Visceral transformation close-up.
+
+8.5–10s: He collapses, convulses, then rises as a zombie, eyes bloodshot and empty.
+
+10–12.5s: He lunges at another passenger. Screams erupt; the carriage descends into chaos.
+
+12.5–15.5s: Multiple passengers turn rapidly, spreading the infection through the car. Survivors flee toward the connecting door.
+
+15.5–18.5s: Survivors barricade the door with luggage and seat cushions as infected passengers claw and pound against it.
+
+18.5–21.5s: The door violently shudders; infected faces press against the glass. Cracks spread as panic intensifies.
+
+21.5–24.5s: Families retreat as the glass shatters and infected arms break through, grabbing at survivors.
+
+24.5–27.5s: Survivors race toward the front, dragging luggage behind them as a zombie horde crashes through the barricade.
+
+27.5–30s: Survivors slam the next door shut and stare in horror as the infected horde pounds against the glass. Dim flickering lights, heavy breathing, cinematic outbreak ending.
+```
+
+</details>
 
 <a id="seedance-tsunami-rescue-quake-village"></a>
 ### 女子穿过地震中摇晃的渔村民居
