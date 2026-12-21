@@ -104,12 +104,12 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 - [Seedream 5.5](#spotlight)
 - [最近新增](#recent)
 - [按模型](#bymodel)
-- [视频提示词](#video) (1274 条)
-  - [电影感场景与短片](#vid-cinematic) (201)
+- [视频提示词](#video) (1279 条)
+  - [电影感场景与短片](#vid-cinematic) (203)
   - [动作、追逐与运动](#vid-action) (258)
   - [科幻与奇幻](#vid-scifi-fantasy) (116)
-  - [动漫与动画](#vid-anime) (85)
-  - [广告与产品](#vid-commercial) (143)
+  - [动漫与动画](#vid-anime) (86)
+  - [广告与产品](#vid-commercial) (145)
   - [对白与口播](#vid-dialogue) (59)
   - [音乐与舞蹈](#vid-music-dance) (53)
   - [手机实拍与 Vlog](#vid-vlog) (203)
@@ -141,18 +141,18 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 <a id="recent"></a>
 ## 最近新增
 
-- 2026-12-15 · [像素红雀精灵图与同步音频频谱](#nano-banana-cardinal-sprite-spectrogram) · Nano Banana 3
-- 2026-12-15 · [开罗宣礼塔，上半张照片，下半几何海报](pages/zh/image-poster.md#gpt-image-2-6-cairo-minarets-geometric-poster) · GPT Image 2.6
-- 2026-12-15 · [阿迪达斯概念音箱，鼠尾草绿格栅网罩](pages/zh/image-product.md#nano-banana-adidas-acoustic-speaker) · Nano Banana 3
-- 2026-12-15 · [男子从影院座位飘入银幕](pages/zh/video-scifi-fantasy.md#wan-telekinesis-cinema-screen-jump) · Wan 3.0
-- 2026-12-15 · [低角度手机自拍，女子仰望天花板吊灯](pages/zh/image-portrait.md#nano-banana-iphone-selfie-ceiling-close-up) · Nano Banana 3
-- 2026-12-15 · [红裙模特的照片与剪纸微景观双拼海报](pages/zh/image-poster.md#gpt-image-2-6-blooming-poise-split-panel-poster) · GPT Image 2.6
-- 2026-12-15 · [抱礼物的圣诞小女孩海报](pages/zh/image-poster.md#gpt-image-2-6-holiday-cheer-poster) · GPT Image 2.6
-- 2026-12-15 · [红色墨镜男士的低调棚拍人像](pages/zh/image-portrait.md#gpt-image-2-6-red-tinted-sunglasses-portrait) · GPT Image 2.6
-- 2026-12-15 · [黑白人像，金黄色太阳镜镜片](pages/zh/image-portrait.md#nano-banana-selective-color-sunglasses-portrait) · Nano Banana 3
-- 2026-12-15 · [猫与山雀照片及金色珐琅徽章](pages/zh/image-photo-to-art.md#gpt-image-2-6-cat-chickadee-enamel-pin) · GPT Image 2.6
-- 2026-12-15 · [车内闭眼大笑的女性自拍](pages/zh/image-portrait-2.md#gpt-image-2-6-car-selfie-eyes-closed-smile) · GPT Image 2.6
-- 2026-12-15 · [便利店货架上的戴王冠英雄漫画封面](pages/zh/image-comic.md#nano-banana-weekly-shonen-japan-cover) · Nano Banana Pro
+- 2026-12-21 · [可口可乐罐车漏液，旁边是Mentos货车](#gpt-image-coca-cola-tanker-leak-mentos-truck-dashcam) · GPT Image 2.5
+- 2026-12-21 · [手机镜头拍下两个朋友和床单鬼的恶作剧](#seedance-two-friends-bedsheet-ghost-prank) · Seedance 2.5
+- 2026-12-21 · [光头男子坐在阳台小泳池里，身旁是烧烤架](#seedance-balcony-pool-phone-video-collapse) · Seedance 2.5
+- 2026-12-21 · [黑白肖像，男子手托下巴](#chatgpt-bw-editorial-portrait-hand-on-chin) · ChatGPT
+- 2026-12-21 · [首尔地铁站复仇喜剧](#seedance-seoul-subway-revenge) · Seedance 2.5
+- 2026-12-21 · [身穿尼日利亚球衣带球过人的年轻男子](#chatgpt-nigeria-jersey-football-dribble) · ChatGPT
+- 2026-12-21 · [等距视角动漫世界地图微缩模型海报](#gpt-image-isometric-anime-world-map-diorama-poster) · GPT Image 2
+- 2026-12-21 · [首尔夏夜，家庭录像质感](#seedance-seoul-summer-evening-vlog) · Seedance 2.5
+- 2026-12-21 · [汤姆一个个把掉落的桌面图标放回原位](#h3-tom-jerry-mac-desktop-icon-chaos) · MiniMax H3
+- 2026-12-21 · [动漫女仆 macOS 桌面与应用图标](#h3-anime-maid-macos-desktop) · MiniMax H3
+- 2026-12-21 · [像素红雀精灵图与同步音频频谱](#nano-banana-cardinal-sprite-spectrogram) · Nano Banana 3
+- 2026-12-21 · [快剪动画风格做猪排饭](pages/zh/video-anime.md#seedance-katsudon-anime-cooking) · Seedance 2.5
 
 <a id="bymodel"></a>
 ## 按模型
@@ -251,7 +251,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[全部 201 条](pages/zh/video-cinematic.md)**
+**[全部 203 条](pages/zh/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## 动作、追逐与运动
@@ -569,7 +569,7 @@ Render the desktop directly edge to edge. No physical computer, monitor bezel, p
 
 </details>
 
-**[全部 85 条](pages/zh/video-anime.md)**
+**[全部 86 条](pages/zh/video-anime.md)**
 
 <a id="vid-commercial"></a>
 ## 广告与产品
@@ -656,7 +656,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[全部 143 条](pages/zh/video-commercial.md)**
+**[全部 145 条](pages/zh/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## 对白与口播
@@ -3182,9 +3182,9 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 <a id="tags"></a>
 ## 按标签浏览
 
-[`portrait`](pages/zh/tags.md#tag-portrait) 259 · [`fashion`](pages/zh/tags.md#tag-fashion) 171 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 145 · [`anime`](pages/zh/tags.md#tag-anime) 136 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 120 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 114 · [`handheld`](pages/zh/tags.md#tag-handheld) 113 · [`editorial`](pages/zh/tags.md#tag-editorial) 100 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 97 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 89 · [`christmas`](pages/zh/tags.md#tag-christmas) 87 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 86 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 83 · [`macro`](pages/zh/tags.md#tag-macro) 81 · [`vlog`](pages/zh/tags.md#tag-vlog) 71 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 65 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 65 · [`selfie`](pages/zh/tags.md#tag-selfie) 64 · [`collage`](pages/zh/tags.md#tag-collage) 63 · [`3d-animation`](pages/zh/tags.md#tag-3d-animation) 60 · [`comedy`](pages/zh/tags.md#tag-comedy) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 60 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/zh/tags.md#tag-martial-arts) 54
+[`portrait`](pages/zh/tags.md#tag-portrait) 259 · [`fashion`](pages/zh/tags.md#tag-fashion) 171 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 148 · [`anime`](pages/zh/tags.md#tag-anime) 136 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 120 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 115 · [`handheld`](pages/zh/tags.md#tag-handheld) 113 · [`editorial`](pages/zh/tags.md#tag-editorial) 100 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 98 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 98 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 89 · [`christmas`](pages/zh/tags.md#tag-christmas) 87 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 86 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 83 · [`macro`](pages/zh/tags.md#tag-macro) 81 · [`vlog`](pages/zh/tags.md#tag-vlog) 71 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 67 · [`action`](pages/zh/tags.md#tag-action) 65 · [`selfie`](pages/zh/tags.md#tag-selfie) 65 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 65 · [`collage`](pages/zh/tags.md#tag-collage) 63 · [`comedy`](pages/zh/tags.md#tag-comedy) 61 · [`3d-animation`](pages/zh/tags.md#tag-3d-animation) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 60 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/zh/tags.md#tag-martial-arts) 54
 
-**[全部 3250 个标签](pages/zh/tags.md)**
+**[全部 3252 个标签](pages/zh/tags.md)**
 
 <a id="contributing"></a>
 ## 投稿
