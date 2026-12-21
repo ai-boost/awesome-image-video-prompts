@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 201 entries · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 203 entries · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
 
 <a id="h3-character-detail-montage"></a>
 ### Twenty shot character detail montage, face revealed last
@@ -4035,6 +4035,87 @@ Edit @Video 1 to remove the foreground person. Keep everything else unchanged, i
 
 Inputs: [1](https://static--19.klingai-cdn-aws.com/kling-blog/presigned_url/968b27e4-43a2-4757-b744-074878d87095_1-4-1.mp4)
 
+<a id="muse-micro-expressions-8-generations-with-bridge-clip"></a>
+### Micro-expressions: 8 generations with bridge clips
+
+<a href="https://x.com/second_bassoon/status/2133697799141146822"><img src="../../previews/muse-micro-expressions-8-generations-with-bridge-clip.jpg" width="360"></a>
+
+Eight generations of micro-expression close-ups stitched with bridge clips; a face-consistency stress test across expressions.
+
+Muse Video 2.0 · Text-to-video · Source: [@second_bassoon on X](https://x.com/second_bassoon/status/2133697799141146822)
+
+[`micro-expression`](tags.md#tag-micro-expression) [`face-consistency`](tags.md#tag-face-consistency) [`close-up`](tags.md#tag-close-up) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Clip 1: Extreme close-up of an elderly man's face against a plain dark background, soft window light from the left. He stares blankly, exhausted, eyes unfocused. Very slowly, his eyebrows lift a fraction as if hearing a distant familiar voice. Real skin texture, every wrinkle and pore visible, shallow depth of field. No camera movement. Silence except faint room tone.
+
+Clip 2 (bridge): Same man, same framing and lighting, identical face and grey sweater. The faint recognition fades; his gaze drops down and to the side, jaw tightening, holding back emotion. A single slow blink. Nothing else moves.
+
+Clip 3: Same setup. He looks back up, eyes now wet and shining. His lips part slightly, then press together as he fights a tremble. A tear gathers but does not fall. Breathing becomes audible, shaky.
+
+Clip 4 (bridge): Same man and framing. He closes his eyes for two full seconds, exhales slowly through his nose, shoulders dropping as grief settles. When his eyes open, they are red-rimmed but calmer.
+
+Clip 5: Same setup. A memory seems to reach him: the corners of his mouth twitch upward against his will, a fragile, surprised half-smile through tears. He gives one small, disbelieving shake of the head.
+
+Clip 6 (bridge): Same man, same light. The half-smile softens into something grateful; he wants to speak but only manages a whispered, broken 'thank you', lips trembling, eyes locked on someone just off camera.
+
+Clip 7: Same framing. He lifts one wrinkled hand slowly into frame and presses it flat over his heart, fingers spreading, holding it there. His expression settles into quiet peace, tears finally rolling down both cheeks.
+
+Clip 8: Same setup, final beat. He lowers his hand, looks directly into the lens with clear, calm eyes, and gives a single slow nod, as if saying goodbye. Hold on his face for two seconds, then fade to black. No text, no music, only his breathing and faint room tone throughout all clips.
+
+Consistency rules for every clip: identical face, age, grey sweater, background, lighting direction and camera position; photorealistic skin; no morphing; no extra people; no captions.
+```
+
+</details>
+
+<a id="muse-the-stopped-clock-hong-kong-crime-short"></a>
+### The Stopped Clock — Hong Kong crime short
+
+<a href="https://x.com/joshesye/status/2133463965032222865"><img src="../../previews/muse-the-stopped-clock-hong-kong-crime-short.jpg" width="360"></a>
+
+A 30-second Hong Kong crime short with a stopped-clock motif; multi-shot structure with dialogue and synced audio.
+
+Muse Video 2.0 · Text-to-video · Source: [@joshesye on X](https://x.com/joshesye/status/2133463965032222865)
+
+[`crime`](tags.md#tag-crime) [`short-film`](tags.md#tag-short-film) [`multi-shot`](tags.md#tag-multi-shot) [`dialogue`](tags.md#tag-dialogue) [`hong-kong`](tags.md#tag-hong-kong)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+DIRECTOR PROMPT /《停摆的钟》
+Duration：30秒
+Aspect Ratio：16:9 横屏
+Genre：香港犯罪片、双女主、卧底悬疑、身份反转、心理博弈。
+
+OVERALL STYLE / 整体风格
+写实港式犯罪电影质感，深夜香港旧城区，冷青绿色霓虹与钨丝暖黄双色光交织，高对比度，深邃阴影，真实皮肤纹理，轻微胶片颗粒，电影级浅景深，克制的手持呼吸感。
+潮湿、安静、危险、暧昧而充满猜疑。
+摄影机像一个藏在暗处的第三者，始终观察两个女人的眼神、手指、呼吸、停顿和细微表情变化。
+镜头运动必须服务剧情信息的揭露。前半段通过缓慢推进制造压迫感，中段通过横移揭示空间关系，结尾用一次缓慢拉远收束情绪。
+所有对白为粤语，低声、克制，带真实的呼吸和停顿。环境声：远处电车铃、雨滴落在铁皮棚、老式挂钟的滴答声——但挂钟在结尾停摆。
+
+CHARACTERS / 人物
+阿玲（30岁）：卧底警员，短发，黑色风衣，左手腕一道旧疤。表面冷静，手指却一直摩挲一枚旧硬币。
+阿May（28岁）：茶餐厅老板娘的女儿，长卷发，红色针织衫，笑容甜美，眼神却始终在试探。
+
+SCENE / 场景
+深夜打烊后的旧式茶餐厅。卷闸门半拉，霓虹招牌的绿光从门缝切进来。墙上挂钟显示11:58。桌上两杯冻柠茶，一部翻盖手机，一把没有上膛的手枪被餐巾盖住一半。
+
+SHOT LIST / 分镜
+[0-6s] 全景缓慢推进：空荡的茶餐厅，阿玲背对镜头坐在卡座里，挂钟滴答。阿May端着柠茶走入画面，放在她面前，轻声：'你迟到了三年。'
+[6-12s] 过肩近景：阿玲抬眼，手指停住硬币：'你等的人，三年前已经死了。'阿May的笑容僵了半秒，随即更甜：'那你是谁？'
+[12-19s] 横移镜头揭示桌下：阿May的脚尖正轻轻把一只黑色手提包推向阿玲；与此同时，阿玲的手在桌下握住了枪柄。两人上半身却仍在微笑对视。
+[19-25s] 特写交替：翻盖手机在桌上震动，屏幕显示'阿妈'。阿May眼神第一次慌乱。阿玲把手机推回去：'接吧。她等你回家吃饭。'
+[25-30s] 缓慢拉远至全景：阿May接起电话，背过身去，肩膀微微发抖。阿玲起身走向卷闸门，停在绿光里回头。挂钟的秒针停在12点整，滴答声消失。黑屏前最后一句画外音，阿玲：'钟停了，我们就都自由了。'
+
+NEGATIVE / 禁止
+不要枪战，不要爆炸，不要夸张表演，不要偶像剧式打光，不要人物换脸或服装变化，不要多余人物，不要字幕，不要英文对白。
+```
+
+</details>
+
 <a id="omni-shoes-tilt-up"></a>
 ### Start on the shoes, tilt up, then widen
 
@@ -4212,33 +4293,6 @@ Seedance 2.5 · Text-to-video · Source: [@noorlewisx on X](https://x.com/noorle
 A cinematic fashion editorial still of a striking woman standing confidently in the center of a large group of young men. She has fair skin, sharp features, dark hair in a low bun, wearing a black beret, an elegant black off-shoulder velvet top, layered pearl necklaces, and pearl earrings. She holds a cigarette near her lips with a calm, intense gaze.
 Surrounding her are dozens of men in identical black suits, white shirts, and striped ties, all wearing light blue distressed balaclavas with eye and mouth cutouts. Some have small emblems on their jackets. They stand in rigid formation, creating a powerful, almost cult-like atmosphere.
 Wide shot composition, the woman perfectly centered, men filling the frame in front of a brick building with a large arched doorway. Dramatic natural lighting, high fashion mood, photorealistic, ultra detailed, 8k, cinematic color grading
-```
-
-</details>
-
-<a id="seedance-bicycle-courier-city-sequence"></a>
-### Bicycle courier rides through downtown traffic
-
-<a href="https://x.com/Elvorya/status/2102622012351131832"><img src="../../previews/seedance-bicycle-courier-city-sequence.jpg" width="360"></a>
-
-The prompt reads as a numbered shot list, with each cut naming its camera position and movement. The courier's helmet, jacket, pants, backpack and bicycle are restated in every shot to hold identity across cuts, and physical detail like wheel rotation and road friction is spelled out so the motion reads as real.
-
-Seedance 2.5 · Text-to-video · Source: [@Elvorya on X](https://x.com/Elvorya/status/2102622012351131832) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`character-consistency`](tags.md#tag-character-consistency) [`tracking-shot`](tags.md#tag-tracking-shot) [`urban`](tags.md#tag-urban) [`multi-shot`](tags.md#tag-multi-shot)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a 15-second photorealistic cinematic animated urban adventure sequence following a young bicycle courier navigating a busy modern city during a fast-paced delivery run.
-
-Begin with a low-angle street-level establishing shot of a dense downtown avenue surrounded by towering skyscrapers, yellow taxis, city buses, cars, traffic lights, pedestrians, street signs, and realistic urban details → smoothly reveal the young male courier riding directly toward the camera through traffic, wearing a black bicycle helmet, orange short-sleeve delivery jacket, dark pants, gloves, and a large red insulated delivery backpack, maintaining the exact same character design, face, clothing, bicycle, and proportions throughout every shot → transition into a dynamic rear tracking shot as he weaves carefully between moving vehicles, with realistic wheel rotation, body balance, road friction, suspension movement, and subtle handheld camera motion → cut to a dramatic side-angle shot as traffic rushes past him while he accelerates through the intersection, creating natural cinematic motion blur → transition into a wider urban shot as he approaches the sidewalk and smoothly lifts the front wheel, riding up toward the curb while pedestrians react naturally → follow with a dynamic low-angle tracking shot as he rides along the busy sidewalk, passing pedestrians, street furniture, storefronts, and city infrastructure with believable depth and scale → cut to a dramatic elevated angle as he crosses back toward the street and continues the delivery route through the dense downtown environment → transition into a fast cinematic side-tracking shot showing the courier cycling confidently beneath massive skyscrapers while vehicles move around him → final shot becomes a heroic wide-angle cinematic frame with the courier riding across the foreground beneath towering city buildings, warm afternoon sunlight reflecting between skyscrapers, long realistic shadows, atmospheric depth, and the city continuing to move naturally behind him.
-
-Visual style: photorealistic high-end animated-film cinematography, cinematic urban adventure, realistic character animation, expressive but natural facial expressions, believable human anatomy, physically accurate bicycle movement, realistic road interaction, detailed vehicles, natural pedestrian behavior, dynamic camera choreography, smooth tracking shots, low-angle perspective, subtle motion blur, shallow depth of field, realistic reflections, volumetric sunlight, atmospheric city haze, detailed skyscraper architecture, cinematic depth, natural shadows, polished lighting, strong sense of scale, immersive downtown atmosphere, energetic pacing, seamless shot transitions, premium feature-film quality.
-
-Character consistency: same young courier throughout the entire sequence, identical face, hairstyle, helmet, orange jacket, dark pants, red delivery backpack, bicycle design, body proportions, and accessories in every shot. Maintain perfect continuity between scenes.
-
-Negative prompt: no subtitles, no text, no logos, no watermark, no distorted face, no identity changes, no extra fingers, no malformed hands, no duplicated people, no duplicate bicycle, no inconsistent clothing, no changing backpack, no warped wheels, no floating bicycle, no broken physics, no impossible vehicle movement, no disappearing pedestrians, no flickering, no jitter, no teleportation, no rubbery animation, no unnatural body movement, no deformed anatomy, no flat lighting, no cheap CGI, no low-detail buildings, no blurry character, no random objects, no camera glitches, no frame tearing.
 ```
 
 </details>
