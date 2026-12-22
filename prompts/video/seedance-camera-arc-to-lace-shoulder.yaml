@@ -1,0 +1,31 @@
+id: seedance-camera-arc-to-lace-shoulder
+title:
+  en: Camera arcs from two faces to lace shoulder
+  zh: 镜头从双人面部弧线降至蕾丝肩侧
+model: Seedance 2.5
+mode: image-to-video
+category: cinematic
+tags:
+- camera-movement
+- portrait
+- fashion
+source:
+  name: '@sakisuta_ on X'
+  url: https://x.com/sakisuta_/status/2133531904125305338
+  credit: sakisuta_
+  captured: '2026-12-22'
+  posted: '2026-12-17'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/sakisuta_/status/2133531904125305338
+notes:
+  en: 'The camera is the moving subject, with a clear start and end framing: high and frontal on the faces, then low and beside the shoulder. Describing the move as a sequence of positions keeps it readable, and the still image supplies the look, so the prompt needs no appearance description.'
+  zh: 镜头本身是运动主体，写明起点与终点的取景：先从正面高位对准双人面部，再沿弧线下降到肩部侧面低位。用位置变化代替外观描述，静帧负责画面内容，提示词只管运镜。
+prompt: |
+  Midjourney V9（4K）で生成した画像をSeedance 2.5（4K）で動画生成すると服のディテールまで綺麗でリアルに生成できます。
+  Midjourneyは参考画像を使った編集も強化されています。そしてNano Banana 3もピクセル単位で一貫性を保つことができるようになったため、画像1枚から複数構図やパターンの生成も簡単になりました。Nano Bananaは最大8Kまで対応。Midjourneyとの相性がますます良くなっています。
+  ただしNano Banana 3を使って純粋にプロンプトから生成すると8KであってもMidjourneyのディテールには及びません。
+  あくまで編集最強といった感じです。
+  Seedanceは今月2.6がCapCut先行でリリースされるので、リアル系の動画もさらに強化されるはずです。
+  映像だけみるとAIとわからないレベルまで到達していて、これから本当に楽しみです。
+  ▼動画プロンプト
+  手に持ったカメラを自分の襟元へ引き寄せる。カメラそのものが空間を移動し、顔の高さから弧を描いて下がりながら、肩の横へ回り込む。見る角度は、正面の高い位置から、肩の真横の低い位置へ大きく変わる。

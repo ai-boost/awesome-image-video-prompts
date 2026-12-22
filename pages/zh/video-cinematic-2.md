@@ -1,6 +1,63 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 201 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 206 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+
+<a id="seedance-bicycle-courier-city-sequence"></a>
+### 自行车快递员穿行市中心车流
+
+<a href="https://x.com/Elvorya/status/2102622012351131832"><img src="../../previews/seedance-bicycle-courier-city-sequence.jpg" width="360"></a>
+
+提示词按编号写成分镜，每个镜头都点明机位和运动方式。快递员的头盔、外套、裤子、背包和自行车在每个镜头中重复描述，以保持角色一致，车轮转动和路面摩擦等物理细节写明，使运动更真实。
+
+Seedance 2.5 · 文生视频 · 出处: [@Elvorya on X](https://x.com/Elvorya/status/2102622012351131832) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`character-consistency`](tags.md#tag-character-consistency) [`tracking-shot`](tags.md#tag-tracking-shot) [`urban`](tags.md#tag-urban) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 15-second photorealistic cinematic animated urban adventure sequence following a young bicycle courier navigating a busy modern city during a fast-paced delivery run.
+
+Begin with a low-angle street-level establishing shot of a dense downtown avenue surrounded by towering skyscrapers, yellow taxis, city buses, cars, traffic lights, pedestrians, street signs, and realistic urban details → smoothly reveal the young male courier riding directly toward the camera through traffic, wearing a black bicycle helmet, orange short-sleeve delivery jacket, dark pants, gloves, and a large red insulated delivery backpack, maintaining the exact same character design, face, clothing, bicycle, and proportions throughout every shot → transition into a dynamic rear tracking shot as he weaves carefully between moving vehicles, with realistic wheel rotation, body balance, road friction, suspension movement, and subtle handheld camera motion → cut to a dramatic side-angle shot as traffic rushes past him while he accelerates through the intersection, creating natural cinematic motion blur → transition into a wider urban shot as he approaches the sidewalk and smoothly lifts the front wheel, riding up toward the curb while pedestrians react naturally → follow with a dynamic low-angle tracking shot as he rides along the busy sidewalk, passing pedestrians, street furniture, storefronts, and city infrastructure with believable depth and scale → cut to a dramatic elevated angle as he crosses back toward the street and continues the delivery route through the dense downtown environment → transition into a fast cinematic side-tracking shot showing the courier cycling confidently beneath massive skyscrapers while vehicles move around him → final shot becomes a heroic wide-angle cinematic frame with the courier riding across the foreground beneath towering city buildings, warm afternoon sunlight reflecting between skyscrapers, long realistic shadows, atmospheric depth, and the city continuing to move naturally behind him.
+
+Visual style: photorealistic high-end animated-film cinematography, cinematic urban adventure, realistic character animation, expressive but natural facial expressions, believable human anatomy, physically accurate bicycle movement, realistic road interaction, detailed vehicles, natural pedestrian behavior, dynamic camera choreography, smooth tracking shots, low-angle perspective, subtle motion blur, shallow depth of field, realistic reflections, volumetric sunlight, atmospheric city haze, detailed skyscraper architecture, cinematic depth, natural shadows, polished lighting, strong sense of scale, immersive downtown atmosphere, energetic pacing, seamless shot transitions, premium feature-film quality.
+
+Character consistency: same young courier throughout the entire sequence, identical face, hairstyle, helmet, orange jacket, dark pants, red delivery backpack, bicycle design, body proportions, and accessories in every shot. Maintain perfect continuity between scenes.
+
+Negative prompt: no subtitles, no text, no logos, no watermark, no distorted face, no identity changes, no extra fingers, no malformed hands, no duplicated people, no duplicate bicycle, no inconsistent clothing, no changing backpack, no warped wheels, no floating bicycle, no broken physics, no impossible vehicle movement, no disappearing pedestrians, no flickering, no jitter, no teleportation, no rubbery animation, no unnatural body movement, no deformed anatomy, no flat lighting, no cheap CGI, no low-detail buildings, no blurry character, no random objects, no camera glitches, no frame tearing.
+```
+
+</details>
+
+<a id="seedance-black-cat-halloween-horror"></a>
+### 黑猫走过万圣节雾中的村庄街道
+
+<a href="https://x.com/AIwithSynthia/status/2116548193840431160"><img src="../../previews/seedance-black-cat-halloween-horror.jpg" width="360"></a>
+
+分段结构（场景、猫、最终揭示）加上按顺序排列的镜头，让模型清楚地从平静走向惊悚。低机位跟拍、缓慢推近面部，并明确写实的真人实拍风格，在保持真实感的同时逐步推进到尖叫的高潮。
+
+Seedance 2.5 · 文生视频 · 出处: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2116548193840431160) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`halloween`](tags.md#tag-halloween) [`horror`](tags.md#tag-horror) [`black-cat`](tags.md#tag-black-cat)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a  ultra-realistic, photorealistic live-action Halloween horror video featuring a mysterious black cat with sleek glossy fur and piercing golden eyes.
+SETTING
+A deserted village street at midnight, surrounded by enormous glowing jack-o'-lanterns, twisted trees, abandoned houses, scattered autumn leaves, and thick rolling fog. A blood-red moon hangs above the village, casting an eerie orange-red glow across the road.
+— THE MYSTERIOUS CAT
+A black cat slowly walks down the empty village street, passing several glowing pumpkins. Its golden eyes reflect the flickering candlelight. The camera follows it from a low ground-level angle as its paws move naturally across the leaf-covered road.
+
+The camera slowly pushes toward the cat's face. Its eyes transform into glowing supernatural orange eyes with narrow vertical pupils. Its fur rises, its mouth stretches into an unnatural monstrous grin, and its sharp fangs become visible.
+The pumpkins behind it begin shaking violently as black smoke erupts from the ground. The cat suddenly opens its mouth and releases a terrifying demonic growl.
+— FINAL HORROR REVEAL
+The cat slowly walks toward the camera, staring directly into the lens. Its glowing eyes become brighter with every step.
+It suddenly stops inches from the camera, opens its mouth impossibly wide, revealing rows of terrifying sharp teeth, and unleashes a horrifying demonic scream.
+FINAL SHOT: Extreme close-up of the cat's fiery orange eyes and monstrous grin. The pumpkins behind it simultaneously explode into darkness as the screen cuts to black.
+```
+
+</details>
 
 <a id="seedance-blonde-girl-pouts-cheek-poke"></a>
 ### 金发女孩被戳脸后撒娇委屈
@@ -279,6 +336,32 @@ Keep tears physically consistent once they appear. Tears should remain visible o
 Maintain consistent clothing, hairstyle, jewelry and facial identity.
 No sudden emotional changes, no disappearing tears, no duplicated people, no changing café layout, no unnatural body movements.
 NEGATIVE: plastic skin, fake tears, exaggerated crying, cartoon expressions, melodramatic acting, screaming, physical violence, distorted faces, extra fingers, identity drift, outfit changes, CGI
+```
+
+</details>
+
+<a id="seedance-camera-arc-to-lace-shoulder"></a>
+### 镜头从双人面部弧线降至蕾丝肩侧
+
+<a href="https://x.com/sakisuta_/status/2133531904125305338"><img src="../../previews/seedance-camera-arc-to-lace-shoulder.jpg" width="360"></a>
+
+镜头本身是运动主体，写明起点与终点的取景：先从正面高位对准双人面部，再沿弧线下降到肩部侧面低位。用位置变化代替外观描述，静帧负责画面内容，提示词只管运镜。
+
+Seedance 2.5 · 图生视频 · 出处: [@sakisuta_ on X](https://x.com/sakisuta_/status/2133531904125305338) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`camera-movement`](tags.md#tag-camera-movement) [`portrait`](tags.md#tag-portrait) [`fashion`](tags.md#tag-fashion)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Midjourney V9（4K）で生成した画像をSeedance 2.5（4K）で動画生成すると服のディテールまで綺麗でリアルに生成できます。
+Midjourneyは参考画像を使った編集も強化されています。そしてNano Banana 3もピクセル単位で一貫性を保つことができるようになったため、画像1枚から複数構図やパターンの生成も簡単になりました。Nano Bananaは最大8Kまで対応。Midjourneyとの相性がますます良くなっています。
+ただしNano Banana 3を使って純粋にプロンプトから生成すると8KであってもMidjourneyのディテールには及びません。
+あくまで編集最強といった感じです。
+Seedanceは今月2.6がCapCut先行でリリースされるので、リアル系の動画もさらに強化されるはずです。
+映像だけみるとAIとわからないレベルまで到達していて、これから本当に楽しみです。
+▼動画プロンプト
+手に持ったカメラを自分の襟元へ引き寄せる。カメラそのものが空間を移動し、顔の高さから弧を描いて下がりながら、肩の横へ回り込む。見る角度は、正面の高い位置から、肩の真横の低い位置へ大きく変わる。
 ```
 
 </details>
@@ -1412,6 +1495,51 @@ Distorted laughter, echoing footsteps, heavy breathing, distant carnival music, 
 
 Photorealistic character details, realistic physics, cinematic motion blur, dramatic lighting, and 4K visual quality.
 CONTINUITY REQUIREMENT: Every character must maintain the same appearance throughout the video. The Korean schoolgirl must remain in her school uniform in every scene. No random costume changes, no face changes, no additional characters, and no cartoon-style visuals.
+```
+
+</details>
+
+<a id="seedance-kinetic-character-showcase-orbit"></a>
+### 高速环绕镜头下的角色展示
+
+<a href="https://x.com/aimikoda/status/2132052401653711352"><img src="../../previews/seedance-kinetic-character-showcase-orbit.jpg" width="360"></a>
+
+用单一 @角色参考锁定脸部、发型、服装和材质，保证角色前后一致；再用一串镜头类型驱动高速环绕、低角度上升和特写扫过，并明确要求连续单镜头、禁止切镜、转台和瞬移，让运动不至于断裂。
+
+Seedance 2.5 · 参考生视频 · 出处: [@aimikoda on X](https://x.com/aimikoda/status/2132052401653711352) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`character-showcase`](tags.md#tag-character-showcase) [`camera-orbit`](tags.md#tag-camera-orbit) [`single-shot`](tags.md#tag-single-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Use @[character ref] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.
+
+Create an extremely kinetic and cinematic character showcase in a seamless, minimal three-dimensional space. The character is fully formed from the beginning.
+
+The character performs a continuous, evolving choreography of distinctive and visually striking poses. Sharp body turns, fluid weight shifts, expressive arm movements, deliberate hand gestures, dynamic footwork, shoulder rotations, head tilts and changes in gaze. Every pose flows naturally into the next. Adapt the choreography to the character's personality, appearance and existing accessories. Hair and clothing react dynamically to physical momentum.
+
+Begin immediately with a high-speed ground-level camera sweep past the character's feet, spiraling upward around the body into a dramatic full-body composition. As the character shifts weight and changes pose, the camera abruptly redirects into an extreme Dutch-angle counter-orbit, rapidly closing the distance toward the face before sweeping past the shoulder.
+
+Continuously alternate between explosive acceleration, precise reframing, momentary compositional emphasis and immediate redirection. Combine high-speed orbital sweeps, worm's-eye rises, overhead dives, tight corkscrew trajectories, aggressive push-ins, rapid pullbacks, lateral fly-bys and dramatic perspective shifts.
+
+Synchronize camera trajectories with the character's movements. Counter-orbit against body rotations, accelerate along extended limbs, sweep beneath expressive gestures and reverse direction as the character changes orientation. Use opposing movements to generate intense parallax and exaggerated spatial depth.
+
+Explore the character from constantly evolving perspectives. Rapidly transition between full-body silhouettes, extreme low-angle portraits, overhead compositions, profile views, intimate facial close-ups and macro details of the eyes, hands, hair, clothing and accessories. Approach surfaces at high speed, skim past intricate details and immediately pull away into expansive compositions.
+
+The character actively interacts with the moving camera, following it with their eyes, turning toward it, looking away and reconnecting through unexpected angles. Alternate between elegant, powerful, playful, mysterious and confident poses as appropriate to the character's personality. Maintain expressive facial animation and natural physical transitions.
+
+Use brief moments of compositional clarity to emphasize particularly striking poses, followed by sudden bursts of camera acceleration. Never linger unnecessarily. Camera speed remains exceptionally high, with controlled deceleration only when needed to establish a strong composition.
+
+Continuously reinvent the spatial relationship between the character and the camera. Vary orbital radius, rotational direction, elevation, proximity, camera roll and movement intensity. Avoid predictable circular paths and repeated compositions. Every movement reveals a new aspect of the character's design or personality.
+
+Gradually escalate the complexity and intensity of the choreography. Combine rapid character turns with opposing camera spirals, sweeping gestures with extreme perspective changes and expressive poses with dramatic close-range fly-bys. Maintain relentless visual variety throughout the entire 45 seconds.
+
+Finish with an explosive low-to-high counter-orbit, a rapid close-up sweep across the character's face and a dramatic pullback into a powerful full-body hero composition. The character strikes a distinctive signature pose and establishes direct eye contact with the camera at peak momentum.
+
+One continuous, uninterrupted shot. Extremely fast camera choreography, expressive character animation, seamless spatial transitions, powerful parallax and precise composition. Preserve exact character identity and anatomical consistency from every angle.
+
+No cuts, no slow motion, no repetitive turntable rotation, no prolonged static poses, no passive mannequin behavior, no random camera shake, no teleportation, no morphing, no duplicated limbs, no extra props, no character redesign, no text, no logos and no background music.
 ```
 
 </details>
@@ -2900,6 +3028,47 @@ Seedance 2.5 · 文生视频 · 出处: [@AIwithSynthia on X](https://x.com/AIwi
 24–30s: Everyone races toward the exit. The zombie smashes against the glass door, revealing her white eyes and blood-smeared grin before the lights suddenly go out.
 
 STYLE: Photorealistic Korean horror, creepy laughter, milky-white eyes, realistic blood smears, sudden jerky movements, flickering lights, handheld camera shake, dark humor, cinematic 4K. No cartoon, anime, excessive gore, subtitles, or watermark.
+```
+
+</details>
+
+<a id="seedance-pastel-garden-fashion-film"></a>
+### 粉彩花园时尚短片，漂浮的云朵与变形物件
+
+<a href="https://x.com/Zarnab_with_Ai/status/2102717890533482906"><img src="../../previews/seedance-pastel-garden-fashion-film.jpg" width="360"></a>
+
+参考视频锁定主体与构图，提示词用可形变的过渡把三个场景串起来，而不是硬切。镜头语言和故障效果词（画面撕裂、RGB 分离）营造超现实质感，结尾的无文字要求让画面保持干净。
+
+Seedance 2.5 · 参考生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2102717890533482906) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fashion`](tags.md#tag-fashion) [`surreal`](tags.md#tag-surreal) [`glitch`](tags.md#tag-glitch) [`pastel`](tags.md#tag-pastel)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a surreal, absurdist cinematic fashion-film sequence based on the reference video.
+
+Preserve the original subject, whimsical pastel aesthetic, vertical 9:16 composition, and continuous dreamlike visual language.
+
+A stylish young man in a delicate pastel outfit performs strange everyday actions in a surreal world filled with fluffy cotton-like clouds, soft pastel props, flowers, and oversized objects. The scene should feel intentionally artificial, playful, bizarre, and visually unpredictable.
+
+Seamlessly transform between multiple surreal environments:
+a suburban garden filled with floating fluffy clouds and pastel cleaning objects,
+a dreamy pastel diner where a young woman drinks an oversized creamy milkshake while holding a giant fluffy cloud,
+and a quirky pastel office where an enormous inflated pink worm-like cushion creature moves through the room and knocks papers and objects around.
+
+Use smooth surreal transitions rather than hard cuts. Objects should morph naturally from one scene into another. Add subtle glitch distortions, frame tearing, digital warping, elastic object deformation, brief RGB separation, ghosting, and dreamlike motion trails while keeping the characters recognizable.
+
+Camera style: handheld fashion-film cinematography, slow push-ins, gentle tracking shots, occasional sudden zooms, slight fisheye distortion.
+
+Visual style: ultra-realistic live-action mixed with surreal CGI, pastel colors, soft daylight, nostalgic 90s aesthetic, strange dream logic, tactile textures, cinematic lighting, high detail.
+
+Motion should feel physically believable but surreal. Cotton clouds gently float, oversized food moves naturally, fabric reacts to movement, papers fly through the air, and giant objects wobble with convincing weight.
+
+Maintain strong visual continuity and character consistency throughout.
+
+No text, no subtitles, no logos, no watermark.
+Vertical 9:16, cinematic, high detail, smooth motion, surreal glitch aesthetic.
 ```
 
 </details>
@@ -4853,220 +5022,6 @@ Camera Direction: Alternate between extreme close-ups, macro nail-polish shots, 
 Audio: Soft, playful background music with subtle nail-polish brush sounds, gentle tapping on the remote buttons, and cute comedic sound effects during the surprised reaction. No dialogue or subtitles.
 
 Important Requirements: Maintain the same toddler's face, hairstyle, clothing, proportions, and environment throughout the entire video. Preserve the purple glitter nails after they are painted. Keep the animation smooth, visually coherent, adorable, and humorous. Vertical 9:16 composition, high detail, clean rendering, no flickering, no distorted fingers, no extra limbs, no unwanted text, and no watermarks.
-```
-
-</details>
-
-<a id="seedance-toddler-mall-3d-short-film"></a>
-### 扎双丘发髻的小女孩走过零食货架
-
-<a href="https://x.com/Zarnab_with_Ai/status/2112502546770297161"><img src="../../previews/seedance-toddler-mall-3d-short-film.jpg" width="360"></a>
-
-按场景分段书写，并用固定的角色描述（脸部、双丘发髻、粉色服装、鞋子）加一段一致性规则，让同一个小女孩在每个镜头中保持不变。一行视觉风格描述（皮克斯质感3D、浅景深、暖色调、9:16竖屏）统一了整段影片的质感。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2112502546770297161) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`pixar-style`](tags.md#tag-pixar-style) [`multi-scene`](tags.md#tag-multi-scene) [`shopping-mall`](tags.md#tag-shopping-mall)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second high-quality, cinematic 3D animated short film featuring an adorable little toddler girl with big expressive eyes, rosy cheeks, and two tiny hair buns, wearing a cute pink outfit and white shoes.
-
-Scene 1: The little girl happily walks through a luxurious shopping mall, exploring colorful products and hugging a purple shopping item with an innocent smile.
-
-Scene 2: She discovers a giant, adorable teddy bear and hugs it excitedly, creating a heartwarming moment.
-
-Scene 3: A stylish, handsome man in an elegant black suit appears, holding a luxury shopping accessory. He notices the little girl and reacts with surprise and curiosity.
-
-Scene 4: A beautiful woman in a white blouse and elegant pink trousers admires a luxury pink handbag displayed in a glass storefront.
-
-Scene 5: The little girl accidentally falls while playing near the teddy bear. The man quickly kneels down to help her, showing kindness and concern.
-
-Scene 6: The little girl’s parents arrive, and everyone shares a sweet, emotional moment. The man gently takes the little girl’s hand as they walk together through the luxurious mall.
-
-Visual Style: Pixar-quality 3D animation, ultra-detailed character design, realistic fabric textures, expressive facial animations, cinematic lighting, luxury shopping mall environment, smooth camera movements, natural character motion, warm colors, shallow depth of field, 4K quality, vertical 9:16 aspect ratio.
-
-Consistency Rules: Keep all characters visually consistent throughout the video. Maintain the same faces, hairstyles, outfits, body proportions, and accessories in every scene. Use seamless transitions, believable movements, and no distorted faces or extra limbs.
-```
-
-</details>
-
-<a id="seedance-toddler-peeks-behind-curtain"></a>
-### 小女孩躲在窗帘后探头，父亲把她抱起
-
-<a href="https://x.com/Zarnab_with_Ai/status/2104541346711343205"><img src="../../previews/seedance-toddler-peeks-behind-curtain.jpg" width="360"></a>
-
-单独的 Camera 段按顺序列出每次切镜（推近、跟拍、特写、手持推进、远景收尾），给模型明确的剪辑方案。角色外观在每段重复描述，结尾的无文字、无多余手指等约束保持人物在切镜间一致。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2104541346711343205) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`golden-hour`](tags.md#tag-golden-hour) [`pixar-style`](tags.md#tag-pixar-style)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a heartwarming cinematic 3D animated scene in a warm, cozy family living room during golden hour. A cute toddler girl with curly light-brown hair, wearing a simple white sleeveless dress and white socks, stands shyly behind a sheer white curtain near a large sunlit window. She looks playful and curious, gently peeking through the curtain.
-
-Cut to her young father, a handsome brown-haired man wearing a light beige button-up shirt with rolled sleeves and blue jeans, sitting in the living room. He suddenly notices his little daughter and looks surprised and concerned. He quickly gets up from the sofa, moves around it, and searches for her with expressive facial reactions.
-
-The father walks toward the bright window and suddenly spots the little girl. His expression changes from worry to pure happiness. He smiles warmly, reaches toward her, gently picks her up in his arms, and lifts her slightly into the air.
-
-The little girl laughs joyfully with her eyes closed while her father looks at her lovingly. He hugs her close and spins gently in place. End with a beautiful wide shot of the father holding his laughing daughter in front of the glowing window, warm sunlight streaming through the curtains, soft lens flare, peaceful family atmosphere.
-
-Style: high-quality cinematic 3D animation, expressive Pixar-inspired character animation, adorable child expressions, realistic fabric and hair movement, detailed cozy living-room environment, warm golden-hour lighting, soft volumetric sunlight, shallow depth of field, smooth natural character motion, emotional storytelling, polished animated-film quality, cinematic composition, 4K detail.
-
-Camera: start with a close-up of the toddler behind the curtain, slowly push in, cut to a medium shot of the father noticing her, follow his movement with smooth tracking shots, use expressive close-ups for his facial reactions, then transition to a gentle handheld-style push-in as he picks her up, finishing with a wide cinematic shot.
-
-No text, no subtitles, no watermark, no distorted hands, no extra fingers, no duplicate characters, consistent character identity throughout.
-```
-
-</details>
-
-<a id="seedance-toddler-sister-crayon-brother-hug"></a>
-### 姐姐用蜡笔画画，弟弟在旁边爬行
-
-<a href="https://x.com/Zarnab_with_Ai/status/2119258890642833684"><img src="../../previews/seedance-toddler-sister-crayon-brother-hug.jpg" width="360"></a>
-
-提示词把情节写成铺垫、冲突、安抚三段，并指定中景和特写来拍脸部表情，让情绪变化有清晰的时间线。结尾对脸、发型和衣着一致性的要求，加上不要对白和字幕的限制，让镜头之间人物保持稳定，画面也不会出现文字。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2119258890642833684) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`toddlers`](tags.md#tag-toddlers) [`emotional-story`](tags.md#tag-emotional-story)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated living room.
-
-A little girl wearing a colorful floral dress with two cute ponytails is sitting on the floor, happily drawing pictures with crayons on a large white sheet of paper. A cute baby boy wearing blue pajamas crawls beside her and watches curiously.
-
-Suddenly, the baby boy playfully grabs her drawing paper and messes up her artwork. The little girl becomes surprised and angry, crossing her arms with an adorable frustrated expression. The baby boy starts crying dramatically.
-
-The little girl notices his tears, gently picks him up, hugs him warmly, and comforts him. The baby gradually stops crying and smiles happily. Finally, both children laugh together while sharing a sweet hug.
-
-Visual Style: Ultra-detailed 3D Pixar-style animation, adorable toddler characters, expressive big eyes, realistic facial expressions, soft cinematic lighting, colorful cozy living room, beautiful textures, smooth natural movements, emotional storytelling, professional animation quality, 4K resolution, vertical 9:16 aspect ratio.
-
-Camera: Smooth cinematic camera movements, medium shots and close-ups to capture facial expressions and emotional reactions.
-
-Important: Maintain consistent character faces, hairstyles, clothing, and body proportions throughout the entire video. No dialogue, no subtitles, no text, no watermark.
-```
-
-</details>
-
-<a id="seedance-toddler-skateboard-school-short"></a>
-### 3D动画短片里幼童跑出家门
-
-<a href="https://x.com/Zarnab_with_Ai/status/2110193320047898957"><img src="../../previews/seedance-toddler-skateboard-school-short.jpg" width="360"></a>
-
-提示词先用细致的角色设定锁定外观（脸部、细辫子、印字T恤、红短裤、粉色书包），结尾再重复一致性要求，并把视频拆成六个分场景。统一的黄金时刻光线和皮克斯风格的3D渲染方向，让各镜头画面保持稳定。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2110193320047898957) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`pixar-style`](tags.md#tag-pixar-style) [`skateboard`](tags.md#tag-skateboard) [`multi-scene`](tags.md#tag-multi-scene)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a high-quality cinematic 3D animated short film featuring an adorable toddler girl with big expressive brown eyes, chubby rosy cheeks, tiny braided cornrows, a white T-shirt with “I ♥ MOM DAD” printed on it, red shorts, white sneakers, and a cute pink backpack.
-
-Scene 1 — School Morning: The little girl runs out of a cozy suburban house in warm golden-hour sunlight. She looks excited and energetic as she heads toward the street, with a charming neighborhood in the background.
-
-Scene 2 — Emotional Close-Up: Show a series of cinematic close-ups of her face, capturing surprise, nervousness, determination, and a mischievous smile. Her large eyes and expressive facial animations create a heartwarming, humorous personality.
-
-Scene 3 — The Skateboard Reveal: A colorful skateboard rests beside a white picket fence. The toddler notices it, grins confidently, and prepares for an exciting ride.
-
-Scene 4 — Skateboarding Action: The girl rides the skateboard down the sunny suburban sidewalk, maintaining her balance with a determined expression. Another little girl with braided hair and a pink backpack performs a playful skateboard jump nearby. Show dynamic tracking shots, low-angle camera movements, realistic wheel motion, and subtle dust and pavement particles.
-
-Scene 5 — The School Bus: Both toddlers skateboard toward a parked yellow school bus. The main girl confidently approaches the bus while the other child follows. Use smooth cinematic camera tracking and warm sunlight filtering through the trees.
-
-Scene 6 — Happy Ending: Inside the school bus, the adorable toddler sits among a diverse group of cheerful children. Everyone laughs, smiles, and waves excitedly as the bus drives away down the suburban road.
-
-Visual Style: Premium Pixar-inspired 3D animation, adorable character design, highly expressive facial animation, realistic fabric and hair details, cinematic depth of field, warm golden-hour lighting, soft shadows, vibrant colors, polished rendering, smooth character movements, dynamic camera angles, family-friendly comedy, and professional animated-film quality.
-
-Technical Specifications: Vertical 9:16 aspect ratio, approximately 30 seconds, seamless scene transitions, consistent character appearance throughout, detailed suburban environment, cinematic motion, and high-quality 3D rendering.
-
-Important: Maintain the same character identity, clothing, hairstyle, backpack, and proportions in every scene. Ensure natural skateboard physics, coherent movements, and consistent lighting. Avoid character distortion, flickering, extra limbs, and visual inconsistencies.
-```
-
-</details>
-
-<a id="seedance-toddlers-mom-secret-snack-3d"></a>
-### 妈妈偷偷拿零食，两个小宝贝专心玩积木
-
-<a href="https://x.com/Zarnab_with_Ai/status/2117442957347606909"><img src="../../previews/seedance-toddlers-mom-secret-snack-3d.jpg" width="360"></a>
-
-前景固定的玩耍动作与背景里的偷吃动作形成对照，一个画面就能看懂笑点。镜头顺序、表情变化和运镜依次写明，给模型清晰的逐镜头节奏。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2117442957347606909) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`family-comedy`](tags.md#tag-family-comedy) [`3d-animation`](tags.md#tag-3d-animation) [`kids`](tags.md#tag-kids)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home.
-
-Two cute toddler girls with oversized expressive eyes, chubby cheeks, soft skin, and beautifully detailed hairstyles are sitting on a cozy living-room rug, playing with a wooden stacking block tower. One toddler wears a purple outfit with a pink hair clip, while the other wears a cream-colored outfit with a knitted cardigan.
-
-In the background, their young mother, wearing a cozy cream-colored outfit, secretly sneaks into the kitchen pantry and grabs a packet of crunchy snacks. She carefully opens the packet, trying not to make any noise because she doesn't want the toddlers to notice.
-
-Show cinematic close-up shots of her hands opening the shiny red snack packet, followed by an extreme close-up of her secretly eating a crunchy snack. Her cheeks puff up adorably as she chews, and her eyes look around nervously.
-
-Suddenly, she realizes someone might be watching her. Show a hilarious close-up of her wide-open eyes, surprised facial expression, and puffed cheeks.
-
-Use expressive facial animation, adorable character movements, realistic snack packaging details, smooth cinematic camera transitions, warm golden indoor lighting, soft shadows, detailed textures, and polished Pixar-inspired 3D animation.
-
-Style: Cinematic 3D animated family comedy, adorable characters, humorous storytelling, ultra-detailed rendering, expressive facial emotions, professional animation.
-
-Format: Vertical 9:16, 4K quality, smooth 24 FPS animation.
-```
-
-</details>
-
-<a id="seedance-train-zombie-outbreak-horror"></a>
-### 女子在火车上咳嗽，乘客担忧注视
-
-<a href="https://x.com/doctorwasif/status/2093550743945105687"><img src="../../previews/seedance-train-zombie-outbreak-horror.jpg" width="360"></a>
-
-带时间码的分镜表，每个时段都写明镜头或光线，控制30秒内的节奏。一张 @ 参考图锁定所有镜头中的人脸和服装。
-
-Seedance 2.5 · 参考生视频 · 出处: [@doctorwasif on X](https://x.com/doctorwasif/status/2093550743945105687)
-
-[`zombie`](tags.md#tag-zombie) [`horror`](tags.md#tag-horror) [`train`](tags.md#tag-train) [`reference-image`](tags.md#tag-reference-image)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-0–1.2s: @ (Image) matching reference face/outfit, sits on a train, pale, sweating, coughing weakly. Passengers glance over, concerned. Cinematic outbreak-horror realism.
-
-1.2–2.4s: Her breathing turns ragged; dark veins appear on her neck, eyes become glassy. Close-up, tense lighting.
-
-2.4–3.6s: She collapses and convulses as passengers rush to help. Handheld camera.
-
-3.6–4.8s: She suddenly snaps upright, bloodshot feral eyes, guttural snarl. Extreme close-up horror reveal.
-
-4.8–6s: She violently bites a helper’s forearm. Shock and panic. Slow-motion impact.
-
-6–7.2s: He stumbles back clutching the bloody bite. Passengers panic.
-
-7.2–8.5s: Dark veins rapidly spread from the wound up his arm and neck. Visceral transformation close-up.
-
-8.5–10s: He collapses, convulses, then rises as a zombie, eyes bloodshot and empty.
-
-10–12.5s: He lunges at another passenger. Screams erupt; the carriage descends into chaos.
-
-12.5–15.5s: Multiple passengers turn rapidly, spreading the infection through the car. Survivors flee toward the connecting door.
-
-15.5–18.5s: Survivors barricade the door with luggage and seat cushions as infected passengers claw and pound against it.
-
-18.5–21.5s: The door violently shudders; infected faces press against the glass. Cracks spread as panic intensifies.
-
-21.5–24.5s: Families retreat as the glass shatters and infected arms break through, grabbing at survivors.
-
-24.5–27.5s: Survivors race toward the front, dragging luggage behind them as a zombie horde crashes through the barricade.
-
-27.5–30s: Survivors slam the next door shut and stare in horror as the infected horde pounds against the glass. Dim flickering lights, heavy breathing, cinematic outbreak ending.
 ```
 
 </details>

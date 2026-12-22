@@ -1,6 +1,6 @@
 # Ads and product videos
 
-[Back to the list](../../README.md) · All 143 entries · [1](video-commercial.md) · **2**
+[Back to the list](../../README.md) · All 144 entries · [1](video-commercial.md) · **2**
 
 <a id="seedance-aqua-lagoon-daydream-lift"></a>
 ### Woman opens Aqua Lagoon can in sunlit kitchen
@@ -182,6 +182,61 @@ Creare 10-second ultra-realistic Douyin-style makeup transformation of the same 
 2.5–4s: Black studio. Full glamorous Douyin makeup, styled voluminous hair, elegant fashion outfit. Strong wind blows her hair. Fast head turn + intense eye contact.
 
 4–10s: Rapid editorial sequence: FLASH → HARD CUT → NEW POSE → CAMERA MOVE. Hair sweep, 3/4 turn, hand near jaw, low-angle pose, final hero shot. Multiple flashes and snap zooms, ending with a huge white photography flash + brief freeze.
+```
+
+</details>
+
+<a id="seedance-blanket-collection-commercial"></a>
+### Pastel blanket collection commercial with serif title card
+
+<a href="https://x.com/Just_sharon7/status/2132454965176152273"><img src="../../previews/seedance-blanket-collection-commercial.jpg" width="360"></a>
+
+Timestamped beats with the exact on-screen wording spelled out give the model a clear edit timeline. Repeating the same material and studio lighting terms for every blanket keeps the product identity consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2132454965176152273) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`commercial`](tags.md#tag-commercial) [`motion-graphics`](tags.md#tag-motion-graphics) [`typography`](tags.md#tag-typography) [`pastel`](tags.md#tag-pastel)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a premium 15-second motion graphics commercial for a luxury blanket collection, combining photorealistic textile photography with playful pastel editorial design, sophisticated kinetic typography and seamless animated transitions.
+
+Style: Minimalist, cozy, playful, contemporary lifestyle advertising.
+0–2.4s — The Opening
+Four beautifully folded blankets float into the frame from different corners against a warm ivory background. Soft animated floral elements rotate gently while pastel color swatches appear with satisfying spring physics.
+Elegant serif typography reveals:
+
+“Four ways to get cosy.”
+
+2.4–4.8s — Blush Cable Knit
+A flowing pink wave sweeps across the screen, revealing a luxurious blush-pink chunky knitted blanket with realistic braided textures and delicate tassels.
+The blanket floats inside an animated scalloped cream frame surrounded by moving embroidered stitches and miniature flowers.
+
+“Blush Cable Knit”
+For slow Sundays.
+
+4.8–7.2s — Mint Gingham
+A mint-green fabric-inspired transition introduces a beautifully folded mint and ivory gingham blanket. Highlight its breathable cotton texture, natural folds and fringed edges.
+“Mint Gingham”
+For garden picnics.
+7.2–9.6s — Lilac Fleece
+
+A lavender wave reveals a fluffy lilac blanket with an ivory sherpa lining. Emphasize its softness through realistic fibers, gentle floating movement and soft dimensional shadows.
+“Lilac Fleece”
+For movie nights.
+9.6–12s — Butter Stripe
+Introduce a rolled butter-yellow striped blanket with delicate fringes. Animated golden flowers and flowing graphic elements complement the warm pastel background.
+
+“Butter Stripe”
+For sunny mornings.
+12–15s — Final Collection Reveal
+All four blankets gracefully assemble into a beautifully arranged collection. Animated stitching travels around the frame while a small flower blooms above the final typography.
+“Find your soft spot.”
+
+THE BLANKET EDIT
+Sound design: Gentle instrumental music, delicate plucked notes, soft fabric-inspired whooshes and subtle synchronized transitions.
+Quality requirements: Realistic fabric textures, consistent product identity, premium studio lighting, smooth easing, precise typography, natural shadows, seamless transitions and polished commercial motion design. No people, no unnecessary objects, no distorted text.
 ```
 
 </details>

@@ -1,6 +1,6 @@
 # Sci-fi and fantasy
 
-[Back to the list](../../README.md) · All 116 entries · **1** · [2](video-scifi-fantasy-2.md)
+[Back to the list](../../README.md) · All 117 entries · **1** · [2](video-scifi-fantasy-2.md)
 
 <a id="seedance-lab-containment-breach"></a>
 ### Lab containment breach, sci-fi horror

@@ -1,6 +1,6 @@
 # Sci-fi and fantasy
 
-[Back to the list](../../README.md) · All 116 entries · [1](video-scifi-fantasy.md) · **2**
+[Back to the list](../../README.md) · All 117 entries · [1](video-scifi-fantasy.md) · **2**
 
 <a id="seedance-maglev-time-travel-history-pov"></a>
 ### Smartphone view from maglev train over modern city
@@ -831,6 +831,333 @@ Seedance 2.5 · Reference-to-video · Source: [@Just_sharon7 on X](https://x.com
 21–24s: Rooftop terrace garden framed by a rose-covered arbor. An elderly woman in a grey cardigan waters a bed of vivid flowers with a tin can. Behind her, Venice and the domes of St Mark's Basilica glow at sunset over the lagoon while the inverted city hangs overhead. The young woman balances along the stone balustrade, arms out, then jumps down onto the terrace.
 24–27s: She holds out the yellow envelope. The old woman turns, sets down the watering can, and takes it. Both smile warmly at each other. Rose petals drift upward past them, falling toward the inverted sky.
 27–30s: Camera pulls back and rises fast. The whole city folds and rotates until it becomes a top-down aerial of Venice's canals and streets curling into a sphere. The two tiny figures remain on the terrace. Slow fade to warm light.
+```
+
+</details>
+
+<a id="seedance-violet-blade-character-showcase"></a>
+### Woman in lavender gown among misty crystal ruins
+
+<a href="https://x.com/XNXX_EN/status/2132536006666793083"><img src="../../previews/seedance-violet-blade-character-showcase.jpg" width="360"></a>
+
+Two identity references lock the face, dress and weapon across a hard cut between shots. Exact hex colours and a named lens and film-stock look steer the grade, and timestamped beats give the 20 seconds a clear shot-by-shot structure.
+
+Seedance 2.5 · Reference-to-video · Source: [@XNXX_EN on X](https://x.com/XNXX_EN/status/2132536006666793083) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fantasy`](tags.md#tag-fantasy) [`character-reference`](tags.md#tag-character-reference) [`game-trailer`](tags.md#tag-game-trailer) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+SEEDANCE 2.5 — THE VIOLET BLADE
+20-Second AAA Fantasy Character Showcase
+
+[GLOBAL VISUAL TONE | AAA CHARACTER SHOWCASE × COMPOUND CINEMATIC CAMERA PIPELINE × PERSISTENT CRYSTAL WEAPON VFX × MOONLIT AMETHYST COLOR SCIENCE]
+20 seconds, 16:9, 1080p, 24fps.
+
+Cinema 4D and Unreal Engine 5 path-traced high-end Japanese semi-realistic 3D CGI film aesthetic. Official AAA fantasy game character reveal trailer. Exceptional cinematic material realism, sophisticated character animation, premium visual effects and physically coherent environmental interaction.
+
+STRICT CHARACTER AND DESIGN PRESERVATION:
+
+Use @Image1 and @Image2 as visual identity references for the same female protagonist. Preserve her exact original facial identity, facial proportions, dark eyes, long flowing black hair, natural skin tone, elegant feminine appearance and distinctive expression.
+
+Preserve her tall, elongated model proportions, long legs, refined waistline and graceful but powerful physical silhouette. Maintain the exact silver-lavender fantasy dress, intricate silver armor, flowing translucent fabric, violet gemstone ornaments and original weapon geometry, scale and proportions.
+
+No hat, no headwear, no hairstyle replacement, no costume redesign, no facial identity changes, no body proportion changes.
+
+The character must remain recognizably the same person throughout both shots.
+
+COLOR SCIENCE — MOONLIT AMETHYST:
+
+Replace the original warm golden and olive-green color grading with a sophisticated cool fantasy palette.
+
+Primary colors:
+Midnight Plum #292638 — deep architectural shadows, ancient structures and weapon foundations.
+
+Amethyst Violet #A99ACB — primary magical energy, crystalline weapon illumination and magical arrays.
+Moon Silver #DCD8E8 — armor highlights, reflective metallic details and luminous fabric.
+
+Storm Blue #8796A9 — atmospheric shadows, distant architecture and environmental depth.
+
+Orchid Pink #C5A9C4 — magical particles, delicate energy trails and floating petals.
+
+Pearl White #E9D9D1 — skin-friendly highlights, translucent silk and soft environmental illumination.
+
+Lighting design:
+Cool moonlit lavender-blue environmental illumination, soft silver-white rim lighting, restrained violet bounce lighting and delicate orchid-pink highlights.
+
+The environment should feel like an ancient forgotten civilization under an ethereal twilight sky, with luminous waterfalls, shattered stone arches, distant ruined towers and mysterious crystal formations.
+
+Avoid dominant yellow, orange, champagne-gold, olive-green and warm sepia grading. Do not reproduce the previous golden battlefield color scheme.
+OPTICAL AND MATERIAL REALISM:
+
+Cooke cinema lens characteristics, creamy highlight roll-off, subtle 1/4 Black Pro-Mist diffusion, Kodak 2383 film-print-inspired contrast adapted to a cool lavender color grade.
+
+Physically accurate skin microtextures, subtle pores, realistic subsurface scattering, individual hair strands, natural hair anisotropy, layered translucent silk, physically based metallic roughness, micro-scratches on armor, intricate silver filigree and realistic gemstone refraction.
+
+The violet crystal blade must exhibit physically accurate internal light scattering, volumetric refraction, caustic reflections and complex interactions between light and surrounding materials.
+
+CINEMATIC DEPTH:
+
+Rich foreground-midground-background separation, dynamic parallax, natural atmospheric perspective, volumetric mist, cinematic spatial compression and carefully controlled depth of field.
+
+The character's face and eyes remain exceptionally clear during all important character moments.
+
+ENVIRONMENTAL PHYSICS:
+
+Powerful but coherent magical wind fields drive long hair, flowing garments, translucent ribbons, floating petals, dust, debris and energy particles.
+
+Hair movement must follow believable inertia and wind direction. Fabric must respond naturally to body acceleration, turning momentum and environmental forces.
+
+Magical arrays, rotating rune rings, crystal fragments and energy trails must possess real three-dimensional depth, correct perspective, physical occlusion and interactive illumination.
+
+PERSISTENT WEAPON VFX:
+
+The original violet crystal weapon is already faintly illuminated from the first frame of each shot.
+
+A network of glowing amethyst energy veins flows continuously through the existing blade structure. The energy intensifies during weapon movements, producing violet reflections, soft volumetric light, crystalline particles and subtle energy distortion.
+
+The weapon must remain physically consistent, solid and structurally identical throughout the entire video.
+
+No weapon morphing, no random additional blades, no changing weapon proportions.
+
+CHARACTER PERFORMANCE:
+
+Both shots begin directly in motion.
+
+The character moves with confident, precise and elegant combat-trained body mechanics. Every movement has clear anticipation, acceleration, physical weight transfer and natural recovery.
+
+Her expression evolves subtly from calm determination to commanding confidence. Preserve natural blinking, subtle breathing, eye focus and believable facial micro-expressions.
+
+No exaggerated anime movement, no weightless floating, no mechanical animation.
+
+CAMERA LANGUAGE:
+
+Dynamic compound camera movements with controlled acceleration, deceleration, organic handheld inertia, cinematic tracking, low-angle perspective, fast lateral slides, curved orbital movements, dramatic foreground occlusion and controlled impact shake.
+
+Every camera movement must have a clear cinematic motivation. Maintain spatial continuity and avoid random camera shaking.
+
+[SHOT 1: 0.0s–10.0s | ANCHORED TO @Image1 | VIOLET ENERGY AWAKENING × FAST FLANK ORBIT × HEROIC CHARACTER REVEAL]
+
+[0.0s–2.5s | THE FIRST MOVEMENT]
+
+35mm ground-skimming Dutch-angle camera rapidly advances through defocused foreground crystal fragments, broken stone and drifting orchid-colored particles.
+
+The camera performs a curved tracking movement from the character's rear flank, following the direction of the enormous crystal sword.
+
+The character is already taking a deliberate step forward against a powerful magical wind field.
+Her long black hair flows backward in layered strands. The translucent lavender fabric and long silver-white dress extensions react naturally to the wind, creating elegant sweeping shapes.
+Her left shoulder and waist subtly rotate as she transfers her body weight into the forward step.
+
+The massive sword remains beside her, its dark silver metallic structure reflecting cool moonlight.
+Violet emissive veins are already flowing inside the crystal blade. Small amethyst particles escape from the weapon and drift into the surrounding mist.
+
+The background reveals monumental ruined architecture, distant waterfalls and pale violet atmospheric illumination.
+
+[2.5s–5.5s | THE WEAPON AWAKENS]
+
+The character decisively rotates her wrist, transferring force through her forearm, shoulders and waist into a powerful, controlled weapon flourish beside her body.
+
+The camera simultaneously executes a FAST FLANK ORBIT combined with a LOW-ANGLE UPWARD PUSH, sweeping rapidly from the rear flank toward a frontal three-quarter view and transitioning toward 65mm cinematic framing.
+
+The weapon's internal violet energy suddenly intensifies.
+
+Multiple intricate volumetric magical arrays emerge around the original weapon geometry.
+
+Layered circular rune formations appear at different distances and angles, each rotating independently with complex three-dimensional depth.
+
+Ancient luminous symbols orbit around the blade, while thin violet energy filaments connect selected points of the magical formations.
+
+The massive crystal blade releases a concentrated wave of purple light. Its internal crystalline structures refract the light into delicate violet, silver and orchid-pink highlights.
+Velocity-faded energy ribbons stretch naturally along the sword's movement.
+
+A field of Niagara-style tumbling metallic micro-foils, luminous crystal fragments, tiny violet particles and environmental dust scatters outward, following the weapon's direction and the environmental wind.
+
+The surrounding ruins receive subtle violet illumination from the activation.
+
+A sharp, controlled micro camera shake emphasizes the exact moment the weapon reaches peak energy.
+
+A delicate horizontal lavender Lens Flare sweeps across the distant background without obscuring the character's face.
+
+[5.5s–8.0s | THE EYES OF THE WARRIOR]
+
+The camera rapidly slides along the massive crystal blade, using its intricate metallic edge and luminous crystalline surface as dynamic foreground occlusion.
+
+Powerful cinematic parallax reveals the character behind the weapon.
+
+Rack focus transitions from microscopic crystal structures and metallic details to the character's eyes.
+
+Her expression remains composed, cold and confident.
+
+She smoothly recovers the weapon, adjusts her stance and raises her chin slightly.
+
+Her long black hair continues flowing naturally, with individual strands catching delicate silver and lavender rim lighting.
+
+Multiple magical rings continue rotating around the weapon, projecting intricate moving reflections across her face, armor, skin and translucent fabric.
+
+Subtle violet caustic light moves across the nearby stone surfaces.
+[8.0s–10.0s | HEROIC HALF-BODY REVEAL]
+
+85mm low-angle heroic half-body composition.
+
+The camera maintains a controlled curved lateral orbit with subtle organic handheld inertia.
+
+The character firmly holds the massive violet crystal greatsword in a confident, battle-ready position.
+
+Her posture is elegant and commanding, emphasizing her tall silhouette and long flowing hair.
+
+A powerful wind gust lifts her translucent lavender fabric and sends her hair sweeping dramatically behind her.
+
+The weapon's energy remains active, but its initial explosive activation gradually settles into a controlled luminous state.
+
+Violet energy ribbons decay into delicate orchid-colored afterglow.
+
+Floating crystal particles pass through the foreground while the monumental architecture dissolves into creamy Cooke bokeh.
+
+End this shot on a striking three-quarter character composition, with her face sharply defined and the glowing weapon clearly recognizable.
+Audio: powerful atmospheric wind shear, delicate crystal resonance, crisp metallic weapon movement, deep violet energy activation, magical rune vibrations and a restrained orchestral impact.
+
+[10.0s ABSOLUTE HARD CUT]
+
+Zero-latency cinematic hard cut into @Image2.
+
+Reset the camera position, lens, framing and immediate environmental composition.
+
+Maintain the EXACT SAME CHARACTER IDENTITY, face, hair, body proportions, outfit, armor, weapon geometry and Moonlit Amethyst color palette.
+
+Do not introduce a different character.
+
+The second shot should feel like a new cinematic camera setup within the same continuous fantasy world.
+
+[SHOT 2: 10.0s–20.0s | ANCHORED TO @Image2 | CRYSTAL BLADE MACRO REVEAL × COLOSSAL MAGICAL MANIFESTATION]
+
+[10.0s–12.5s | THE ANCIENT CRYSTAL]
+
+100mm Macro extreme close-up tracking rapidly along the massive weapon's intricate metallic edges, translucent violet crystalline structures and continuously flowing emissive energy.
+
+Reveal microscopic surface details: tiny scratches, layered crystal inclusions, subtle metallic imperfections, realistic reflections, refractive distortions and internal energy currents.
+
+Individual violet energy veins pulse beneath the crystal surface.
+
+Small luminous particles travel through the crystalline structures, creating the impression of an ancient weapon containing a living magical core.
+
+The camera suddenly executes a RAPID PULL-BACK combined with an upward CRANE REVEAL, transitioning toward a dramatic 35mm composition.
+
+Reveal the full scale of the character against the monumental ancient environment.
+
+The tall swordswoman is already moving naturally within the composition.
+
+Her long black hair and flowing silver-lavender garments react to the powerful environmental wind.
+
+Strong cool backlighting illuminates individual hair strands, airborne crystal fragments and drifting orchid petals.
+
+The contrast between the dark ancient architecture and the luminous violet weapon creates a powerful visual reveal.
+
+[12.5s–15.5s | THE GRAND MANIFESTATION]
+The character rapidly pivots, adjusts her footing and performs a decisive weapon flourish toward her side.
+Her movement begins with a controlled lower-body weight transfer, followed by a coordinated waist rotation, shoulder movement and precise wrist control.
+
+The enormous weapon follows a believable physical arc, maintaining its original mass and proportions.
+The camera simultaneously executes a high-speed LOW SEMI-ORBIT combined with a DUTCH-ANGLE ROLL-TO-LEVEL.
+
+The camera sweeps around the character, producing dramatic architectural rotation, foreground displacement and powerful spatial parallax.
+
+As the sword completes its movement, the ancient magical energy reaches its peak.
+
+A colossal volumetric 3D magical array manifests behind the character.
+
+The formation consists of multiple enormous concentric violet rune rings, intricate ancient geometric inscriptions, luminous orbital symbols and independently rotating crystalline segments.
+
+Each magical layer occupies a different spatial depth and rotates at a different speed.
+
+Thin energy connections stretch between selected runes, creating an elaborate three-dimensional magical architecture.
+
+The array expands outward in a controlled radial energy wave, illuminating the surrounding ruins.
+
+A dense Niagara particle field erupts around the character:
+
+Glowing amethyst fragments, floating orchid petals, silver metallic foils, tiny luminous dust particles and ultra-fine velocity energy ribbons.
+
+The pressure wave drives nearby dust and fragments outward, while her hair and flowing fabric react naturally to the expanding force.
+
+A brief 0.12-second cinematic impact accent emphasizes the peak of the magical activation.
+Immediately return to the original path-traced CGI aesthetic with controlled high-frequency camera shake.
+
+A delicate horizontal violet-white Lens Flare sweeps across the distant architecture.
+
+The character remains visually clear at the center of the magical manifestation.
+
+[15.5s–18.0s | THE POWER WITHIN]
+
+The camera accelerates diagonally through the foreground magical rings and scattered crystalline particles, performing a compound arc push toward a 65mm medium close-up.
+
+The character completes her weapon recovery with precise physical momentum.
+
+Her feet settle firmly, her shoulders relax slightly and her posture becomes tall, balanced and commanding.
+
+The energy pressure wave drives her long black hair and translucent lavender garments dramatically backward.
+
+The massive crystal sword remains illuminated with persistent violet energy, while delicate crystalline sparks travel along its original structure.
+
+Magical arrays continue rotating behind her, producing subtle dynamic shadows and violet-blue illumination across the ancient stone environment.
+
+Her eyes gradually turn toward the camera.
+
+She displays a calm, fearless and quietly powerful expression.
+
+The camera maintains exceptional facial clarity while preserving the complex three-dimensional magical background.
+
+[18.0s–20.0s | THE FINAL HERO SHOT]
+
+85mm low-angle heroic half-body close-up.
+
+The camera smoothly decelerates into a subtle curved lateral orbit with organic handheld movement.
+
+The character slightly raises her chin and confidently faces the camera.
+
+Her eyes remain steady and focused.
+
+Her long black hair moves gently in the remaining magical wind, with individual strands catching soft moon-silver rim lighting.
+
+The massive violet crystal greatsword occupies part of the foreground, its internal crystalline core still glowing with restrained but powerful energy.
+The colossal magical array continues rotating behind her, creating an unmistakable silhouette.
+
+Foreground metallic foils, orchid petals, luminous dust and tiny amethyst particles sweep past the lens with elegant depth and natural motion blur.
+
+Cool lavender-blue environmental light contrasts with the silver highlights of her armor and the delicate orchid reflections across her dress.
+
+The magical energy slowly stabilizes without disappearing.
+
+The camera settles into a breathtaking premium AAA game promotional composition.
+
+Final visual emphasis: her face, confident eyes, tall elegant silhouette, intricate silver-lavender armor and enormous luminous violet sword.
+
+Hold the final composition briefly to allow the viewer to appreciate the character.
+
+Audio: continuous crystalline energy hum, delicate metallic resonance, rapid weapon wind shear, deep magical array vibration, powerful activation impact, layered ethereal choir and a grand orchestral accent resolving precisely at 20.0 seconds.
+
+[GLOBAL QUALITY CONTROL | STRICT NEGATIVE CONSTRAINTS]
+
+Maintain the same female character throughout the entire video.
+
+No facial identity drift, no face morphing, no inconsistent eyes, no hair color changes, no outfit changes, no body proportion changes, no hat, no headwear.
+No weapon redesign, no blade deformation, no disappearing weapon, no duplicated weapons, no changing sword scale.
+
+No extra fingers, no broken hands, no distorted limbs, no unnatural joints, no floating feet, no sliding body movement, no weightless animation.
+
+No random costume ornaments, no excessive exposure, no exaggerated anime facial expressions.
+
+No flat 2D magical graphics. Magical formations must have physically coherent 3D depth, perspective, occlusion and lighting.
+
+No excessive bloom, no blown-out highlights, no oversaturated neon purple, no excessive lens flares, no muddy textures.
+
+No dominant golden, orange, olive-green or sepia color grading.
+
+No abrupt camera teleportation, no uncontrolled motion blur, no random scene changes, no unintended slow motion.
+
+Maintain premium path-traced CGI, realistic physical animation, consistent material properties and exceptional cinematic detail from the first frame to the final frame.
+
+No subtitles, no typography, no logos, no watermark.
 ```
 
 </details>
