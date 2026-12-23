@@ -1466,7 +1466,7 @@ Prompt: 2x2 grid, modify this prompt do this for 4 famous founding fathers, 2x2 
 <a id="gpt-image-2-6-idiom-riddle-ceramic-shelf-gif"></a>
 ### 蓝色台面上的四件陶瓷摆件
 
-<a href="https://x.com/GeekCatX/status/2118160560290480519"><img src="../../previews/gpt-image-2-6-idiom-riddle-ceramic-shelf-gif.gif" width="360"></a>
+<a href="https://x.com/GeekCatX/status/2118160560290480519"><img src="../../previews/gpt-image-2-6-idiom-riddle-ceramic-shelf-gif.jpg" width="360"></a>
 
 固定镜头和同一份静态母版让文字与场景保持不动，每个0.75秒段只让一件摆件轻轻弹起。明确规定从左到右的顺序、时间线，以及任一时刻只允许一件物品运动，使循环清晰可控。
 

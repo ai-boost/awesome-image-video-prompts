@@ -3648,7 +3648,7 @@ frame_duration_ms =
 <a id="gpt-image-2-6-pelican-riding-bicycle-gif"></a>
 ### 头戴头盔的鹈鹕骑自行车
 
-<a href="https://x.com/SSHCodes/status/2118127375481504100"><img src="../../previews/gpt-image-2-6-pelican-riding-bicycle-gif.gif" width="360"></a>
+<a href="https://x.com/SSHCodes/status/2118127375481504100"><img src="../../previews/gpt-image-2-6-pelican-riding-bicycle-gif.jpg" width="360"></a>
 
 一句话写清主体、动作和 gif 格式就够了。模型在各帧之间保持鹈鹕、自行车和海边背景一致，所以循环播放时像是连续的骑行。
 
@@ -3690,7 +3690,7 @@ prompt: {"subject": {"description": "A beautiful young woman with long straight 
 <a id="gpt-image-2-6-heisei-flip-phone-decomail-gif"></a>
 ### 东京街头折叠手机屏幕播放平成风格动画
 
-<a href="https://x.com/rem_rev/status/2118252486360498485"><img src="../../previews/gpt-image-2-6-heisei-flip-phone-decomail-gif.gif" width="360"></a>
+<a href="https://x.com/rem_rev/status/2118252486360498485"><img src="../../previews/gpt-image-2-6-heisei-flip-phone-decomail-gif.jpg" width="360"></a>
 
 这段日文提示只给出时代和格式，模型自行选取象征性的道具：折叠手机、涩谷109和东京塔。要求制作SNS用GIF后，手机屏幕内容在各帧之间切换。
 
@@ -3709,7 +3709,7 @@ GPT Image 2.6 · 文生图 · 出处: [@rem_rev on X](https://x.com/rem_rev/stat
 <a id="gpt-image-2-6-sunglasses-cat-dancing-gif"></a>
 ### 戴墨镜的猫在紫光房间里跳舞
 
-<a href="https://x.com/SSSS_CRYPTOMAN/status/2118144429848748108"><img src="../../previews/gpt-image-2-6-sunglasses-cat-dancing-gif.gif" width="360"></a>
+<a href="https://x.com/SSSS_CRYPTOMAN/status/2118144429848748108"><img src="../../previews/gpt-image-2-6-sunglasses-cat-dancing-gif.jpg" width="360"></a>
 
 一句话写明输出格式（GIF）、主体和风格（迷因感），动作、场景和造型交给模型补全，四帧循环自然。
 
@@ -3728,7 +3728,7 @@ GPT Image 2.6 · 文生图 · 出处: [@SSSS_CRYPTOMAN on X](https://x.com/SSSS_
 <a id="gpt-image-2-6-elderly-man-splitting-firewood-gif"></a>
 ### 雪中庭院里老人劈柴
 
-<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-elderly-man-splitting-firewood-gif.gif" width="360"></a>
+<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-elderly-man-splitting-firewood-gif.jpg" width="360"></a>
 
 一句话写清人物、季节、场景和动作，结尾的GIF要求让输出成为动图。挥斧动作、积雪和木屋等细节交给模型补全，无需额外的镜头或风格设定。
 
@@ -3747,7 +3747,7 @@ GPT Image 2.6 · 文生图 · 出处: [@koe_ai414 on X](https://x.com/koe_ai414/
 <a id="gpt-image-2-6-luminol-beaker-vortex-gif"></a>
 ### 烧杯漩涡随滴入液体变成蓝绿紫荧光
 
-<a href="https://x.com/ZHENGJUNTING92/status/2118252052556255364"><img src="../../previews/gpt-image-2-6-luminol-beaker-vortex-gif.gif" width="360"></a>
+<a href="https://x.com/ZHENGJUNTING92/status/2118252052556255364"><img src="../../previews/gpt-image-2-6-luminol-beaker-vortex-gif.jpg" width="360"></a>
 
 用垂直俯拍锁定烧杯杯口，让漩涡清晰可见。按旋转、滴入、发光的顺序描述动作，并写明每种染料的发光颜色，画面因此有清晰的先后和配色。
 
@@ -3832,7 +3832,7 @@ NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exagg
 <a id="gpt-image-2-6-paper-boat-bobbing-gif"></a>
 ### 蓝色水面上摇晃的白色纸船
 
-<a href="https://x.com/thinkszyg/status/2118166234495947044"><img src="../../previews/gpt-image-2-6-paper-boat-bobbing-gif.gif" width="360"></a>
+<a href="https://x.com/thinkszyg/status/2118166234495947044"><img src="../../previews/gpt-image-2-6-paper-boat-bobbing-gif.jpg" width="360"></a>
 
 在一句话里同时写明输出是循环 GIF 和动作即可。模型会保持固定机位，并自行补出水面涟漪和倒影。
 
@@ -3851,7 +3851,7 @@ Make a looping GIF of a paper boat bobbing on the water.
 <a id="gpt-image-2-6-polka-dot-bodysuit-hip-wiggle-gif"></a>
 ### 身穿波点连体衣的男子扭胯舞动
 
-<a href="https://x.com/TaikiTaiki04/status/2118177315176001988"><img src="../../previews/gpt-image-2-6-polka-dot-bodysuit-hip-wiggle-gif.gif" width="360"></a>
+<a href="https://x.com/TaikiTaiki04/status/2118177315176001988"><img src="../../previews/gpt-image-2-6-polka-dot-bodysuit-hip-wiggle-gif.jpg" width="360"></a>
 
 用一句简短的日文同时点明 GIF 格式和单一动作，就能得到可循环的舞蹈片段。纯绿色背景让人物轮廓在各帧之间保持稳定。
 
@@ -3987,7 +3987,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 <a id="gpt-image-2-6-ginger-kitten-feather-gif"></a>
 ### 姜黄色小猫在客厅扑逗粉色羽毛玩具
 
-<a href="https://x.com/meigesir/status/2118248846648287720"><img src="../../previews/gpt-image-2-6-ginger-kitten-feather-gif.gif" width="360"></a>
+<a href="https://x.com/meigesir/status/2118248846648287720"><img src="../../previews/gpt-image-2-6-ginger-kitten-feather-gif.jpg" width="360"></a>
 
 固定在地面高度的镜头，加上逐帧写明的动作节奏（小猫逐渐变大，爪子最后伸向镜头），让循环动画清晰可读。结尾的同一只小猫、同一个房间、同样光线这一约束保持了各帧之间的主体一致。
 
@@ -4006,7 +4006,7 @@ Animated 9-frame looping GIF. Fixed camera at floor level, bright cozy living ro
 <a id="gpt-image-2-6-nyc-snow-globe-gif"></a>
 ### 纽约雪景水晶球，雪花飘落
 
-<a href="https://x.com/dreamwieber/status/2118190877567037732"><img src="../../previews/gpt-image-2-6-nyc-snow-globe-gif.gif" width="360"></a>
+<a href="https://x.com/dreamwieber/status/2118190877567037732"><img src="../../previews/gpt-image-2-6-nyc-snow-globe-gif.jpg" width="360"></a>
 
 简短提示只给出主体和媒介（水晶球），模型自行补足玻璃折射、暖光和天际线细节；动图要求让场景保持不动，而雪花在各帧中持续飘落。
 
@@ -4025,7 +4025,7 @@ generate an animated gif of a beautiful NYC snow globe
 <a id="gpt-image-2-6-psychedelic-cat-dancing-gif"></a>
 ### 小猫后腿站立在迷幻旋涡前跳舞
 
-<a href="https://x.com/xedrik7/status/2118258491043483978"><img src="../../previews/gpt-image-2-6-psychedelic-cat-dancing-gif.gif" width="360"></a>
+<a href="https://x.com/xedrik7/status/2118258491043483978"><img src="../../previews/gpt-image-2-6-psychedelic-cat-dancing-gif.jpg" width="360"></a>
 
 主体简短，只有一个明确的动作词 dancing，模型容易生成清晰的动作。psychedelic gif 这一短语同时定下迷幻旋涡背景和动图格式。
 
@@ -4044,7 +4044,7 @@ psychedelic gif of cat dancing
 <a id="gpt-image-2-6-robot-dancing-lagos-street-gif"></a>
 ### 机器人在拉各斯繁忙街道上跳舞
 
-<a href="https://x.com/o_adeeko/status/2118203950306410729"><img src="../../previews/gpt-image-2-6-robot-dancing-lagos-street-gif.gif" width="360"></a>
+<a href="https://x.com/o_adeeko/status/2118203950306410729"><img src="../../previews/gpt-image-2-6-robot-dancing-lagos-street-gif.jpg" width="360"></a>
 
 一句话同时写明主体、动作、场景和循环要求，让四帧保持同一角色的连贯动作循环。循环要求是让动画可以无缝重复的关键。
 
@@ -4063,7 +4063,7 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 <a id="gpt-image-2-6-steaming-ramen-bowl-chopsticks"></a>
 ### 冒着热气的拉面碗搁在深色木台上
 
-<a href="https://x.com/Superboy4949/status/2118627045379105006"><img src="../../previews/gpt-image-2-6-steaming-ramen-bowl-chopsticks.gif" width="360"></a>
+<a href="https://x.com/Superboy4949/status/2118627045379105006"><img src="../../previews/gpt-image-2-6-steaming-ramen-bowl-chopsticks.jpg" width="360"></a>
 
 光线是这条提示词的核心：左侧单一暖色灯笼光配合深色背景，让碗面有光泽、画面有层次。蒸汽、发亮的面条和搁在碗沿的筷子等细节，让静物更有真实感。
 
