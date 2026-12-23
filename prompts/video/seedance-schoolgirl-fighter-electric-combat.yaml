@@ -1,0 +1,158 @@
+id: seedance-schoolgirl-fighter-electric-combat
+title:
+  en: Schoolgirl fighter faces uniformed schoolboys in gym
+  zh: 体育馆里，女生面对穿校服的男生
+model: Seedance 2.5
+mode: text-to-video
+category: action
+tags:
+- martial-arts
+- live-action
+- shot-list
+source:
+  name: '@ElsaSofia__AI on X'
+  url: https://x.com/ElsaSofia__AI/status/2121552645588725802
+  credit: ElsaSofia__AI
+  captured: '2026-12-23'
+  posted: '2026-11-14'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ElsaSofia__AI/status/2121552645588725802
+notes:
+  en: A timestamped shot list locks the character, wardrobe, and gym layout so every cut keeps the same jacket, hair, and shelves. The strict negative prompt blocks identity drift, weapons, and gore, and the energy effect is limited to the punch.
+  zh: 带时间码的分镜列表锁定人物、服装和体育馆布局，让每个镜头的外套、发型和场地保持一致。严格的负面提示限制身份漂移、武器和血腥画面，特效只限于出拳瞬间。
+prompt: |
+  THE SCHOOLGIRL FIGHTER — ELECTRIC COMBAT
+
+  Duration: 25 seconds
+  Aspect Ratio: 16:9
+
+  Style: Photorealistic Korean live-action action scene, cinematic martial arts, supernatural energy effects.
+
+  CHARACTER CONSISTENCY
+
+  Main Female Character: A young East Asian woman with long, loose, straight black hair. She wears a white zip-up athletic jacket with dark stripes running down the sleeves, navy blue track pants, and white athletic sneakers. Her expression is serious, focused, and fearless. Preserve her exact face, hairstyle, outfit, and body proportions in every shot.
+
+  Male Opponents: Several young East Asian schoolboys with short black hair, wearing dark navy school sweaters or blazers, white shirts, dark ties, and dark trousers. Keep their school uniforms consistent throughout.
+
+  LOCATION AND ENVIRONMENT
+
+  A large indoor school sports hall or gymnasium with a polished wooden floor, tall windows along one side, and long wall-mounted storage shelves filled with neatly stacked red and dark-colored sports mats or equipment.
+
+  Several loose white papers and small objects are scattered across the floor during the fight. Maintain the same gym layout, shelves, windows, lighting, and floor throughout.
+
+  SHOT 1 — 0–2 SECONDS: THE GIRL STANDS ALONE
+
+  Begin with a medium-wide frontal shot of the young woman standing in front of the long gym storage shelves.
+
+  She wears a white athletic jacket and navy track pants. Her arms are slightly extended and her posture is firm. She looks forward with a serious expression.
+
+  The gym shelves and stacked sports equipment are clearly visible behind her.
+
+  SHOT 2 — 2–4 SECONDS: THE BOYS APPROACH
+
+  Cut to a wider angle. Several schoolboys wearing dark uniforms approach the girl from the opposite side of the gym.
+
+  One boy in the foreground moves closer to confront her while the others remain behind him. The girl turns toward the approaching opponents and prepares to defend herself.
+
+  Use a handheld-style cinematic camera movement to establish the tension.
+
+  SHOT 3 — 4–6 SECONDS: THE FIRST ATTACK
+
+  The nearest boy steps forward and throws a punch toward the girl.
+
+  She quickly raises her arm and blocks or counters his attack. Her long black hair swings with the sudden movement.
+
+  The camera moves closer to capture the physical contact and the first exchange of blows.
+
+  SHOT 4 — 6–9 SECONDS: THE ELECTRIC PUNCH
+
+  The girl launches a powerful forward punch toward one of the schoolboys.
+
+  As her fist connects, intense blue-white electrical energy flashes around her forearm and fist. Bright sparks and glowing energy surround the point of impact.
+
+  The male opponent recoils backward from the force of the punch.
+
+  Use a dynamic close-up of the glowing fist followed by a wider shot showing the boy being thrown backward.
+
+  SHOT 5 — 9–12 SECONDS: THE BOYS FALL
+
+  The girl continues fighting as the other schoolboys move toward her.
+
+  She performs a fast defensive movement and strikes another opponent. One boy falls toward the wooden floor while another loses his balance nearby.
+
+  Show the opponents falling naturally with realistic body movement. The girl remains standing and maintains her fighting stance.
+
+  SHOT 6 — 12–15 SECONDS: THE SPINNING COUNTERATTACK
+
+  A schoolboy moves toward the girl from the front.
+
+  She ducks and turns her body rapidly, using the momentum to launch a spinning martial-arts counterattack.
+
+  Her long black hair and white jacket move naturally with the rotation. One opponent is knocked off balance while another remains behind her.
+
+  Use a low-angle action camera and realistic motion blur.
+
+  SHOT 7 — 15–19 SECONDS: THE POWERFUL HIGH KICK
+
+  The girl raises her leg and delivers a powerful high side kick toward another schoolboy.
+
+  Her white sneaker comes prominently into the foreground as the camera captures the kick from a dramatic low angle.
+
+  The opponent is forced backward and loses his balance. The polished wooden floor, scattered papers, gym shelves, and other fallen boys remain visible.
+
+  Use a brief slow-motion moment at the peak of the kick, then return to normal speed.
+
+  SHOT 8 — 19–22 SECONDS: THE FINAL COUNTER
+
+  Cut to a medium action shot of the girl extending another powerful kick toward a remaining opponent.
+
+  The boy braces himself and moves backward under the impact. The other opponents are down or recovering in the background.
+
+  A light cloud of dust and disturbed air moves across the gym floor. Keep the fight grounded in the same indoor location.
+
+  SHOT 9 — 22–25 SECONDS: THE FINAL HERO CLOSE-UP
+
+  The fight stops.
+
+  The girl stands alone in the center of the gym, facing the camera. Her long black hair falls naturally around her shoulders. Her white athletic jacket and navy track pants remain unchanged.
+
+  A soft haze of dust is visible behind her, with the gym shelves and windows blurred in the background.
+
+  She slowly raises her face and looks directly into the camera with a calm, confident, intense expression.
+
+  End on a cinematic close-up of her face.
+
+  CAMERA AND CINEMATOGRAPHY
+
+  Photorealistic live-action martial-arts cinematography.
+
+  Use:
+
+  - Medium-wide opening shot of the girl.
+  - Wide shot introducing the schoolboy opponents.
+  - Close-up of the first defensive exchange.
+  - Dramatic close-up of the blue-white electric punch.
+  - Dynamic wide shots of opponents falling.
+  - Low-angle spinning martial-arts action.
+  - Extreme foreground perspective during the high kick.
+  - Final stable cinematic close-up of the girl.
+
+  Use realistic body mechanics, believable martial-arts movement, natural hair physics, accurate foot contact, and controlled cinematic motion blur.
+
+  SPECIAL EFFECTS
+
+  Blue-white electrical energy appears briefly around the girl's fist during the powerful punch. Use bright but realistic sparks, a short energy flash, and subtle glowing particles.
+
+  Do not cover the characters' faces with effects. Keep the electrical energy limited to the punch rather than turning the entire gym into a fantasy environment.
+
+  AUDIO DESIGN
+
+  Indoor gym ambience, footsteps on the wooden floor, clothing movement, punch and kick impact sounds, brief electrical crackling during the energy punch, bodies hitting the floor, and subtle room echo.
+
+  No dialogue, no narration, no subtitles, no background song required.
+
+  STRICT NEGATIVE PROMPT
+
+  No character identity changes, no hairstyle changes, no outfit changes, no extra female characters, no duplicated opponents, no weapons, no guns, no blood, no gore, no graphic injuries, no changing gym location, no outdoor scenes, no school classroom, no superhero costume, no excessive lightning, no cartoon style, no anime style, no distorted hands, no extra fingers, no extra limbs, no floating bodies, no random text, no watermark.
+
+  FINAL OUTPUT: Create a coherent 25-second photorealistic Korean school-fight action sequence. Follow the exact progression: a young woman in a white athletic jacket stands in a gym, several uniformed schoolboys approach her, the first confrontation begins, she delivers a blue-white energy punch, multiple boys are knocked off balance, she performs fast martial-arts counters and a dramatic high kick, then stands alone and looks directly into the camera for the final hero shot.

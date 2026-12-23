@@ -1,0 +1,26 @@
+id: seedance-korean-classroom-schoolgirls
+title:
+  en: Three schoolgirls in a sunlit Korean classroom
+  zh: 阳光明媚的韩国教室里三名女学生
+model: Seedance 2.5
+mode: text-to-video
+category: action
+tags:
+- korean
+- classroom
+- martial-arts
+- multi-shot
+source:
+  name: '@MalikAi883 on X'
+  url: https://x.com/MalikAi883/status/2135316075965567134
+  credit: MalikAi883
+  captured: '2026-12-23'
+  posted: '2026-12-22'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/MalikAi883/status/2135316075965567134
+notes:
+  en: Timed scene by scene beats with explicit cuts let one prompt carry a 32 second sequence. The closing visual quality block sets lighting, colour grading and face and outfit consistency across all the shots.
+  zh: 按时间段逐场描述并写明切换，让一段提示词撑起32秒的完整情节。结尾的画质段统一光线、调色，以及所有镜头中人物脸部和服装的一致性。
+prompt: "Duration: 32 seconds\nAspect Ratio: 16:9 \n\nScene Description:\n\nA bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk, holding a pencil. She appears innocent, but secretly possesses extraordinary powers.\n\nScene-by-Scene Sequence:\n\nScene 1 (0–5 seconds): The Schoolgirls\n\nShow three Korean schoolgirls in navy school uniforms standing together inside a bright classroom. One girl smiles confidently while the others watch. Cut to the main girl sitting at her desk, calmly writing with a pencil.\n\nScene 2 (5–10 seconds): Unexpected Intruders\n\nTwo men dressed in black suddenly crash through the classroom windows. Glass shatters dramatically as they enter. Students react with shock while the girl remains surprisingly calm.\n\nScene 3 (10–15 seconds): The Hidden Fighter\n\nShow the schoolgirl holding her pencil and\
+  \ looking toward the intruders. She calmly raises her hand and prepares to defend herself. Her expression changes from innocent to focused.\n\nScene 4 (15–21 seconds): Supernatural Fight\n\nThe two attackers launch themselves toward her. She uses extraordinary speed and martial arts skills to dodge their attacks. Show the attackers being thrown through the air in dramatic slow motion, with realistic movement and cinematic camera tracking.\n\nScene 5 (21–26 seconds): The Mysterious Power\n\nShow the girl standing calmly in the classroom with her pencil. Cut to an empty classroom and then a close-up of a mysterious supernatural effect appearing on the wall and lockers.\n\nScene 6 (26–32 seconds): The Final Reveal\n\nTransition to a beautiful school rooftop under a bright blue sky. A mysterious girl wearing a flowing white outfit stands facing the school building. Finish with an extreme close-up of a young woman's face, revealing a glowing red eye and a subtle mysterious smile.\n\nVisual\
+  \ Quality:\n\nPhotorealistic Korean characters, consistent faces and outfits, realistic classroom details, dramatic glass-breaking effects, fluid martial arts choreography, supernatural visual effects, cinematic slow motion, natural lighting, smooth transitions and professional film color grading.\n"

@@ -1,0 +1,33 @@
+id: seedance-fluffy-baby-tulip-cherry-garden
+title:
+  en: Fluffy white creature holds tulip under cherry blossoms
+  zh: 樱花树下手捧郁金香的白色萌宠
+model: Seedance 2.5
+mode: text-to-video
+category: animal
+tags:
+- spring
+- cherry-blossom
+- cute-animal
+- 3d-animation
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2102218121881014697
+  credit: Zarnab_with_Ai
+  captured: '2026-12-23'
+  posted: '2026-09-22'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2102218121881014697
+notes:
+  en: Locking the camera at eye level with a slow push in keeps the character steady, while the timed surprised beat around the middle gives the clip a clear arc of motion. Specifying the tulip in one paw anchors the prop so it stays in frame.
+  zh: 平视镜头配合缓慢推近，让角色保持稳定，中段的惊讶表情则为画面提供清晰的动作节奏。明确指定单手持郁金香，使道具在整段动作中保持位置稳定。
+prompt: |
+  Create an ultra-cute cinematic 3D animated video of a tiny fluffy white baby animal with a round chubby body, soft dense white fur, huge glossy black eyes, tiny pink nose, rosy cheeks, and adorable innocent facial expressions.
+
+  The character is standing in a beautiful dreamy spring garden beneath blooming pink cherry blossom trees, surrounded by soft pink flowers and petals scattered across a warm stone pathway. Golden-hour sunlight shines through the branches, creating a magical warm glow and soft cinematic bokeh in the background.
+
+  The cute character gently holds a single fresh pink tulip in one paw, looks directly at the camera, and makes subtle adorable movements: gently blinking, slightly tilting its head, softly moving its ears and body, and giving a sweet innocent smile. Around the middle of the video, it makes a tiny surprised “ooh” expression before returning to a cute smile.
+
+  Camera remains at the character’s eye level with a slow subtle cinematic push-in. Soft depth of field, realistic fluffy fur detail, delicate flower petals moving gently in the breeze, warm volumetric sunlight, dreamy atmosphere, polished high-end 3D animation, charming fairytale aesthetic, smooth natural motion, consistent character appearance throughout.
+
+  Vertical 9:16 composition, centered character, close-to-medium shot, cinematic lighting, ultra-detailed, adorable, magical, high quality, smooth animation.

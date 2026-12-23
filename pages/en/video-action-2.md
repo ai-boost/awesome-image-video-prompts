@@ -1,6 +1,6 @@
 # Action, chases and sports
 
-[Back to the list](../../README.md) · All 258 entries · [1](video-action.md) · **2** · [3](video-action-3.md) · [4](video-action-4.md)
+[Back to the list](../../README.md) · All 261 entries · [1](video-action.md) · **2** · [3](video-action-3.md) · [4](video-action-4.md)
 
 <a id="h3-hover-bike-race-mountain-pass-anime"></a>
 ### Two-Rider Hover-Bike Race Down Mountain Pass
@@ -4290,56 +4290,56 @@ IMPORTANT CONSISTENCY INSTRUCTIONS
 
 </details>
 
-<a id="seedance-korean-explorer-ruins-gameplay"></a>
-### Explorer walks through ivy-covered ruin archway
+<a id="seedance-korean-classroom-schoolgirls"></a>
+### Three schoolgirls in a sunlit Korean classroom
 
-<a href="https://x.com/SimplyAnnisa/status/2101180666205577408"><img src="../../previews/seedance-korean-explorer-ruins-gameplay.jpg" width="360"></a>
+<a href="https://x.com/MalikAi883/status/2135316075965567134"><img src="../../previews/seedance-korean-classroom-schoolgirls.jpg" width="360"></a>
 
-A locked character block (face, outfit, props) is repeated as a consistency anchor, and the sequence is written as numbered beats with exact HUD text in quotes so each gameplay step reads clearly. The closing negative list bans camera sweeps, slow motion and lens flare so the footage looks like a real player capture.
+Timed scene by scene beats with explicit cuts let one prompt carry a 32 second sequence. The closing visual quality block sets lighting, colour grading and face and outfit consistency across all the shots.
 
-Seedance 2.5 · Text-to-video · Source: [@SimplyAnnisa on X](https://x.com/SimplyAnnisa/status/2101180666205577408) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+Seedance 2.5 · Text-to-video · Source: [@MalikAi883 on X](https://x.com/MalikAi883/status/2135316075965567134) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
 
-[`gameplay`](tags.md#tag-gameplay) [`ue5`](tags.md#tag-ue5) [`character-consistency`](tags.md#tag-character-consistency) [`boss-fight`](tags.md#tag-boss-fight) [`hud`](tags.md#tag-hud)
+[`korean`](tags.md#tag-korean) [`classroom`](tags.md#tag-classroom) [`martial-arts`](tags.md#tag-martial-arts) [`multi-shot`](tags.md#tag-multi-shot)
 
 <details><summary><b>Prompt</b></summary>
 
 ```text
-Create a 30-second photorealistic AAA third-person action-adventure gameplay video, 16:9, resembling real playable Unreal Engine 5 footage, not a cinematic trailer.
+Duration: 32 seconds
+Aspect Ratio: 16:9 
 
-PROTAGONIST — STRICT CONSISTENCY:
-Young Korean female explorer, mid-20s, natural oval Korean face, dark almond eyes, long dark hair in a low ponytail, athletic realistic build. Same face and body throughout. She wears a burgundy-red sleeveless utility jacket, charcoal long-sleeve shirt, olive cargo pants, rugged boots, climbing gloves, tactical backpack, rope/carbiners, silver magnetic bracelet on right wrist, and curved blade at right hip. Realistic dirt, cloth, hair, and physics.
+Scene Description:
 
-CAMERA & STYLE:
-Normal third-person player-controlled camera behind/slightly above her. Natural movement, realistic animation, shadows, materials, physics, lighting, and environmental interaction. No cinematic camera sweeps, slow motion, excessive DOF, lens flare, title cards, logos, subtitles, or watermark.
+A bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk, holding a pencil. She appears innocent, but secretly possesses extraordinary powers.
 
-GAMEPLAY SEQUENCE
+Scene-by-Scene Sequence:
 
-1. Abandoned Settlement
-She enters a ruined island settlement with overgrown stone buildings, broken walkways, boats, cliffs, and a distant watchtower. HUD: “Investigate the Abandoned Settlement.”
+Scene 1 (0–5 seconds): The Schoolgirls
 
-2. Traversal
-She climbs platforms and ledges, runs across a beam, jumps a gap, and reaches the watchtower route. Show stamina usage. HUD: “Reach the Abandoned Watchtower.”
+Show three Korean schoolgirls in navy school uniforms standing together inside a bright classroom. One girl smiles confidently while the others watch. Cut to the main girl sitting at her desk, calmly writing with a pencil.
 
-3. Hidden Mechanism
-She discovers a cracked stone wall, activates an ancient mechanism, and opens a hidden underground entrance. Interaction prompt: “Investigate.”
+Scene 2 (5–10 seconds): Unexpected Intruders
 
-4. Ancient Lift Puzzle
-In a huge underground chamber, she uses her magnetic bracelet to move metal counterweights onto the correct tracks. Ancient conduits activate and the stone lift starts moving. HUD: “Restore the Ancient Lift.”
+Two men dressed in black suddenly crash through the classroom windows. Glass shatters dramatically as they enter. Students react with shock while the girl remains surprisingly calm.
 
-5. Boss Fight
-The lift reaches a temple chamber where a massive stone-and-bronze guardian awakens. She draws her curved blade and fights. HUD: “Defeat the Ruin Sentinel.” Enemy health bar and lock-on indicator appear.
+Scene 3 (10–15 seconds): The Hidden Fighter
 
-6. Weak Point Mechanic
-Guardian attacks → she dodges → uses the magnetic bracelet to pull off damaged armor → glowing weak point exposed → she strikes it with her blade → boss health decreases. Clearly show DODGE → MAGNET → WEAK POINT → ATTACK gameplay.
+Show the schoolgirl holding her pencil and looking toward the intruders. She calmly raises her hand and prepares to defend herself. Her expression changes from innocent to focused.
 
-7. Flood Escape
-Ancient pipes rupture and water floods the chamber. HUD: “Escape the Flooded Chamber.” She runs, jumps broken floors, avoids falling debris, climbs a wall, and reaches the surface.
+Scene 4 (15–21 seconds): Supernatural Fight
 
-8. New Mission
-She reaches a rocky overlook above the ruined island. A mysterious ancient sky temple is visible beyond the mountains. HUD: “Mission Complete: Reach the Surface.” Then: “Investigate the Sky Temple.” She walks toward the new objective, clearly transitioning into the next playable mission.
+The two attackers launch themselves toward her. She uses extraordinary speed and martial arts skills to dodge their attacks. Show the attackers being thrown through the air in dramatic slow motion, with realistic movement and cinematic camera tracking.
 
-FINAL REQUIREMENTS:
-Same woman, outfit, face, hairstyle, equipment, environment, and visual quality throughout. Prioritize playable gameplay readability over cinematic beauty. Photorealistic UE5 quality, realistic physics and animation, functional minimal HUD, no gore, no dialogue captions, no logos, no watermark.
+Scene 5 (21–26 seconds): The Mysterious Power
+
+Show the girl standing calmly in the classroom with her pencil. Cut to an empty classroom and then a close-up of a mysterious supernatural effect appearing on the wall and lockers.
+
+Scene 6 (26–32 seconds): The Final Reveal
+
+Transition to a beautiful school rooftop under a bright blue sky. A mysterious girl wearing a flowing white outfit stands facing the school building. Finish with an extreme close-up of a young woman's face, revealing a glowing red eye and a subtle mysterious smile.
+
+Visual Quality:
+
+Photorealistic Korean characters, consistent faces and outfits, realistic classroom details, dramatic glass-breaking effects, fluid martial arts choreography, supernatural visual effects, cinematic slow motion, natural lighting, smooth transitions and professional film color grading.
 ```
 
 </details>

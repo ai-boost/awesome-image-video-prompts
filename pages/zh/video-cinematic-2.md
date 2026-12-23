@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 207 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 211 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-bicycle-courier-city-sequence"></a>
 ### 自行车快递员穿行市中心车流
@@ -1583,6 +1583,41 @@ No text, no subtitles, no watermark, no logos, no distorted faces, no extra fing
 
 </details>
 
+<a id="seedance-korean-classroom-backpack-blast"></a>
+### 韩式教室里学生专心写字，书包爆闪前一刻
+
+<a href="https://x.com/Anaya2581/status/2135384098806071413"><img src="../../previews/seedance-korean-classroom-backpack-blast.jpg" width="360"></a>
+
+提示词先完整描述平静的教室画面，让模型先锁定场景，再分段给出书包爆闪、跟拍镜头和走廊转场。一致性说明和负面提示词能让几次切镜中的学生与校服保持不变。
+
+Seedance 2.5 · 文生视频 · 出处: [@Anaya2581 on X](https://x.com/Anaya2581/status/2135384098806071413) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`korean-drama`](tags.md#tag-korean-drama) [`classroom`](tags.md#tag-classroom) [`supernatural`](tags.md#tag-supernatural) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a highly realistic, cinematic Korean high-school classroom scene with a fun, unexpected supernatural twist.
+
+The video opens with a beautiful, bright classroom during a normal school day. Students wearing elegant Korean school uniforms are quietly studying, writing in notebooks, chatting softly, and sitting at their desks. A young schoolgirl with long, flowing dark brown hair is sitting near the window, concentrating on her notebook. Natural sunlight streams through the large classroom windows, creating a soft cinematic atmosphere.
+
+Suddenly, a school backpack begins vibrating mysteriously on the classroom floor. The students notice something strange and turn their heads toward it. Within seconds, the backpack suddenly bursts with a dramatic magical flash of orange light, glowing sparks, swirling smoke, and a powerful cinematic energy wave. The unexpected shock sends the schoolgirl dramatically flying backward above her desk in a stylized, gravity-defying action moment, while her hair and school uniform move naturally through the air. Nearby students react with exaggerated expressions of surprise, their notebooks and school supplies scattering across the classroom.
+
+Cut to a dynamic slow-motion shot of the flying backpack surrounded by glowing orange energy and cinematic smoke. The camera follows the unexpected chaos with smooth tracking movements, realistic motion blur, and dramatic lighting.
+
+The scene then transitions to a quiet school hallway. A teenage schoolboy wearing the same Korean school uniform suddenly slides into the frame and lands sitting on the polished hallway floor, looking completely confused and surprised. His scattered pencils, notebooks, and school supplies lie around him. He looks around as if wondering what just happened.
+
+End with a memorable cinematic close-up of his shocked facial expression, followed by a brief humorous pause.
+
+Visual Style: Ultra-photorealistic Korean school drama aesthetic, cinematic action-comedy, realistic human expressions, natural skin texture, detailed school uniforms, beautiful classroom lighting, realistic hair physics, smooth camera transitions, dynamic slow motion, atmospheric smoke, glowing magical effects, professional cinematography, 4K quality, 24 FPS.
+
+Consistency: Maintain the same student appearances, hairstyles, uniforms, classroom environment, and visual identity throughout the entire video.
+
+Negative Prompt: Cartoon style, anime, plastic skin, CGI-looking characters, distorted faces, extra fingers, unnatural body movements, flickering, duplicate students, inconsistent uniforms, blurry frames, poor physics, random scene changes, low-resolution visuals.
+```
+
+</details>
+
 <a id="seedance-korean-coastal-coffee-lifestyle-film"></a>
 ### 滨海城市里韩国女孩的咖啡日常
 
@@ -1861,6 +1896,55 @@ The victim struggles to escape, but the zombie catches her again. Dark veins spr
 End with the washroom lights flickering as the infected women stand motionless beneath the fluorescent lights, staring directly into the camera.
 
 Style: photorealistic Korean zombie horror, claustrophobic tiled washroom, wet surfaces, cold fluorescent lighting, realistic skin, dark veins, terrifying eyes, unnatural but believable movements, handheld camera, practical-effects feel, natural reactions, no gore, no graphic injuries, no CGI look, no morphing, no duplicate characters, no distorted anatomy, no subtitles, no text, no watermark.
+```
+
+</details>
+
+<a id="seedance-korean-zombie-flight-thriller"></a>
+### 夜间云层上空的客机，丧尸航空惊悚片
+
+<a href="https://x.com/doctorwasif/status/2123282204507926713"><img src="../../previews/seedance-korean-zombie-flight-thriller.jpg" width="360"></a>
+
+用编号分镜并明确每个镜头2秒，控制30秒的节奏。把固定的机舱布局和参考脸部规则集中写在一段里，让场景和主角在各镜头间保持一致。
+
+Seedance 2.5 · 参考生视频 · 出处: [@doctorwasif on X](https://x.com/doctorwasif/status/2123282204507926713) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`zombie`](tags.md#tag-zombie) [`thriller`](tags.md#tag-thriller) [`aviation`](tags.md#tag-aviation) [`korean`](tags.md#tag-korean)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second ultra-photorealistic Korean zombie-disaster thriller set aboard a packed wide-body jet flying at night.
+
+Characters: Character A is the female lead. Preserve her exact reference face, hairstyle, outfit and body proportions throughout. A Korean flight attendant in a navy uniform with a red scarf, a sweating middle-aged man in a gray suit (Patient Zero), ordinary passengers turning into zombies, and a Korean pilot.
+
+Environment: Consistent airplane cabin with blue seats, two aisles, dim purple-blue lighting, overhead bins, yellow oxygen masks, front galley, beverage cart and reinforced cockpit door. Night clouds and a distant illuminated city outside.
+
+15 rapid cinematic shots (2 seconds each):
+
+1. Quiet flight, passengers sleeping; heroine listening to headphones.
+2. Patient Zero trembles, sweats and develops dark neck veins.
+3. Violent turbulence, flickering lights and falling luggage.
+4. First passenger transforms and attacks.
+5. Oxygen masks drop as zombies emerge.
+6. Heroine escapes toward the front, pursued by infected passengers.
+7. Flight attendant rams a metal beverage cart into zombies.
+8. Heroine and attendant barricade the galley.
+9. Infected passenger breaks through the cockpit door.
+10. Pilot turns into a zombie and collapses onto controls.
+11. Plane suddenly dives toward the city.
+12. Zero-gravity chaos: heroine floats among oxygen masks and debris.
+13. Terrified heroine sees the approaching city through the window.
+14. She grips the flight attendant's hand as the plane descends.
+15. Exterior shot: jet crashes behind the night skyline in a massive orange fireball. Smash cut to black.
+
+Cinematography: Hollywood blockbuster realism, practical zombie makeup, dramatic close-ups, symmetrical aisle shots, handheld action, dynamic tracking, realistic physics, motion blur and seamless spatial continuity. Color grading transitions from cool blue to flashing red and fiery orange.
+
+Audio: Jet engines, turbulence, screams, zombie snarls, oxygen mask hiss, beverage cart impacts, cockpit alarms, English "PULL UP" warning and final explosion. No narration.
+
+Negative: No identity or outfit changes, duplicated characters, extra limbs, cartoon effects, fantasy powers, weapons, excessive gore, subtitles, random text or watermarks.
+
+Goal: A coherent, terrifying, high-budget Korean zombie aviation disaster with escalating tension and a spectacular cinematic ending.
 ```
 
 </details>
@@ -2404,6 +2488,25 @@ The little girl gently hugs her mother. The mother smiles emotionally, embraces 
 Visual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.
 
 Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.
+```
+
+</details>
+
+<a id="seedance-mother-toddler-sunlit-bedroom"></a>
+### 晨光卧室中熟睡的母子
+
+<a href="https://x.com/Zarnab_with_Ai/status/2104162259065086147"><img src="../../previews/seedance-mother-toddler-sunlit-bedroom.jpg" width="360"></a>
+
+镜头以母子二人熟睡开场，为醒来和拥抱的动作留出清晰的起点。窗边的金色晨光与浅景深共同营造温暖氛围。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2104162259065086147) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`mother-child`](tags.md#tag-mother-child) [`3d-animation`](tags.md#tag-3d-animation) [`golden-hour`](tags.md#tag-golden-hour) [`emotional`](tags.md#tag-emotional)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated video of a young mother and her adorable toddler boy resting together on a cozy bed in a warm, sunlit bedroom. The mother is peacefully sleeping while the little boy slowly wakes up beside her, sits up, stretches, smiles, and playfully interacts with his mother. He gently touches her face and eyebrows, then moves closer and affectionately hugs and kisses her. The mother wakes up, looks at her child with a loving smile, and embraces him warmly. Soft golden morning sunlight streams through the window, creating beautiful warm highlights and gentle shadows. Cozy blankets, pillows, indoor plants, and a peaceful bedroom atmosphere in the background. Highly expressive faces, adorable child expressions, natural body movements, emotional mother-child interaction, detailed skin and hair, soft cinematic lighting, shallow depth of field, smooth camera movement, Pixar-inspired high-end 3D animation, photorealistic textures, emotional storytelling, vertical 9:16, ultra detailed, cinematic quality, 4K.
 ```
 
 </details>
@@ -4166,6 +4269,37 @@ The final result should look like a polished 60-second scene from a premium cine
 
 </details>
 
+<a id="seedance-realistic-gaze-closeup"></a>
+### 写实特写，女性眼神细微转动与眨眼
+
+<a href="https://x.com/ImaStudio_ai/status/2135211887034056990"><img src="../../previews/seedance-realistic-gaze-closeup.jpg" width="360"></a>
+
+固定机位加一个连续镜头，让画面保持稳定，注意力落在细微的动作上。提示词列出需要保留的面部细节（毛孔、睫毛、痣），并锁定柔和窗光与曝光，使人脸在整段视频中保持一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@ImaStudio_ai on X](https://x.com/ImaStudio_ai/status/2135211887034056990) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`portrait`](tags.md#tag-portrait) [`photorealism`](tags.md#tag-photorealism) [`close-up`](tags.md#tag-close-up) [`natural-light`](tags.md#tag-natural-light)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create an exactly 9-second photorealistic video in 9:16, 24fps, 216 frames, 720 × 1280.
+A continuous extreme close-up of a young adult East Asian woman, captured with a fixed camera.
+She looks near the camera, gently shifts her gaze to the right, briefly closes her eyes, slowly turns into a side profile, looks upward, and gradually returns her gaze toward the camera.
+Preserve facial identity, natural skin pores, individual eyelashes, iris details, facial moles, realistic lip texture, and delicate strands of black hair.
+Soft natural window lighting, realistic eye reflections, subtle breathing, and consistent exposure.
+No cuts. No exaggerated expressions. Every movement should feel subtle, natural, and human.
+
+Could you tell this was AI-generated without being told?
+
+Try Seedance 2.5 on Ima Studio 👇
+https://t.co/lOcJipR8Yx
+
+#Midjourney #NanoBanana3 #Seedance25 #AIVideo #AIRealism #Photorealism #ImaStudio
+```
+
+</details>
+
 <a id="seedance-red-coat-grey-hooded-crowd-pullback"></a>
 ### 红色大衣女子立于灰色兜帽人群前
 
@@ -4900,128 +5034,6 @@ Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zar
 
 ```text
 Create a 15-second vertical 3D animated cinematic comedy video. A young mother is baking in a beautiful, sunlit kitchen when her adorable, mischievous toddler secretly grabs a large paper flour bag. The baby struggles to carry it across the wooden floor, accidentally tearing the bag and spilling white flour everywhere. The mother turns around in surprise, while the baby ends up sitting in a fluffy pile of flour, looking innocent before breaking into a cute smile. Warm golden sunlight, realistic flour particles, expressive cartoon faces, detailed kitchen environment, smooth camera movements, Pixar-style 3D animation, soft cinematic lighting, realistic textures, adorable storytelling, humorous ending, 9:16 aspect ratio, high-quality rendering.
-```
-
-</details>
-
-<a id="seedance-toddler-gecko-family-comedy"></a>
-### 幼儿在卧室墙上发现壁虎
-
-<a href="https://x.com/Zarnab_with_Ai/status/2105615254973792766"><img src="../../previews/seedance-toddler-gecko-family-comedy.jpg" width="360"></a>
-
-提示词先固定角色清单并写明服装细节，再把故事按编号分场描述，每场都有自己的动作，最后给出结尾镜头，这样多个镜头中的人物与情节顺序都更稳定。镜头、光线和质量各自独立成段，为模型提供逐镜头的明确指令，而不是一句笼统的动作描述。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2105615254973792766) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`family-comedy`](tags.md#tag-family-comedy) [`multi-scene`](tags.md#tag-multi-scene)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 60–65 second high-quality cinematic 3D animated family comedy video in a warm, charming, Pixar-inspired animation aesthetic.
-
-CHARACTERS:
-- A cute energetic blond toddler boy wearing only a white diaper.
-- A cute little girl with short brown hair, wearing pink pajamas with small bows.
-- A warm, expressive mother with short brown hair, wearing a cozy beige sweater and blue jeans.
-- A friendly green gecko/lizard with large expressive eyes.
-- A father with short dark brown hair, wearing a green T-shirt, dark gray pants and casual sneakers.
-
-VISUAL STYLE:
-Premium 3D animated movie quality, adorable stylized characters, expressive oversized eyes, realistic soft skin and hair textures, detailed facial expressions, polished cinematic lighting, warm family-home atmosphere, smooth natural character animation, physically believable movement, colorful but soft environment, shallow depth of field, global illumination, soft shadows, high-detail textures, cinematic composition.
-
-SETTING:
-A cozy modern family home with a child's bedroom and living room. Blue children's wallpaper decorated with stars and clouds, wooden furniture, framed children's artwork, warm lamps, large windows with sunlight streaming through curtains, patterned rugs, toys scattered naturally around the floor, comfortable sofa and family decorations.
-
-STORY / ACTION:
-
-SCENE 1 — BEDROOM:
-The blond toddler walks around his bedroom curiously. He notices a small green gecko climbing on the wall. He looks surprised and fascinated, slowly approaches it, then carefully reaches toward it.
-
-SCENE 2:
-The toddler playfully grabs the gecko and holds it gently. The gecko reacts with funny exaggerated expressions while the toddler laughs and becomes excited.
-
-SCENE 3:
-A little girl in pink pajamas enters the room and notices the gecko. She gets curious and crawls toward it while the toddler proudly shows it to her. The gecko wiggles and tries to escape, creating a playful comedy moment.
-
-SCENE 4 — LIVING ROOM:
-Cut to the mother sitting on the sofa with both children. The girl looks nervous while the toddler excitedly shows the green gecko. The mother notices what is happening and reacts with surprise and concern.
-
-SCENE 5:
-The gecko suddenly moves closer to the children. The mother becomes startled and raises her hands. The children react with exaggerated surprised expressions. Keep the moment funny and family-friendly rather than scary.
-
-SCENE 6:
-The toddler tries to follow the gecko while the little girl runs away laughing. Toys roll across the wooden floor as the gecko quickly scurries around the room. The mother jumps up from the sofa and tries to keep the children safe.
-
-SCENE 7:
-The father suddenly enters the living room. He looks confused after seeing the chaos. The mother gestures toward the gecko while the children excitedly point at it.
-
-SCENE 8 — COMEDIC ENDING:
-The father carefully approaches the gecko and tries to catch it. The toddler happily follows him. The gecko suddenly climbs onto the father's shirt, creating a hilarious reaction. Everyone reacts with surprise and laughter.
-
-FINAL SHOT:
-The father stands in the middle of the living room with the gecko on his green shirt while the toddler laughs and claps happily. The mother and little girl react with amused expressions in the background. End on a warm, funny family moment.
-
-CAMERA:
-Cinematic medium shots, close-ups for facial reactions, gentle tracking shots, low-angle toddler perspective, occasional wide shots showing the entire room, smooth camera transitions, natural handheld-style movement during the comedic chase, expressive reaction close-ups.
-
-LIGHTING:
-Warm afternoon sunlight coming through windows, soft volumetric rays, cozy indoor practical lighting, natural shadows, cinematic highlights and realistic bounce light.
-
-ANIMATION:
-Highly expressive facial animation, natural body movement, believable toddler walking and running, playful exaggerated reactions, smooth hand gestures, realistic cloth and hair movement, detailed gecko movement, comedic timing and clear storytelling.
-
-QUALITY:
-Ultra-detailed 3D animation, cinematic rendering, 4K, high-quality global illumination, realistic materials, soft depth of field, polished feature-film animation, consistent character appearance throughout, smooth motion, no flickering, no distorted faces, no extra limbs, no character identity changes.
-```
-
-</details>
-
-<a id="seedance-toddler-glitter-nails-comedy"></a>
-### 小女孩专注地给长指甲涂色
-
-<a href="https://x.com/Zarnab_with_Ai/status/2109231900430569762"><img src="../../previews/seedance-toddler-glitter-nails-comedy.jpg" width="360"></a>
-
-按秒划分的分镜（0到4秒、4到7秒等）加上每段都重复的角色设定（发型、毛衣、眼睛、房间），让小女孩在多次切镜中保持一致。明确的镜头类型（极近特写、微距、中景）以及刷子和按键的音效提示，控制了节奏。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2109231900430569762) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`pixar-style`](tags.md#tag-pixar-style) [`character-consistency`](tags.md#tag-character-consistency) [`shot-list`](tags.md#tag-shot-list) [`sound-design`](tags.md#tag-sound-design)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-AI Video Prompt — Little Girl’s Glitter Nail Polish Adventure
-
-Create a high-quality, ultra-detailed 3D animated cartoon video, approximately 26 seconds long, in vertical 9:16 format. Use a cute, cinematic Pixar-inspired animation style with realistic textures, soft lighting, expressive facial animation, and smooth camera movements.
-
-Main Character: A ridiculously adorable toddler girl with a round face, huge sparkling blue eyes, rosy cheeks, a tiny nose, blonde hair styled in two small buns with pink bows, and a playful personality. She wears a cozy white sweater featuring a teddy bear and pink pajama pants decorated with little black hearts.
-
-Scene 1 (0–4 seconds): Applying Nail Polish
-Begin with an extreme close-up of the little girl sitting at a small table in a warm, pink-themed living room. She carefully examines her tiny fingers, which have long, glossy white artificial-looking nails. She concentrates intensely, furrowing her eyebrows and slightly sticking out her tongue while trying to paint her nails. Her facial expressions are adorable and funny.
-
-Scene 2 (4–7 seconds): Purple Glitter Polish
-Show a detailed close-up of her tiny hand holding a nail polish brush. She carefully applies sparkling purple glitter nail polish to her long nails. A small open bottle of purple glitter polish sits on the table. Capture the glossy liquid, sparkling particles, delicate brush movements, and her focused expression. Use shallow depth of field and cinematic macro photography.
-
-Scene 3 (7–12 seconds): Proud Little Girl
-Cut to a medium shot revealing her finished purple glitter nails. She raises both hands in front of her face, spreads her fingers, and admires her beautiful nails with a huge, delighted smile. She wiggles her fingers excitedly and looks from one hand to the other. The room features soft pink curtains, a comfortable pink sofa, warm lamps, and cute decorative objects.
-
-Scene 4 (12–17 seconds): The Remote Control Problem
-The little girl walks toward the table while admiring her extra-long purple glitter nails. She notices a television remote control lying on the tabletop. She reaches toward it, attempting to press its colorful buttons with her long nails. Her movements become awkward and clumsy. Show an extreme close-up of her shiny nails hovering over the buttons as she struggles to operate the remote. One tiny piece of purple glitter nail polish accidentally falls onto the table, creating a funny surprise.
-
-Scene 5 (17–21 seconds): Funny Reaction
-Show her staring at her nails and the remote control with wide-open eyes and a shocked, confused expression. She opens her mouth in surprise, lifts both hands, and carefully examines her fingertips. After a brief pause, her expression changes from shock to excitement as she realizes how shiny her nails look.
-
-Scene 6 (21–26 seconds): Happy Ending
-Cut to a warm medium shot of the toddler sitting comfortably on a pink sofa, watching a colorful cartoon on the television. She happily raises her hands and admires her sparkling purple nails while smiling with pure childlike joy. The television casts a soft pink and blue glow across her face. Finish with a charming final shot of her smiling and showing off her glittery nails.
-
-Visual Style: Premium 3D animated family-friendly comedy, adorable toddler proportions, oversized expressive blue eyes, realistic skin shading, finely detailed blonde hair, glossy purple glitter nail polish, pastel pink interiors, cinematic depth of field, soft golden sunlight, smooth character animation, natural hand movements, detailed close-ups, consistent character design, and polished professional rendering.
-
-Camera Direction: Alternate between extreme close-ups, macro nail-polish shots, facial close-ups, and medium-wide living-room shots. Use gentle camera push-ins, smooth cuts, and expressive reaction shots. Maintain clear visual continuity between every scene.
-
-Audio: Soft, playful background music with subtle nail-polish brush sounds, gentle tapping on the remote buttons, and cute comedic sound effects during the surprised reaction. No dialogue or subtitles.
-
-Important Requirements: Maintain the same toddler's face, hairstyle, clothing, proportions, and environment throughout the entire video. Preserve the purple glitter nails after they are painted. Keep the animation smooth, visually coherent, adorable, and humorous. Vertical 9:16 composition, high detail, clean rendering, no flickering, no distorted fingers, no extra limbs, no unwanted text, and no watermarks.
 ```
 
 </details>

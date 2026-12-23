@@ -1,6 +1,37 @@
 # 动作、追逐与运动
 
-[返回目录](../../README_zh.md) · 全部 258 条 · [1](video-action.md) · [2](video-action-2.md) · **3** · [4](video-action-4.md)
+[返回目录](../../README_zh.md) · 全部 261 条 · [1](video-action.md) · [2](video-action-2.md) · **3** · [4](video-action-4.md)
+
+<a id="seedance-korean-subway-door-glass-punch-comedy"></a>
+### 韩国地铁女生砸碎车门玻璃
+
+<a href="https://x.com/AIwithkhan/status/2097168171367338428"><img src="../../previews/seedance-korean-subway-door-glass-punch-comedy.jpg" width="360"></a>
+
+提示词先声明上传图片是精确参考来锁定脸、发型和服装,再用一串简短的剧情节拍从没赶上地铁推进到全车厢大笑。DV质感、只有地铁环境音不放音乐,再加上覆盖人物漂移、玻璃复原和血腥的长负面清单,让物理效果和角色保持稳定。
+
+Seedance 2.5 · 参考生视频 · 出处: [@AIwithkhan on X](https://x.com/AIwithkhan/status/2097168171367338428) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`subway`](tags.md#tag-subway) [`action-comedy`](tags.md#tag-action-comedy) [`korean`](tags.md#tag-korean) [`dv-look`](tags.md#tag-dv-look) [`character-consistency`](tags.md#tag-character-consistency)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic Korean subway action-comedy scene using the uploaded images as exact visual references; keep characters, faces, hair, outfits and environment consistent.
+Young Korean woman, early 20s, long straight black hair, green cropped long-sleeve top, loose blue jeans, silver jewelry; confident and expressive.
+Young Korean man, short black hair, gray button-up shirt, dark trousers and white sneakers; playful, then shocked and embarrassed.
+She rushes down the subway stairs toward a waiting train, but the doors close just as she reaches them.
+The man inside sees her through the glass and laughs at her; she stares at him angrily and says, “Are you seriously laughing?”
+He laughs again, so she suddenly punches the glass beside the door, cracking and breaking the safety glass realistically with no injury or gore.
+She reaches through the broken opening, grabs his shirt and pulls him safely out onto the platform; he lands awkwardly on the floor in shock.
+She calmly climbs through the same broken opening into the train, straightens her clothes and walks inside as stunned passengers watch.
+The man remains sitting outside, looking confused and humiliated while passengers stare at him through the windows.
+One passenger starts laughing, then everyone bursts into laughter while the man looks around helplessly.
+She looks at him through the window, gives a tiny satisfied smile, then casually turns away.
+Ultra-realistic Korean subway lighting, gritty DV-inspired look, natural motion blur, realistic physics, handheld imperfections, authentic reactions and ambient subway audio; no music.
+No gore, blood, serious injuries, identity drift, outfit changes, duplicated people, teleportation, regenerating glass, distorted hands, CGI look, subtitles, captions, text, logos or watermark.
+```
+
+</details>
 
 <a id="seedance-korean-subway-glass-punch-revenge-comedy"></a>
 ### 韩国地铁门玻璃一拳复仇喜剧
@@ -1852,6 +1883,89 @@ Quality: 4K cinematic realism
 
 </details>
 
+<a id="seedance-paris-dart-chase"></a>
+### 巴黎街头飞镖一路击破气球与车窗
+
+<a href="https://x.com/ElsaSofia__AI/status/2124683934642618484"><img src="../../previews/seedance-paris-dart-chase.jpg" width="360"></a>
+
+飞镖锁定在街道中线，镜头始终位于其尾部后方45厘米，因此每次命中都贴近镜头。提示词按时间段设定视场角，并用逐秒动作清单安排每次经过，使30秒的追逐保持连贯的一镜到底。
+
+Seedance 2.5 · 参考生视频 · 出处: [@ElsaSofia__AI on X](https://x.com/ElsaSofia__AI/status/2124683934642618484) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`paris`](tags.md#tag-paris) [`chase`](tags.md#tag-chase) [`camera-tracking`](tags.md#tag-camera-tracking) [`one-take`](tags.md#tag-one-take)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Scene context: One continuous 30-second chase shot on a straight Paris pedestrian street at blue dusk in spring. The man from @Image1 and @Image2 throws a small silver dart. The dart flies in one dead-straight line down the center of the street at a constant height of 1.15 meters, with no curves and no turns. The camera flies 45 cm (1.5 feet) behind the dart’s tail, at the same speed, so the dart is always large in the frame and every hit lands right in front of the lens. Everything the dart hits sits on its straight line: a girl’s balloon, a bus that crosses the street, a fire ring, a taxi that crosses the street, hanging paper flowers, a pink balloon, a balloon cluster and a wooden target. The dart passes near people, never through them, and every person it passes reacts with shock. The camera follows through every opening the dart makes. Everyone in frame is a Parisian, in Paris.
+
+Location map: Foreground: wet blue-grey cobbles with scattered pink-white blossom petals. Midground: cream limestone Haussmann facades with wrought-iron balconies, café terraces with rattan chairs, bottle-green and burgundy awnings, red tabac lozenge signs, brass globe pendant lamps. Background: an arch of flowering cherry trees under a pale silver overcast sky. The street is straight, 8 meters wide and about 200 meters long. The dart’s flight line runs along the center axis of the street. Light comes from the overcast sky and from warm amber café lamps at the sides.
+
+First frame and blocking: A stable shot from behind and just over the left shoulder of the man from @Image1 and @Image2. The back of his head, with short black coily hair and the shaved line design from @Image2, and the hood of his royal blue windbreaker fill the left third of the frame. His right hand is raised beside his head with a small silver dart between two fingers, tip pointing straight down the street. Ahead on the right, a man in a navy peacoat walks away from camera. Far down the street, Parisians in trench coats and striped knits are already moving. A small girl holding a pink balloon to her mouth is visible far ahead. Everyone moves from frame one.
+
+Format mode: One continuous shot, the camera does not cut on its own. Seamless passes only at the stated seconds. Real-time speed throughout.
+
+Optics: Rectilinear lens. FOV per segment, no drift mid-segment: 0.0 to 0.9s at 47°, 0.9s to 30.0s at 63°. The dart stays in sharp focus, and the background focus shifts to the next target as the dart nears it. Natural motion blur.
+
+Camera: After release at 0.9s, the camera swings forward past the man’s hand and settles 45 cm (1.5 feet) behind the dart’s tail and 10 cm above its line, matching its speed within 5%. The dart is a small silver dart about 12 cm long with a star-shaped cross at the tail. It sits in the lower center of the frame, pointing away from the lens, and fills about one-fifth of the frame width. The camera moves in a dead-straight line with the dart, with only a 1 cm handheld tremor and no banking or sideways drift. It flies through the same gaps the dart opens: the broken windows, the fire ring, the taxi cabin. Everything ahead of the dart stays in clear view above it. Sensor character: wide tonal latitude, soft highlight roll-off on the pale sky, lifted shadows.
+
+Action:
+
+0.0-0.9s: the man from @Image1 and @Image2 winds his right arm back 40 cm, then snaps his wrist forward. The dart leaves his fingers at 0.9s. The camera pushes past his hand and locks in 45 cm behind the dart.
+
+0.9-3.0s: the dart accelerates from 0 to 70 km/h, then eases to 25 km/h by 3.0s, flying straight. People on both sides smear into horizontal blur as the dart passes 1 meter from them: a woman in a camel trench, a man in a Breton top, a cyclist, a waiter, an older man in a beret. They jerk their heads toward the sound. Red tabac signs streak at the edges.
+
+3.0-4.7s: ahead stands a Parisian girl of eight in a mustard rain jacket, with her mouth at 1.1 meters. She is blowing up a normal medium pink party balloon about 25 cm across, the neck of the balloon between her lips, her fingers pinching it. Her head is tilted so the balloon bulges to the camera’s right, centered on the dart’s line, and her face sits 25 cm to the left of the line. The dart flies straight into the right side of the balloon and pops it at 4.7s.
+
+4.7-7.0s: the balloon is gone, torn to shreds that snap outward. A ragged strip of pink rubber about 6 cm long, the neck of the balloon, stays pinched between her lips and her fingers, its torn edge fluttering. The dart passes 25 cm to the right of her cheek, not touching her. The camera follows and sees her eyes widen to full circles above the torn strip. Blossom petals swirl in the wake. Two women walking nearby spin around, startled.
+
+7.0-9.7s: a white-and-green Paris city bus crosses the street ahead at 15 km/h, left to right, side-on to the dart, so that one window sits exactly on the dart’s line at 9.7s. The dart keeps flying straight at 25 km/h. Behind the glass sit a young woman in a cream knit and a man in a white shirt, seated side by side facing the aisle.
+
+9.7-10.3s: a star-shaped crack opens in the near-side window, spreads to a web, and the window bursts inward as the dart punches through. The camera flies into the cloud of glass fragments a split second later.
+
+10.3-11.0s: the dart flies straight across the width of the bus, from the near side to the far side, passing 30 cm in front of the young woman’s face. She flinches, presses both hands over her face and squeezes her eyes shut. The man in white leans away. Passengers turn and stare. The camera follows right behind it.
+
+11.0-11.5s: the dart punches through the far-side window, which bursts outward in a spray of glass onto the street. The camera follows through the second opening. The dart is still on the same straight line down the street.
+
+11.5-15.0s: a street performer in a black waistcoat and red headband stands 20 meters ahead, swinging a fire hoop in widening arcs. The ring swings onto the dart’s line, and at 14.5s the dart passes straight through its center. The camera follows through a split second later. The performer stands 40 cm to one side and his eyes follow the dart. Pedestrians nearby step back.
+
+15.0-17.0s: a black Paris taxi with a lit roof sign drives across the street ahead at 20 km/h, right to left, side-on to the dart. Its driver’s side faces the camera and both side windows are rolled down. The driver is a man in glasses and a pale blue shirt, hands on the wheel, and a window sits on the dart’s line.
+
+17.0-19.0s: the driver turns his head toward the dart. His eyes widen, his mouth drops open 2 cm and his eyebrows jump. The dart flies straight in through the near-side window, passes 30 cm from his face, crosses the cabin, and exits through the far-side window. The camera follows the same straight path through the cabin.
+
+19.0-21.0s: ahead stands a market stall with a red-and-white striped awning and hanging pastel paper flowers. A Parisienne in her sixties, in a pale blue wool coat and scarf, leans toward the dart with her right hand stretched out, fingers spread.
+
+21.0-23.0s: the dart flies straight past her fingertips with 20 cm of clearance and tears through a hanging strand of paper flowers. They burst across the frame and tumble past the camera. A large pink balloon floats ahead on the line and the dart pops it at 23.0s.
+
+23.0-26.8s: a cluster of ten balloons in orange, teal, red, blue, yellow, lilac and pink is tied to the stall post, with the orange balloon on the dart’s line. A stall woman in a navy floral dress stands at the left, looking on. The dart approaches at 12 km/h.
+
+26.8-27.2s: the dart pops the orange balloon, which bursts into curled rubber shreds that fly past the camera.
+
+27.2-29.6s: a narrow Paris side street, still on the same line. A wooden target board with black and white rings and a red bullseye stands on an easel 15 meters ahead, its center at 1.15 meters. A woman in a pink coat walks by on the right and turns her head. The dart accelerates to 30 km/h and the camera keeps pace behind it.
+
+29.6-30.0s: the dart sinks into the bullseye. The camera brakes hard and stops 45 cm behind it. The board shudders for 0.4 seconds, then settles with the dart quivering at center.
+
+Performance: Faces carry real skin texture, with visible pores, living eyes and catch-lights from the sky. Every person the dart passes reacts in order: eyes widen first, then mouth, then shoulders pull back. The girl’s eyes go from half to full over 6 frames above the torn balloon strip in her lips. The woman in the bus flinches with her shoulders first, then covers her face.
+
+Physics: Blossom petals drift down at 2 km/h and swirl in the dart’s wake. Balloon rubber stretches taut, then snaps back in curled shreds. Glass fragments fly in the dart’s direction and catch the light. The fire ring pushes hot air outward and bends the background by 2%. Paper flowers tumble with air drag. The wooden board shudders on impact.
+
+Lighting: Soft overcast key from above at 6000K, giving flat, wrapping light on faces. Warm 2800K amber from café pendant lamps and shop windows creates pools of light along both sides of the street. The fire ring adds a hard warm orange glow to nearby faces, walls and the dart’s metal for about 1.5 seconds. Haze visible at 60 meters depth.
+
+Color grade: Muted and desaturated base, about 20% saturation, with cool blue-grey cobbles and a silver-white sky. Shadows are cool slate with lifted blacks near 5%. Highlights are soft and slightly pink where blossoms catch the sky. Saturated accents punch out against the grey: red tabac lozenges, bottle-green awnings, the pink balloons, the red-and-white market awning, the balloon cluster. The fire is the warmest point in the piece. Fine natural film grain across the frame.
+
+Wardrobe: Camel and navy trench coats, striped Breton knits, silk scarves, leather totes, one beret. Fabrics are matte and slightly damp from dusk air.
+
+Audio: Natural sound only, no music. A fabric flick and a rising whoosh at launch. Distant café murmur in French. A sharp rubber snap at the first balloon. Bus engine and air brakes. Glass cracking, then a bright shatter, then a second shatter at the far window. Passengers gasp. A deep fire roar that swells then drops. Taxi engine and a short “Oh là là” from the driver. Paper rustle, a dull balloon pop, another balloon pop, then a clean wood thunk at 29.6s.
+
+Style: Photoreal cinematic commercial film look, shallow depth of field, fine grain, natural motion blur, true-to-life skin, fabric and stone texture.
+
+Output settings: 16:9, 24 fps, 30 seconds, one take, real-time speed throughout.
+
+Positive locks: The dart flies in one dead-straight line along the street’s center axis at a constant 1.15 meters height, from 0.9s to 30.0s. The camera stays 45 cm (1.5 feet) behind the dart’s tail the whole time, and the dart stays in the lower center of the frame at about one-fifth of the frame width. The bus and the taxi cross the street side-on, and the dart passes straight through each from the near side to the far side. The dart passes beside every person with 20 to 40 cm of clearance, and every person stays unharmed and visibly shocked. The girl’s balloon is a medium 25 cm party balloon, and its torn neck stays in her mouth after the pop. Everyone is Parisian and the street is Parisian from first frame to last. The thrower matches @Image1 and @Image2 exactly: face, hair, beard, royal blue windbreaker and dark grey trousers. The girl’s mustard jacket, the taxi’s black body and the bus’s white-and-green livery stay identical throughout. No cuts. One continuous take.
+```
+
+</details>
+
 <a id="seedance-pencil-samurai-sketchbook-duel"></a>
 ### 蓝红彩铅武士在速写本上决斗
 
@@ -3652,6 +3766,159 @@ Scene 7: Medium shot of the girl standing confidently with glowing green eyes, m
 
 </details>
 
+<a id="seedance-schoolgirl-fighter-electric-combat"></a>
+### 体育馆里，女生面对穿校服的男生
+
+<a href="https://x.com/ElsaSofia__AI/status/2121552645588725802"><img src="../../previews/seedance-schoolgirl-fighter-electric-combat.jpg" width="360"></a>
+
+带时间码的分镜列表锁定人物、服装和体育馆布局，让每个镜头的外套、发型和场地保持一致。严格的负面提示限制身份漂移、武器和血腥画面，特效只限于出拳瞬间。
+
+Seedance 2.5 · 文生视频 · 出处: [@ElsaSofia__AI on X](https://x.com/ElsaSofia__AI/status/2121552645588725802) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`martial-arts`](tags.md#tag-martial-arts) [`live-action`](tags.md#tag-live-action) [`shot-list`](tags.md#tag-shot-list)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+THE SCHOOLGIRL FIGHTER — ELECTRIC COMBAT
+
+Duration: 25 seconds
+Aspect Ratio: 16:9
+
+Style: Photorealistic Korean live-action action scene, cinematic martial arts, supernatural energy effects.
+
+CHARACTER CONSISTENCY
+
+Main Female Character: A young East Asian woman with long, loose, straight black hair. She wears a white zip-up athletic jacket with dark stripes running down the sleeves, navy blue track pants, and white athletic sneakers. Her expression is serious, focused, and fearless. Preserve her exact face, hairstyle, outfit, and body proportions in every shot.
+
+Male Opponents: Several young East Asian schoolboys with short black hair, wearing dark navy school sweaters or blazers, white shirts, dark ties, and dark trousers. Keep their school uniforms consistent throughout.
+
+LOCATION AND ENVIRONMENT
+
+A large indoor school sports hall or gymnasium with a polished wooden floor, tall windows along one side, and long wall-mounted storage shelves filled with neatly stacked red and dark-colored sports mats or equipment.
+
+Several loose white papers and small objects are scattered across the floor during the fight. Maintain the same gym layout, shelves, windows, lighting, and floor throughout.
+
+SHOT 1 — 0–2 SECONDS: THE GIRL STANDS ALONE
+
+Begin with a medium-wide frontal shot of the young woman standing in front of the long gym storage shelves.
+
+She wears a white athletic jacket and navy track pants. Her arms are slightly extended and her posture is firm. She looks forward with a serious expression.
+
+The gym shelves and stacked sports equipment are clearly visible behind her.
+
+SHOT 2 — 2–4 SECONDS: THE BOYS APPROACH
+
+Cut to a wider angle. Several schoolboys wearing dark uniforms approach the girl from the opposite side of the gym.
+
+One boy in the foreground moves closer to confront her while the others remain behind him. The girl turns toward the approaching opponents and prepares to defend herself.
+
+Use a handheld-style cinematic camera movement to establish the tension.
+
+SHOT 3 — 4–6 SECONDS: THE FIRST ATTACK
+
+The nearest boy steps forward and throws a punch toward the girl.
+
+She quickly raises her arm and blocks or counters his attack. Her long black hair swings with the sudden movement.
+
+The camera moves closer to capture the physical contact and the first exchange of blows.
+
+SHOT 4 — 6–9 SECONDS: THE ELECTRIC PUNCH
+
+The girl launches a powerful forward punch toward one of the schoolboys.
+
+As her fist connects, intense blue-white electrical energy flashes around her forearm and fist. Bright sparks and glowing energy surround the point of impact.
+
+The male opponent recoils backward from the force of the punch.
+
+Use a dynamic close-up of the glowing fist followed by a wider shot showing the boy being thrown backward.
+
+SHOT 5 — 9–12 SECONDS: THE BOYS FALL
+
+The girl continues fighting as the other schoolboys move toward her.
+
+She performs a fast defensive movement and strikes another opponent. One boy falls toward the wooden floor while another loses his balance nearby.
+
+Show the opponents falling naturally with realistic body movement. The girl remains standing and maintains her fighting stance.
+
+SHOT 6 — 12–15 SECONDS: THE SPINNING COUNTERATTACK
+
+A schoolboy moves toward the girl from the front.
+
+She ducks and turns her body rapidly, using the momentum to launch a spinning martial-arts counterattack.
+
+Her long black hair and white jacket move naturally with the rotation. One opponent is knocked off balance while another remains behind her.
+
+Use a low-angle action camera and realistic motion blur.
+
+SHOT 7 — 15–19 SECONDS: THE POWERFUL HIGH KICK
+
+The girl raises her leg and delivers a powerful high side kick toward another schoolboy.
+
+Her white sneaker comes prominently into the foreground as the camera captures the kick from a dramatic low angle.
+
+The opponent is forced backward and loses his balance. The polished wooden floor, scattered papers, gym shelves, and other fallen boys remain visible.
+
+Use a brief slow-motion moment at the peak of the kick, then return to normal speed.
+
+SHOT 8 — 19–22 SECONDS: THE FINAL COUNTER
+
+Cut to a medium action shot of the girl extending another powerful kick toward a remaining opponent.
+
+The boy braces himself and moves backward under the impact. The other opponents are down or recovering in the background.
+
+A light cloud of dust and disturbed air moves across the gym floor. Keep the fight grounded in the same indoor location.
+
+SHOT 9 — 22–25 SECONDS: THE FINAL HERO CLOSE-UP
+
+The fight stops.
+
+The girl stands alone in the center of the gym, facing the camera. Her long black hair falls naturally around her shoulders. Her white athletic jacket and navy track pants remain unchanged.
+
+A soft haze of dust is visible behind her, with the gym shelves and windows blurred in the background.
+
+She slowly raises her face and looks directly into the camera with a calm, confident, intense expression.
+
+End on a cinematic close-up of her face.
+
+CAMERA AND CINEMATOGRAPHY
+
+Photorealistic live-action martial-arts cinematography.
+
+Use:
+
+- Medium-wide opening shot of the girl.
+- Wide shot introducing the schoolboy opponents.
+- Close-up of the first defensive exchange.
+- Dramatic close-up of the blue-white electric punch.
+- Dynamic wide shots of opponents falling.
+- Low-angle spinning martial-arts action.
+- Extreme foreground perspective during the high kick.
+- Final stable cinematic close-up of the girl.
+
+Use realistic body mechanics, believable martial-arts movement, natural hair physics, accurate foot contact, and controlled cinematic motion blur.
+
+SPECIAL EFFECTS
+
+Blue-white electrical energy appears briefly around the girl's fist during the powerful punch. Use bright but realistic sparks, a short energy flash, and subtle glowing particles.
+
+Do not cover the characters' faces with effects. Keep the electrical energy limited to the punch rather than turning the entire gym into a fantasy environment.
+
+AUDIO DESIGN
+
+Indoor gym ambience, footsteps on the wooden floor, clothing movement, punch and kick impact sounds, brief electrical crackling during the energy punch, bodies hitting the floor, and subtle room echo.
+
+No dialogue, no narration, no subtitles, no background song required.
+
+STRICT NEGATIVE PROMPT
+
+No character identity changes, no hairstyle changes, no outfit changes, no extra female characters, no duplicated opponents, no weapons, no guns, no blood, no gore, no graphic injuries, no changing gym location, no outdoor scenes, no school classroom, no superhero costume, no excessive lightning, no cartoon style, no anime style, no distorted hands, no extra fingers, no extra limbs, no floating bodies, no random text, no watermark.
+
+FINAL OUTPUT: Create a coherent 25-second photorealistic Korean school-fight action sequence. Follow the exact progression: a young woman in a white athletic jacket stands in a gym, several uniformed schoolboys approach her, the first confrontation begins, she delivers a blue-white energy punch, multiple boys are knocked off balance, she performs fast martial-arts counters and a dramatic high kick, then stands alone and looks directly into the camera for the final hero shot.
+```
+
+</details>
+
 <a id="seedance-schoolgirl-library-bully-transformation"></a>
 ### 女生在图书馆看书时被同学戏弄
 
@@ -4369,235 +4636,6 @@ Seedance 2.5 · 参考生视频 · 出处: [@Xaroon_x on X](https://x.com/Xaroon
 00:14.0–00:15.0 F20: Final wide shot; hero faces colossal face.
 
 PRIORITY: Image 1 controls the complete video sequence and choreography. Image 2 controls ONLY male identity. Maintain exact identity, costume, weapon, environment, scale, lighting and geography. No female, extra heroes, modern objects, cartoon style, text, subtitles or watermark.
-```
-
-</details>
-
-<a id="seedance-spy-factory-fight-15-seconds"></a>
-### 特工在着火工厂里十五秒打斗
-
-<a href="https://x.com/Xaroon_x/status/2092873962640519385"><img src="../../previews/seedance-spy-factory-fight-15-seconds.jpg" width="360"></a>
-
-开头先用参考图锁定人物身份，再按0到4、4到7、7到10、10到13、13到15秒分段，每段只写一个动作和一种运镜。镜头、光线、物理和负面提示各自成段，让手持写实感保持稳定。
-
-Seedance 2.5 · 参考生视频 · 出处: [@Xaroon_x on X](https://x.com/Xaroon_x/status/2092873962640519385) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`action`](tags.md#tag-action) [`spy`](tags.md#tag-spy) [`fight-choreography`](tags.md#tag-fight-choreography) [`handheld`](tags.md#tag-handheld) [`vertical`](tags.md#tag-vertical)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-REFERENCE / IDENTITY LOCK
-Use Reference Image 1 as the exact identity lock for the adult male spy. Preserve identical face, facial proportions, black hairstyle, skin tone, physique, outfit and accessories throughout. No identity or wardrobe changes.
-
-15-SECOND CINEMATIC ACTION — 24FPS, REAL-TIME
-Photorealistic Hollywood spy-action, ARRI Alexa Mini, 27mm spherical lens, 4K, 24fps, realistic physics, sharp cinematic film grain, aggressive handheld camera, dynamic tracking, whip-pans, low-angle combat shots and realistic motion blur. 9:16 vertical.
-
-ENVIRONMENT
-Continue inside the same oil-soaked industrial factory. Thick smoke, flickering cyan-white fluorescent lights, sparks, steam bursts, broken glass, damaged machinery, oil-covered concrete, fallen enemies, barrels, conveyor belts, steel columns, overhead crane and elevated platforms. Maintain perfect continuity.
-
-0–4 SEC: Immediately after the final gunshot, two armed reinforcements burst through a steel security door while another enemy rappels from an overhead crane. The spy instantly sprints forward, steps onto a fallen crate and launches into a flying side kick, crushing Enemy 6 into the steel door. He seamlessly follows with a spinning tornado kick, knocking Enemy 7 from the rappel line into stacked barrels.
-
-4–7 SEC: Enemy 8 opens automatic fire. The spy rolls underneath the gunfire, draws a combat knife with his left hand, slashes the weapon arm and disarms him. He traps the wrist, pivots with precise Kung Fu footwork, throws Enemy 8 over his shoulder and finishes with a powerful downward axe kick.
-
-7–10 SEC: Warning alarms activate as a heavily armored operative with a ballistic shield charges. The spy sprints toward him, rebounds from a steel column, performs a short wall-run and launches an aerial bicycle kick, knocking the shield upward. He lands behind the operative, executes a rapid arm lock, elbows, knees and spinning back kick, sending him through a steel railing onto the lower floor.
-
-10–13 SEC: Enemies on elevated platforms open fire. The spy dives behind a moving conveyor, slides underneath it and fires four rapid tactical shots through narrow openings, eliminating two attackers. He emerges, grabs a hanging industrial chain, swings across a machinery gap and launches a flying double-foot kick into the final attacker, smashing him through reinforced safety glass.
-
-13–15 SEC: The spy lands in a controlled three-point stance. Red emergency lights replace the fluorescent lighting. A massive fuel pipeline ruptures behind him, creating a realistic towering wall of fire. Without looking back, he calmly turns toward a dark industrial corridor. Brief cinematic push-in, then hard cut to black at 15 seconds.
-
-CAMERA / LIGHTING: Aggressive handheld shaky-cam, fast dolly tracking, rapid whip-pans, dynamic low angles, close over-the-shoulder shots, realistic camera inertia. Cyan-white industrial lighting transitions into flashing red emergency lights and realistic orange fire illumination. Dense smoke, sparks, steam, muzzle flashes and realistic debris.
-
-PHYSICS: Grounded Kung Fu choreography, realistic human weight, momentum, impacts and ragdoll behavior. No wire-fu or superhero movement. Weapons and bodies remain physically consistent.
-
-NEGATIVE PROMPT: No slow motion, time-lapse, bullet-time, dreamy effects, superhero movement, unrealistic physics, exaggerated wire-fu, impossible parkour, poor anatomy, distorted face, identity changes, wardrobe changes, CGI artifacts, jitter, ghosting, duplicated limbs, weapon clipping, teleportation, unrealistic explosions, fake glass destruction, continuity errors or video-game movement.
-
-FINAL: 15 seconds, 9:16, 24fps, 4K, photorealistic Hollywood action, cinematic realism, sharp film grain.
-```
-
-</details>
-
-<a id="seedance-station-snatch-gameplay-hud"></a>
-### 游戏风格：女主角走向乡村车站上的通勤者
-
-<a href="https://x.com/AIwithkhan/status/2099464101525393596"><img src="../../previews/seedance-station-snatch-gameplay-hud.jpg" width="360"></a>
-
-提示词用参考图锁定角色，并重复发型、裙子和白鞋等细节，让她在整段追逐中保持一致。带编号的 HUD 事件文字，加上第三人称游戏镜头、运动模糊和镜头晃动，共同营造游戏画面感。
-
-Seedance 2.5 · 参考生视频 · 出处: [@AIwithkhan on X](https://x.com/AIwithkhan/status/2099464101525393596) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`gameplay`](tags.md#tag-gameplay) [`game-hud`](tags.md#tag-game-hud) [`character-consistency`](tags.md#tag-character-consistency) [`japanese-countryside`](tags.md#tag-japanese-countryside)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second ultra-realistic AAA third-person open-world gameplay video set in a beautiful rural Japanese town. Use the attached image only as the reference for the young Korean female character; keep her face, long straight black hair, long flowing skirt, white sneakers, and appearance consistent.
-
-She walks toward a rural train station, notices a commuter's suitcase, and a “△ TAKE” prompt appears. She grabs it, triggering “SUITCASE STOLEN” → “+30 POINTS” → “ALARM RAISED” → “WANTED ★” → “OBJECTIVE: ESCAPE.” She runs away, drops the heavy suitcase (“ITEM DROPPED”), then enters a convenience store and steals a packaged snack: “SNACK STOLEN” → “+20 POINTS” → “ALARM RAISED.”
-
-She escapes the store, knocks over empty delivery cartons (“CHAOS +20”), narrowly avoids a delivery truck (“NEAR MISS +15”), and continues through the village while the commuter chases her. She reaches a pedestrian bridge over a river as the detection meter changes “DETECTION 68%” → “DETECTION 32%” → “DETECTION 0%.” The wanted level clears: “WANTED LEVEL CLEARED” → “+100 ESCAPE BONUS.”
-
-She sits by the river, eats the snack, and calmly looks toward the mountains. Finish with “MISSION COMPLETE”, “STATION SNATCH”, “TOTAL SCORE: 185”, “CHAOS BONUS +50.”
-
-Use an authentic third-person gameplay camera, realistic physics, NPC reactions, natural motion blur, subtle camera shake, detailed Japanese countryside, realistic lighting and AAA game-engine graphics.
-
-HUD must be minimal and event-based. English text only, exact spelling, no gibberish.
-
-Negative: anime, cartoon, animation, illustration, mobile-game graphics, CGI look, cinematic movie shots, excessive violence, gore, distorted anatomy, duplicated characters, changing face/outfit, random text, subtitles, watermark, excessive HUD.
-```
-
-</details>
-
-<a id="seedance-stealth-office-escape-game-hud"></a>
-### 女子在带游戏HUD的办公室里潜行逃脱
-
-<a href="https://x.com/AIwithJessica/status/2104392249400594823"><img src="../../previews/seedance-stealth-office-escape-game-hud.jpg" width="360"></a>
-
-按时间段（0到7s、7到13s等）写成分镜，并把HUD固定在屏幕的固定位置，使界面保持稳定。明确要求监控摄像头实际转动，而不是只靠界面文字表现反转，让反转在画面中真实可见。
-
-Seedance 2.5 · 文生视频 · 出处: [@AIwithJessica on X](https://x.com/AIwithJessica/status/2104392249400594823) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`stealth`](tags.md#tag-stealth) [`game-hud`](tags.md#tag-game-hud) [`tracking-shot`](tags.md#tag-tracking-shot) [`office`](tags.md#tag-office)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-SETTING & CAMERA
-One continuous modern American office: entrance → security desk → badge gate → glass corridor → open office → whiteboard aisle → Jessica’s desk. Morning light, hard floors, realistic office furniture. A white PTZ security camera is already mounted above/right of her desk and must remain there throughout.
-
-0–25.5s: continuous third-person tracking, usually 1.5m behind Jessica’s right shoulder. Realistic follow-lag, whip-pans to threats, no hidden cuts or teleportation.
-25.5s: hard cut to fixed frontal medium close-up showing Jessica, her desk, and the PTZ camera.
-
-HUD: Minimap bottom-left; STAMINA/COMPOSURE top-left; DETECTION top-center; SPRINT/CROUCH/INTERACT/SLIDE bottom-right. Opening: “LATE — 12 MIN” / “OBJECTIVE: REACH YOUR DESK UNDETECTED.”
-
-0–7s — SECURITY GUARD
-
-Jessica sprints through the entrance with her bag. The guard notices her. She hides behind a large planter instead of confronting him, dropping low as he approaches with his radio. Detection rises 58% → 91%. When he looks away, she quietly slips out, badges through the gate, and continues. The guard notices the closing gate but does not chase. Detection falls to 34%.
-
-7–13s — HR CART
-
-HR pushes a tall cart loaded with folders toward Jessica. She accidentally brushes the glass, then quickly crouches behind the cart and moves with it, staying hidden as HR checks both sides. She circles behind the cart when HR looks away, then breaks cover and runs once the corridor is clear. HR never clearly sees her. Detection peaks at 96%, then drops to 40%.
-
-13–18s — DEPARTMENT HEAD DISCOVERY
-
-The department head appears at a T-junction and notices Jessica's reflection through the glass. He turns toward her. A large solid-red “!” flashes exactly twice above him. Only afterward, DETECTION turns red: “ALERT.” He calls, “Hey! Hold on!” Jessica turns and says, “Oh, crap!” He follows her route.
-
-18–23.5s — WHITEBOARD ESCAPE
-
-Jessica races through the open-office aisle, grabs a wheeled whiteboard, and pulls it diagonally across his path. He brakes before hitting it and immediately circles around. Jessica squeezes through the remaining gap between the whiteboard and desk using a low side-slide, keeping her bag tight to her body, then immediately gets up and runs. He remains behind her.
-
-23.5–25.5s — FALSE SUCCESS
-
-Jessica reaches her desk, drops into the chair, puts the bag underneath, and starts typing while catching her breath. The department head searches the rear aisle but cannot see her. DETECTION falls to 0%. Green “MISSION COMPLETE” appears. Jessica smiles with relief.
-
-25.5–30s — CCTV TWIST
-
-At 26.2s, the pre-installed PTZ camera physically whirs, pans and tilts toward Jessica, then its red indicator illuminates. She slowly looks up toward it and freezes. Remove “MISSION COMPLETE.” Show “CCTV DETECTED”, followed by red “MISSION FAILED.” She mutters, “You've got to be kidding me.” Hold her defeated expression, the red-lit camera, and failure HUD until the end.
-
-PHYSICS & RESTRICTIONS
-Real footsteps, shoe friction, breathing, bag movement, glass reflections, radio, badge gate, cart/whiteboard/chair wheels, keyboard sounds, and PTZ motor. No teleportation, clipping, frictionless movement, clones, identity changes, distorted hands, plastic skin, impossible reflections, or furniture hitting people. Only the department head pursues Jessica. The guard and HR associate never chase her. The CCTV camera must physically turn; the HUD must not replace the physical camera action.
-```
-
-</details>
-
-<a id="seedance-subway-platform-martial-arts-fight"></a>
-### 地铁站台上女子击败袭击者
-
-<a href="https://x.com/Elvorya/status/2104450675656835476"><img src="../../previews/seedance-subway-platform-martial-arts-fight.jpg" width="360"></a>
-
-用箭头串联的分镜节拍，从中景、手持打斗、低角度收招一直到跟拍离场。单独的角色一致性和负面提示词段落，让两个人物的面孔与服装在多次切镜中保持稳定。
-
-Seedance 2.5 · 文生视频 · 出处: [@Elvorya on X](https://x.com/Elvorya/status/2104450675656835476) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`action`](tags.md#tag-action) [`martial-arts`](tags.md#tag-martial-arts) [`subway`](tags.md#tag-subway) [`multi-shot`](tags.md#tag-multi-shot) [`character-consistency`](tags.md#tag-character-consistency)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 10-second cinematic action sequence set inside a gritty modern subway station, featuring a determined young woman confronting a larger male attacker on a wet underground platform. Maintain the same character appearance, facial features, body proportions, hairstyle, clothing, and accessories throughout the entire sequence.
-
-Begin with a cinematic medium shot of the woman standing on the subway platform beside a stopped silver train, looking alert and focused as the male opponent approaches her from the side → transition into a sudden close-range confrontation as the man attempts to attack, while she quickly reacts and raises her arms defensively → cut into a dynamic action sequence as the woman delivers a powerful side kick toward the man's torso, with realistic body mechanics and believable impact → transition to fast handheld-style camera movement as both characters exchange rapid punches, blocks, dodges, and defensive movements across the platform → capture the woman's controlled fighting technique as she remains balanced and focused while the larger man struggles to keep up → cut to a dramatic low-angle shot as she delivers a final powerful strike, causing the man to lose his balance and fall heavily onto the wet platform → show him lying on the ground while the woman stands above him, breathing steadily and watching him cautiously → transition to a wider cinematic shot as she turns away and begins walking down the subway platform while the defeated man remains motionless in the foreground → final shot follows behind the woman as she walks away beside the stationary train, creating a stylish action-movie ending.
-
-Visual style: high-end cinematic action filmmaking, realistic human movement, gritty underground subway atmosphere, wet reflective floor, dramatic overhead fluorescent lighting, realistic train details, natural clothing movement, subtle motion blur, dynamic handheld camera, low-angle action shots, fast cinematic cuts, believable martial-arts choreography, realistic impact physics, strong facial expressions, shallow depth of field, atmospheric urban tension, polished color grading, intense but grounded action tone.
-
-Character consistency: preserve the woman's exact facial identity, hairstyle, body proportions, black outfit, and overall appearance throughout every shot. Preserve the man's appearance, clothing, hairstyle, and body proportions throughout the entire sequence. No character morphing or identity drift.
-
-Negative prompt: distorted faces, changing faces, character morphing, extra limbs, missing limbs, extra fingers, broken hands, unnatural anatomy, floating bodies, unrealistic physics, cartoon movement, exaggerated CGI, duplicated characters, clothing changes, hairstyle changes, inconsistent characters, warped train, flickering background, excessive motion blur, text, subtitles, logos, watermark.
-```
-
-</details>
-
-<a id="seedance-subway-woman-three-attackers-train"></a>
-### 女子独自站在夜间空荡的地铁站台
-
-<a href="https://x.com/nawalsehar/status/2101173902307467397"><img src="../../previews/seedance-subway-woman-three-attackers-train.jpg" width="360"></a>
-
-提示词按节奏分段，从平静铺垫到冲突升级再到列车进站收尾，每个阶段配一种镜头语言，如手持跟拍、全景交代站台地形、紧凑反应特写和低角度列车镜头。音频限定为现场声源，负面列表排除特效感和不合物理的动作，让打斗保持可信。
-
-Seedance 2.5 · 文生视频 · 出处: [@nawalsehar on X](https://x.com/nawalsehar/status/2101173902307467397) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`subway`](tags.md#tag-subway) [`thriller`](tags.md#tag-thriller) [`night`](tags.md#tag-night) [`fight-scene`](tags.md#tag-fight-scene)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second ultra-photorealistic live-action nighttime action-thriller inside an almost-empty underground train station. A woman finds herself surrounded by three unarmed attackers. She stays calm, evades their advances, redirects their momentum, and uses the station environment to create space without superhuman movement.
-
-As the confrontation intensifies, the approaching train transforms the atmosphere—rails begin vibrating, loose paper moves across the platform, wind builds through the tunnel, and headlights sweep across the station. Keep every movement physically believable with realistic biomechanics, friction, momentum, balance, collisions, and environmental interaction.
-
-Use cinematic handheld tracking, wide shots for clear fight geography, tight reaction shots, low-angle train footage, realistic fluorescent lighting, natural motion blur, autofocus, and subtle camera vibration. Diegetic audio only: footsteps, breathing, impacts, metal scraping, rail vibration, train horn, rushing air, braking, and doors opening.
-
-End with the train arriving as the woman catches her breath, turns away from the attackers, and walks toward the open doors.
-
-No CGI look, animation, superhero abilities, wire-fu, flying bodies, weapons, gore, impossible physics, distorted anatomy, duplicated characters, excessive camera shake, dangerous track behavior, subtitles, logos, or watermark.
-```
-
-</details>
-
-<a id="seedance-subway-zombie-shutter-escape"></a>
-### 韩国地铁大厅丧尸追逐与卷帘门逃生
-
-<a href="https://x.com/doctorwasif/status/2117239135169908817"><img src="../../previews/seedance-subway-zombie-shutter-escape.jpg" width="360"></a>
-
-用参考图锁定女主的五官和服装，并固定追逐方向，让她始终朝卷帘门奔跑、丧尸在身后。15 个带时间段的分镜加上统一的布景和光线描述，使 30 秒内的空间与画面保持连贯。
-
-Seedance 2.5 · 参考生视频 · 出处: [@doctorwasif on X](https://x.com/doctorwasif/status/2117239135169908817) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`zombie`](tags.md#tag-zombie) [`chase`](tags.md#tag-chase) [`korean-setting`](tags.md#tag-korean-setting) [`reference-character`](tags.md#tag-reference-character)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a **30-second ultra-photorealistic Korean zombie-survival thriller**, cinematic live-action, high-octane blockbuster style.
-
-**HEROINE:** Character A — preserve the reference image's exact face, hairstyle, outfit, and body proportions in every shot. Her emotions evolve from terror to desperation, fierce determination, relief, then dread.
-
-**SETTING:** Empty Korean subway concourse at night. Wet glossy tiles, ticket gates, concrete pillars, escalator, scattered luggage, flickering fluorescent lights, dead departure screens. At the far end: a heavy descending steel shutter marked **"SAFE ZONE"**, red warning light, and red wall-mounted control panel. Maintain identical layout and lighting throughout.
-
-**ACTION — 15 rapid cinematic beats:**
-1. (0–2s) Extreme close-up of terrified eyes; pull back as she sprints toward camera.
-2. (2–4s) Rear wide shot reveals dozens of pale, decaying commuter zombies exploding from the escalator in pursuit.
-3. (4–6s) Slow-motion leap over luggage cart; zombie hand narrowly misses her ankle.
-4. (6–8s) Zombie ambushes from behind pillar; she ducks and slams it sideways.
-5. (8–10s) Overhead shot as she vaults ticket gates; horde crashes over them.
-6. (10–12s) Red alarm flashes; SAFE ZONE shutter begins descending.
-7. (12–14s) Low rear tracking shot as she races toward the shrinking gap, horde closing behind.
-8. (14–16s) Slow-motion feet-first slide beneath shutter, steel edge inches above her face.
-9. (16–18s) Zombie grabs her sleeve through the gap; she tears free.
-10. (18–20s) Extreme close-up: trembling hand smashes red control panel.
-11. (20–22s) Dozens of zombie hands claw beneath the descending shutter; no gore.
-12. (22–24s) Shutter crashes shut with massive metallic impact; pounding shakes the walls.
-13. (24–26s) She collapses against the wall, breathless, illuminated by pulsing red light.
-14. (26–28s) Shutter buckles inward; a pale zombie face appears through a widening crack.
-15. (28–30s) She turns toward a dark corridor and discovers a motionless silhouette. Its head slowly turns toward her. Smash cut to black.
-
-**CINEMATOGRAPHY:** Dynamic handheld tracking, extreme close-ups, wide horde reveals, overhead gate shot, whip-pans, low-angle slow motion, realistic motion blur, practical zombie makeup, cold green-gray color grading with red accents. Strict spatial continuity: heroine always runs toward shutter, zombies always behind.
-
-**AUDIO:** Echoing footsteps, ragged breathing, zombie snarls, fluorescent buzz, luggage scraping, gate clatter, alarm, motor rumble, metallic slam, pounding steel, escalating horror drone. No narration.
-
-**NEGATIVE:** No location changes, outdoor scenes, rooftops, phones, weapons, vehicles, fire, superhero powers, fantasy effects, identity or outfit changes, duplicate heroine, extra limbs, cartoon/anime, excessive gore, blood spray, subtitles, random text, or watermark.
-
-**FINAL:** Seamless, coherent 30-second cinematic chase with consistent heroine, escalating zombie threat, dramatic shutter escape, and terrifying final silhouette reveal.
 ```
 
 </details>

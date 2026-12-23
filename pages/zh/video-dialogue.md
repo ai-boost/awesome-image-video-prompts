@@ -1,6 +1,6 @@
 # 对白与口播
 
-[返回目录](../../README_zh.md) · 全部 60 条
+[返回目录](../../README_zh.md) · 全部 61 条
 
 <a id="seedance-cafe-table-multi-angle-reshoot"></a>
 ### 咖啡馆桌边讲话重拍成十三个新机位
@@ -2530,6 +2530,43 @@ SEEDANCE 2.5｜水上人形墙挑战
 落水后人物必须先完全没入水中，再从同一落水位置附近浮出；禁止从水下瞬移到镜头前。
 水面、水花、泡沫、水滴和涟漪遵循真实流体运动；湿水状态持续到结尾。
 群众只作为虚化背景观众，不生成单独人物特写，不抢夺主角焦点。
+```
+
+</details>
+
+<a id="seedance-daisy-dragon-wobbly-tooth"></a>
+### 粉色巨龙在农场里用爪子按着下颌
+
+<a href="https://x.com/ElsaSofia__AI/status/2122145632093954129"><img src="../../previews/seedance-daisy-dragon-wobbly-tooth.jpg" width="360"></a>
+
+按时间分段，每段写明景别和运镜，镜头切换和推进就能对准节拍。重复两个角色的外貌并限定只有两人出场，让多个镜头里的造型保持一致，适合参考图生视频。
+
+Seedance 2.5 · 参考生视频 · 出处: [@ElsaSofia__AI on X](https://x.com/ElsaSofia__AI/status/2122145632093954129) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`dragon`](tags.md#tag-dragon) [`fantasy`](tags.md#tag-fantasy) [`dialogue`](tags.md#tag-dialogue) [`character-consistency`](tags.md#tag-character-consistency)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Ultra-realistic live-action fantasy film look, Hollywood quality, 4K, 35mm lens, shallow depth of field, warm golden afternoon sunlight, rich natural colors, detailed dragon scales, wet saliva sheen, hay straw, rope fibers, soft dust particles in the light. Medieval hillside farm yard: stone cottage with a smoking chimney, a wooden three-legged stool, a thick coiled rope, a big red apple in a wicker basket, a haystack, a hanging iron lantern, a wooden bucket of water, colorful bunting flags, rolling green hills.
+
+Match Daisy and the giant dragon exactly to the references; keep appearance, color, clothing and features consistent throughout. Daisy: young woman, dark hair in a bun, cream blouse with rolled sleeves, brown apron, long brown skirt. Dragon: pale pink-white scales, pink spines, golden eyes, tens of meters long, gentle, loyal, pet-like; always show its full body in wide or medium-wide shots. Only these two characters.
+
+Audio: natural English dialogue with accurate lip-sync. Daisy has a warm, expressive young female voice. The dragon never speaks, only huffs, whimpers, rumbles, gulps and purrs. Realistic sound effects: creaking rope, thud of landing in hay, crunching apple, wet lick sounds, bird chirps, wind in the bunting flags. Soft cinematic orchestral score that swells at big moments and goes quiet at gentle ones.
+
+0-4s (medium-wide, slow push-in): Dragon lies in the yard, one cheek puffed up, pawing at its jaw and whimpering softly. Daisy walks up with a wooden stool and a lantern, worried. Daisy: "Poor baby. Open wide, let me take a look." Dragon shakes its huge head and clamps its mouth shut, eyes wide with fear.
+
+4-9s (close-up, then low angle): Daisy holds up a red apple. Dragon sniffs it and opens its mouth just a crack. Daisy climbs on the stool and peeks in with the lantern: "I see it! A wobbly tooth." Dragon's huge tongue suddenly licks her face from chin to forehead, leaving her hair standing up. Daisy, deadpan, dripping: "Thank you. Very helpful."
+
+9-14s (wide, then side shot): Daisy ties the thick rope around the loose tooth and the other end around her own waist. Dragon panics, eyes crossing. Daisy counts: "One... two... THREE!" She pulls with all her might. The rope snaps and Daisy flies backward through the air, landing in the haystack. Straw sticks out of her hair. Daisy, from inside the hay: "Okay... that did NOT work."
+
+14-19s (close-up on the dragon, macro on the apple): Dragon watches, ashamed, ears drooping. Daisy climbs out of the hay, brushes herself off, and smiles gently. She offers the apple on her palm: "No more pulling. Just one big bite. Slowly." Dragon takes a careful, nervous bite.
+
+19-25s (extreme close-up, then wide): CRUNCH! The apple pops out the loose tooth. It flies in a slow arc and lands in Daisy's open hand. Dragon freezes, eyes crossed, feeling the gap with its tongue. Daisy holds up the tiny tooth: "Look! It's out! You were so brave!" Dragon stares at the tooth, eyes sparkling with pride.
+
+25-30s: Dragon takes a happy breath and whistles through the gap, a funny high note that sways the bunting flags. Daisy bursts out laughing and hugs its nose. Dragon purrs, tail wagging gently. Wide golden sunset shot, flags fluttering.
+
+Realistic rope, hay and saliva physics, micro-expressions, expressive acting, giant scale, warm humor. No slow motion, modern objects, subtitles, text or watermark.
 ```
 
 </details>

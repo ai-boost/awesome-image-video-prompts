@@ -1,0 +1,41 @@
+id: seedance-korean-classroom-backpack-blast
+title:
+  en: Korean classroom students study before a backpack blast
+  zh: 韩式教室里学生专心写字，书包爆闪前一刻
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- korean-drama
+- classroom
+- supernatural
+- multi-shot
+source:
+  name: '@Anaya2581 on X'
+  url: https://x.com/Anaya2581/status/2135384098806071413
+  credit: Anaya2581
+  captured: '2026-12-23'
+  posted: '2026-12-22'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Anaya2581/status/2135384098806071413
+notes:
+  en: The prompt describes a calm classroom in full before the trigger, so the model locks in the setting first, then gives the backpack blast, the tracking camera and the hallway cut as separate timed beats. A consistency block and a negative prompt keep the same students and uniforms across the cuts.
+  zh: 提示词先完整描述平静的教室画面，让模型先锁定场景，再分段给出书包爆闪、跟拍镜头和走廊转场。一致性说明和负面提示词能让几次切镜中的学生与校服保持不变。
+prompt: |
+  Create a highly realistic, cinematic Korean high-school classroom scene with a fun, unexpected supernatural twist.
+
+  The video opens with a beautiful, bright classroom during a normal school day. Students wearing elegant Korean school uniforms are quietly studying, writing in notebooks, chatting softly, and sitting at their desks. A young schoolgirl with long, flowing dark brown hair is sitting near the window, concentrating on her notebook. Natural sunlight streams through the large classroom windows, creating a soft cinematic atmosphere.
+
+  Suddenly, a school backpack begins vibrating mysteriously on the classroom floor. The students notice something strange and turn their heads toward it. Within seconds, the backpack suddenly bursts with a dramatic magical flash of orange light, glowing sparks, swirling smoke, and a powerful cinematic energy wave. The unexpected shock sends the schoolgirl dramatically flying backward above her desk in a stylized, gravity-defying action moment, while her hair and school uniform move naturally through the air. Nearby students react with exaggerated expressions of surprise, their notebooks and school supplies scattering across the classroom.
+
+  Cut to a dynamic slow-motion shot of the flying backpack surrounded by glowing orange energy and cinematic smoke. The camera follows the unexpected chaos with smooth tracking movements, realistic motion blur, and dramatic lighting.
+
+  The scene then transitions to a quiet school hallway. A teenage schoolboy wearing the same Korean school uniform suddenly slides into the frame and lands sitting on the polished hallway floor, looking completely confused and surprised. His scattered pencils, notebooks, and school supplies lie around him. He looks around as if wondering what just happened.
+
+  End with a memorable cinematic close-up of his shocked facial expression, followed by a brief humorous pause.
+
+  Visual Style: Ultra-photorealistic Korean school drama aesthetic, cinematic action-comedy, realistic human expressions, natural skin texture, detailed school uniforms, beautiful classroom lighting, realistic hair physics, smooth camera transitions, dynamic slow motion, atmospheric smoke, glowing magical effects, professional cinematography, 4K quality, 24 FPS.
+
+  Consistency: Maintain the same student appearances, hairstyles, uniforms, classroom environment, and visual identity throughout the entire video.
+
+  Negative Prompt: Cartoon style, anime, plastic skin, CGI-looking characters, distorted faces, extra fingers, unnatural body movements, flickering, duplicate students, inconsistent uniforms, blurry frames, poor physics, random scene changes, low-resolution visuals.

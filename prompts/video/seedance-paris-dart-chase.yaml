@@ -1,0 +1,89 @@
+id: seedance-paris-dart-chase
+title:
+  en: Paris street chase with a dart popping balloons
+  zh: 巴黎街头飞镖一路击破气球与车窗
+model: Seedance 2.5
+mode: reference-to-video
+category: action
+tags:
+- paris
+- chase
+- camera-tracking
+- one-take
+source:
+  name: '@ElsaSofia__AI on X'
+  url: https://x.com/ElsaSofia__AI/status/2124683934642618484
+  credit: ElsaSofia__AI
+  captured: '2026-12-23'
+  posted: '2026-11-23'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ElsaSofia__AI/status/2124683934642618484
+notes:
+  en: The dart is locked to a straight centre line with the camera 45 cm behind its tail, so every hit lands close to the lens. Field of view is set per time segment and a timed beat list drives each pass, which keeps the 30 second chase continuous in one take.
+  zh: 飞镖锁定在街道中线，镜头始终位于其尾部后方45厘米，因此每次命中都贴近镜头。提示词按时间段设定视场角，并用逐秒动作清单安排每次经过，使30秒的追逐保持连贯的一镜到底。
+prompt: |
+  Scene context: One continuous 30-second chase shot on a straight Paris pedestrian street at blue dusk in spring. The man from @Image1 and @Image2 throws a small silver dart. The dart flies in one dead-straight line down the center of the street at a constant height of 1.15 meters, with no curves and no turns. The camera flies 45 cm (1.5 feet) behind the dart’s tail, at the same speed, so the dart is always large in the frame and every hit lands right in front of the lens. Everything the dart hits sits on its straight line: a girl’s balloon, a bus that crosses the street, a fire ring, a taxi that crosses the street, hanging paper flowers, a pink balloon, a balloon cluster and a wooden target. The dart passes near people, never through them, and every person it passes reacts with shock. The camera follows through every opening the dart makes. Everyone in frame is a Parisian, in Paris.
+
+  Location map: Foreground: wet blue-grey cobbles with scattered pink-white blossom petals. Midground: cream limestone Haussmann facades with wrought-iron balconies, café terraces with rattan chairs, bottle-green and burgundy awnings, red tabac lozenge signs, brass globe pendant lamps. Background: an arch of flowering cherry trees under a pale silver overcast sky. The street is straight, 8 meters wide and about 200 meters long. The dart’s flight line runs along the center axis of the street. Light comes from the overcast sky and from warm amber café lamps at the sides.
+
+  First frame and blocking: A stable shot from behind and just over the left shoulder of the man from @Image1 and @Image2. The back of his head, with short black coily hair and the shaved line design from @Image2, and the hood of his royal blue windbreaker fill the left third of the frame. His right hand is raised beside his head with a small silver dart between two fingers, tip pointing straight down the street. Ahead on the right, a man in a navy peacoat walks away from camera. Far down the street, Parisians in trench coats and striped knits are already moving. A small girl holding a pink balloon to her mouth is visible far ahead. Everyone moves from frame one.
+
+  Format mode: One continuous shot, the camera does not cut on its own. Seamless passes only at the stated seconds. Real-time speed throughout.
+
+  Optics: Rectilinear lens. FOV per segment, no drift mid-segment: 0.0 to 0.9s at 47°, 0.9s to 30.0s at 63°. The dart stays in sharp focus, and the background focus shifts to the next target as the dart nears it. Natural motion blur.
+
+  Camera: After release at 0.9s, the camera swings forward past the man’s hand and settles 45 cm (1.5 feet) behind the dart’s tail and 10 cm above its line, matching its speed within 5%. The dart is a small silver dart about 12 cm long with a star-shaped cross at the tail. It sits in the lower center of the frame, pointing away from the lens, and fills about one-fifth of the frame width. The camera moves in a dead-straight line with the dart, with only a 1 cm handheld tremor and no banking or sideways drift. It flies through the same gaps the dart opens: the broken windows, the fire ring, the taxi cabin. Everything ahead of the dart stays in clear view above it. Sensor character: wide tonal latitude, soft highlight roll-off on the pale sky, lifted shadows.
+
+  Action:
+
+  0.0-0.9s: the man from @Image1 and @Image2 winds his right arm back 40 cm, then snaps his wrist forward. The dart leaves his fingers at 0.9s. The camera pushes past his hand and locks in 45 cm behind the dart.
+
+  0.9-3.0s: the dart accelerates from 0 to 70 km/h, then eases to 25 km/h by 3.0s, flying straight. People on both sides smear into horizontal blur as the dart passes 1 meter from them: a woman in a camel trench, a man in a Breton top, a cyclist, a waiter, an older man in a beret. They jerk their heads toward the sound. Red tabac signs streak at the edges.
+
+  3.0-4.7s: ahead stands a Parisian girl of eight in a mustard rain jacket, with her mouth at 1.1 meters. She is blowing up a normal medium pink party balloon about 25 cm across, the neck of the balloon between her lips, her fingers pinching it. Her head is tilted so the balloon bulges to the camera’s right, centered on the dart’s line, and her face sits 25 cm to the left of the line. The dart flies straight into the right side of the balloon and pops it at 4.7s.
+
+  4.7-7.0s: the balloon is gone, torn to shreds that snap outward. A ragged strip of pink rubber about 6 cm long, the neck of the balloon, stays pinched between her lips and her fingers, its torn edge fluttering. The dart passes 25 cm to the right of her cheek, not touching her. The camera follows and sees her eyes widen to full circles above the torn strip. Blossom petals swirl in the wake. Two women walking nearby spin around, startled.
+
+  7.0-9.7s: a white-and-green Paris city bus crosses the street ahead at 15 km/h, left to right, side-on to the dart, so that one window sits exactly on the dart’s line at 9.7s. The dart keeps flying straight at 25 km/h. Behind the glass sit a young woman in a cream knit and a man in a white shirt, seated side by side facing the aisle.
+
+  9.7-10.3s: a star-shaped crack opens in the near-side window, spreads to a web, and the window bursts inward as the dart punches through. The camera flies into the cloud of glass fragments a split second later.
+
+  10.3-11.0s: the dart flies straight across the width of the bus, from the near side to the far side, passing 30 cm in front of the young woman’s face. She flinches, presses both hands over her face and squeezes her eyes shut. The man in white leans away. Passengers turn and stare. The camera follows right behind it.
+
+  11.0-11.5s: the dart punches through the far-side window, which bursts outward in a spray of glass onto the street. The camera follows through the second opening. The dart is still on the same straight line down the street.
+
+  11.5-15.0s: a street performer in a black waistcoat and red headband stands 20 meters ahead, swinging a fire hoop in widening arcs. The ring swings onto the dart’s line, and at 14.5s the dart passes straight through its center. The camera follows through a split second later. The performer stands 40 cm to one side and his eyes follow the dart. Pedestrians nearby step back.
+
+  15.0-17.0s: a black Paris taxi with a lit roof sign drives across the street ahead at 20 km/h, right to left, side-on to the dart. Its driver’s side faces the camera and both side windows are rolled down. The driver is a man in glasses and a pale blue shirt, hands on the wheel, and a window sits on the dart’s line.
+
+  17.0-19.0s: the driver turns his head toward the dart. His eyes widen, his mouth drops open 2 cm and his eyebrows jump. The dart flies straight in through the near-side window, passes 30 cm from his face, crosses the cabin, and exits through the far-side window. The camera follows the same straight path through the cabin.
+
+  19.0-21.0s: ahead stands a market stall with a red-and-white striped awning and hanging pastel paper flowers. A Parisienne in her sixties, in a pale blue wool coat and scarf, leans toward the dart with her right hand stretched out, fingers spread.
+
+  21.0-23.0s: the dart flies straight past her fingertips with 20 cm of clearance and tears through a hanging strand of paper flowers. They burst across the frame and tumble past the camera. A large pink balloon floats ahead on the line and the dart pops it at 23.0s.
+
+  23.0-26.8s: a cluster of ten balloons in orange, teal, red, blue, yellow, lilac and pink is tied to the stall post, with the orange balloon on the dart’s line. A stall woman in a navy floral dress stands at the left, looking on. The dart approaches at 12 km/h.
+
+  26.8-27.2s: the dart pops the orange balloon, which bursts into curled rubber shreds that fly past the camera.
+
+  27.2-29.6s: a narrow Paris side street, still on the same line. A wooden target board with black and white rings and a red bullseye stands on an easel 15 meters ahead, its center at 1.15 meters. A woman in a pink coat walks by on the right and turns her head. The dart accelerates to 30 km/h and the camera keeps pace behind it.
+
+  29.6-30.0s: the dart sinks into the bullseye. The camera brakes hard and stops 45 cm behind it. The board shudders for 0.4 seconds, then settles with the dart quivering at center.
+
+  Performance: Faces carry real skin texture, with visible pores, living eyes and catch-lights from the sky. Every person the dart passes reacts in order: eyes widen first, then mouth, then shoulders pull back. The girl’s eyes go from half to full over 6 frames above the torn balloon strip in her lips. The woman in the bus flinches with her shoulders first, then covers her face.
+
+  Physics: Blossom petals drift down at 2 km/h and swirl in the dart’s wake. Balloon rubber stretches taut, then snaps back in curled shreds. Glass fragments fly in the dart’s direction and catch the light. The fire ring pushes hot air outward and bends the background by 2%. Paper flowers tumble with air drag. The wooden board shudders on impact.
+
+  Lighting: Soft overcast key from above at 6000K, giving flat, wrapping light on faces. Warm 2800K amber from café pendant lamps and shop windows creates pools of light along both sides of the street. The fire ring adds a hard warm orange glow to nearby faces, walls and the dart’s metal for about 1.5 seconds. Haze visible at 60 meters depth.
+
+  Color grade: Muted and desaturated base, about 20% saturation, with cool blue-grey cobbles and a silver-white sky. Shadows are cool slate with lifted blacks near 5%. Highlights are soft and slightly pink where blossoms catch the sky. Saturated accents punch out against the grey: red tabac lozenges, bottle-green awnings, the pink balloons, the red-and-white market awning, the balloon cluster. The fire is the warmest point in the piece. Fine natural film grain across the frame.
+
+  Wardrobe: Camel and navy trench coats, striped Breton knits, silk scarves, leather totes, one beret. Fabrics are matte and slightly damp from dusk air.
+
+  Audio: Natural sound only, no music. A fabric flick and a rising whoosh at launch. Distant café murmur in French. A sharp rubber snap at the first balloon. Bus engine and air brakes. Glass cracking, then a bright shatter, then a second shatter at the far window. Passengers gasp. A deep fire roar that swells then drops. Taxi engine and a short “Oh là là” from the driver. Paper rustle, a dull balloon pop, another balloon pop, then a clean wood thunk at 29.6s.
+
+  Style: Photoreal cinematic commercial film look, shallow depth of field, fine grain, natural motion blur, true-to-life skin, fabric and stone texture.
+
+  Output settings: 16:9, 24 fps, 30 seconds, one take, real-time speed throughout.
+
+  Positive locks: The dart flies in one dead-straight line along the street’s center axis at a constant 1.15 meters height, from 0.9s to 30.0s. The camera stays 45 cm (1.5 feet) behind the dart’s tail the whole time, and the dart stays in the lower center of the frame at about one-fifth of the frame width. The bus and the taxi cross the street side-on, and the dart passes straight through each from the near side to the far side. The dart passes beside every person with 20 to 40 cm of clearance, and every person stays unharmed and visibly shocked. The girl’s balloon is a medium 25 cm party balloon, and its torn neck stays in her mouth after the pop. Everyone is Parisian and the street is Parisian from first frame to last. The thrower matches @Image1 and @Image2 exactly: face, hair, beard, royal blue windbreaker and dark grey trousers. The girl’s mustard jacket, the taxi’s black body and the bus’s white-and-green livery stay identical throughout. No cuts. One continuous take.

@@ -1,0 +1,25 @@
+id: seedance-mother-toddler-sunlit-bedroom
+title:
+  en: Mother and young child asleep in sunlit bedroom
+  zh: 晨光卧室中熟睡的母子
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- mother-child
+- 3d-animation
+- golden-hour
+- emotional
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2104162259065086147
+  credit: Zarnab_with_Ai
+  captured: '2026-12-23'
+  posted: '2026-09-27'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2104162259065086147
+notes:
+  en: The shot opens on both figures asleep, which gives the wake-up and hug a clear starting point. Golden window light and a shallow depth of field carry the warmth of the scene.
+  zh: 镜头以母子二人熟睡开场，为醒来和拥抱的动作留出清晰的起点。窗边的金色晨光与浅景深共同营造温暖氛围。
+prompt: |
+  Create a heartwarming cinematic 3D animated video of a young mother and her adorable toddler boy resting together on a cozy bed in a warm, sunlit bedroom. The mother is peacefully sleeping while the little boy slowly wakes up beside her, sits up, stretches, smiles, and playfully interacts with his mother. He gently touches her face and eyebrows, then moves closer and affectionately hugs and kisses her. The mother wakes up, looks at her child with a loving smile, and embraces him warmly. Soft golden morning sunlight streams through the window, creating beautiful warm highlights and gentle shadows. Cozy blankets, pillows, indoor plants, and a peaceful bedroom atmosphere in the background. Highly expressive faces, adorable child expressions, natural body movements, emotional mother-child interaction, detailed skin and hair, soft cinematic lighting, shallow depth of field, smooth camera movement, Pixar-inspired high-end 3D animation, photorealistic textures, emotional storytelling, vertical 9:16, ultra detailed, cinematic quality, 4K.

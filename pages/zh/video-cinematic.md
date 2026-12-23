@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 207 条 · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 211 条 · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
 
 <a id="h3-character-detail-montage"></a>
 ### 二十镜头角色细节蒙太奇，最后才露脸

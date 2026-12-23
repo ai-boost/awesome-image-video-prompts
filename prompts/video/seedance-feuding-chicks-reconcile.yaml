@@ -1,0 +1,53 @@
+id: seedance-feuding-chicks-reconcile
+title:
+  en: Two angry chicks reconcile on a garden path
+  zh: 两只生气的小鸡在花园小路上和好
+model: Seedance 2.5
+mode: text-to-video
+category: animal
+tags:
+- 3d-animation
+- animals
+- character-acting
+- golden-hour
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2099452153039593546
+  credit: Zarnab_with_Ai
+  captured: '2026-12-23'
+  posted: '2026-09-14'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2099452153039593546
+notes:
+  en: Giving each character a distinct silhouette, a head tuft on one and pigtail puffs on the other, lets viewers tell them apart at a glance. The prompt then sets a clear emotional arc from annoyance to reconciliation, and a vertical 9:16 medium shot with shallow depth of field keeps both characters centered.
+  zh: 为两只小鸡设定不同造型，一只头顶羽毛冠，一只带有小辫般的羽毛团，观众一眼就能分清。提示词还给出了从生气到和好的清晰情绪变化，并用竖版 9:16 中景与浅景深让两只小鸡始终居中。
+prompt: |
+  Create a cute, heartwarming, ultra-realistic 3D animated video in a cinematic family-friendly style.
+  A peaceful, sunlit garden path surrounded by lush green plants, tiny white and purple flowers, and a rustic wooden fence in the background. Warm golden-hour sunlight creates soft highlights and natural shadows. The environment feels cozy, magical, and wholesome.
+
+  CHARACTERS:
+  Two adorable fluffy yellow baby chicks with soft detailed feathers, tiny orange beaks and feet, expressive oversized eyes, and highly detailed facial expressions.
+
+  The chick on the left is slightly taller and has small feather tufts on its head. The chick on the right is smaller, with two cute little feather puffs resembling tiny pigtails. Both characters have expressive eyebrows and subtle rosy cheeks.
+
+  ACTION:
+  The two chicks stand together on the garden path, initially looking annoyed at each other. The smaller chick crosses its wings and gives an angry, stubborn expression while the taller chick looks at it with curiosity.
+
+  The taller chick then walks around and interacts playfully with the smaller chick. Their expressions gradually change from irritation and stubbornness to surprise and affection.
+
+  By the end, the two chicks become friendly again. They stand close together, exchange a warm affectionate look, and happily walk side-by-side while smiling.
+
+  ANIMATION:
+  Natural, smooth character movement with believable walking, tiny head movements, blinking, subtle feather motion, expressive eyes, wing gestures, and adorable comedic timing. Emphasize the emotional progression from annoyance to reconciliation.
+
+  CAMERA:
+  Vertical 9:16 composition. Cinematic medium shots and gentle close-ups. Slow, subtle camera movement with a shallow depth of field. Keep both chicks clearly visible and centered throughout the scene.
+
+  VISUAL STYLE:
+  High-end cinematic 3D animation, photorealistic fluffy feathers, detailed eyes, realistic soft lighting, beautiful depth of field, natural environmental textures, warm color grading, soft bokeh, polished movie-quality rendering.
+
+  MOOD:
+  Cute, funny, emotional, wholesome, playful, and heartwarming.
+
+  QUALITY:
+  Ultra-detailed, cinematic, smooth motion, physically believable animation, realistic feather physics, expressive facial animation, 4K quality, clean composition, no text, no watermark.

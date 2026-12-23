@@ -104,17 +104,17 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1286 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (207)
-  - [Action, chases and sports](#vid-action) (258)
+- [Video prompts](#video) (1297 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (211)
+  - [Action, chases and sports](#vid-action) (261)
   - [Sci-fi and fantasy](#vid-scifi-fantasy) (118)
   - [Anime and animation](#vid-anime) (85)
   - [Ads and product videos](#vid-commercial) (146)
-  - [Dialogue and talking heads](#vid-dialogue) (60)
+  - [Dialogue and talking heads](#vid-dialogue) (61)
   - [Music and dance](#vid-music-dance) (53)
   - [Phone footage and vlogs](#vid-vlog) (203)
   - [Nature, travel and aerial](#vid-nature) (13)
-  - [Animals and pets](#vid-animal) (39)
+  - [Animals and pets](#vid-animal) (42)
   - [VFX and transformations](#vid-vfx) (104)
 - [Image prompts](#image) (1545 entries)
   - [Posters and editorial layouts](#img-poster) (234)
@@ -141,24 +141,24 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
+- 2026-12-23 · [Pink dragon paws at its jaw in a farmyard](pages/en/video-dialogue.md#seedance-daisy-dragon-wobbly-tooth) · Seedance 2.5
+- 2026-12-23 · [Two angry chicks reconcile on a garden path](pages/en/video-animal.md#seedance-feuding-chicks-reconcile) · Seedance 2.5
+- 2026-12-23 · [Fluffy white creature holds tulip under cherry blossoms](pages/en/video-animal.md#seedance-fluffy-baby-tulip-cherry-garden) · Seedance 2.5
+- 2026-12-23 · [Korean classroom students study before a backpack blast](pages/en/video-cinematic-2.md#seedance-korean-classroom-backpack-blast) · Seedance 2.5
+- 2026-12-23 · [Three schoolgirls in a sunlit Korean classroom](pages/en/video-action-2.md#seedance-korean-classroom-schoolgirls) · Seedance 2.5
+- 2026-12-23 · [Night airliner over clouds, zombie aviation thriller](pages/en/video-cinematic-2.md#seedance-korean-zombie-flight-thriller) · Seedance 2.5
+- 2026-12-23 · [Mother and young child asleep in sunlit bedroom](pages/en/video-cinematic-2.md#seedance-mother-toddler-sunlit-bedroom) · Seedance 2.5
+- 2026-12-23 · [Chubby otter runs across meadow beside bird](pages/en/video-animal.md#seedance-otter-meadow-chase) · Seedance 2.5
+- 2026-12-23 · [Paris street chase with a dart popping balloons](pages/en/video-action-3.md#seedance-paris-dart-chase) · Seedance 2.5
+- 2026-12-23 · [Photorealistic close up of a woman's subtle gaze shift](pages/en/video-cinematic-2.md#seedance-realistic-gaze-closeup) · Seedance 2.5
+- 2026-12-23 · [Schoolgirl fighter faces uniformed schoolboys in gym](pages/en/video-action-3.md#seedance-schoolgirl-fighter-electric-combat) · Seedance 2.5
 - 2026-12-23 · [An astronaut drifts away from a space station above Earth](pages/en/video-scifi-fantasy-2.md#seedance26-astronaut-drifts-from-station) · Seedance 2.6
-- 2026-12-23 · [Three children pose for a Christmas photo and find their grandfather in it](pages/en/video-cinematic-3.md#seedance26-family-christmas-grandpa-photo) · Seedance 2.6
-- 2026-12-23 · [A woman tumbles through her wardrobe into paper fashion-magazine worlds](pages/en/video-commercial-2.md#seedance26-fashion-wardrobe-paper-worlds) · Seedance 2.6
-- 2026-12-23 · [Three twelve-year-olds whisper about how they see the seasons in a blanket tent](pages/en/video-dialogue.md#seedance26-three-kids-whisper-blanket-tent) · Seedance 2.6
-- 2026-12-23 · [A vintage fashion show filmed in one take as the wind carries a scarf through three sets](pages/en/video-commercial-2.md#seedance26-vintage-fashion-show-one-take) · Seedance 2.6
-- 2026-12-22 · [Angry 3D toddler frowning in a family comedy](pages/en/video-cinematic.md#seedance-angry-toddler-family-comedy) · Seedance 2.5
-- 2026-12-22 · [Baby plays with the hair of a sleeping mother](pages/en/video-cinematic.md#seedance-baby-family-bedroom-short) · Seedance 2.5
-- 2026-12-22 · [Pastel blanket collection commercial with serif title card](pages/en/video-commercial-2.md#seedance-blanket-collection-commercial) · Seedance 2.5
-- 2026-12-22 · [Camera arcs from two faces to lace shoulder](pages/en/video-cinematic-2.md#seedance-camera-arc-to-lace-shoulder) · Seedance 2.5
-- 2026-12-22 · [Kinetic character showcase with orbiting camera](pages/en/video-cinematic-2.md#seedance-kinetic-character-showcase-orbit) · Seedance 2.5
-- 2026-12-22 · [Pastel garden fashion film with floating clouds](pages/en/video-cinematic-2.md#seedance-pastel-garden-fashion-film) · Seedance 2.5
-- 2026-12-22 · [Woman in lavender gown among misty crystal ruins](pages/en/video-scifi-fantasy-2.md#seedance-violet-blade-character-showcase) · Seedance 2.5
 
 <a id="bymodel"></a>
 ## By model
 
 - [MAGI-2](https://agentcraft.dev/en/prompts/video/magi-2/): 14 prompts, each with its output and source
-- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 758 prompts, each with its output and source
+- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 769 prompts, each with its output and source
 - [MiniMax H3](https://agentcraft.dev/en/prompts/video/minimax-h3/): 316 prompts, each with its output and source
 - [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 68 prompts, each with its output and source
 - [Kling 4.0](https://agentcraft.dev/en/prompts/video/kling-4-0/): 43 prompts, each with its output and source
@@ -252,7 +252,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 207 entries](pages/en/video-cinematic.md)**
+**[All 211 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -308,7 +308,7 @@ Shot 4: A dramatic, low-angle shot focusing on the basketball hoop as the man, s
 
 </details>
 
-**[All 258 entries](pages/en/video-action.md)**
+**[All 261 entries](pages/en/video-action.md)**
 
 <a id="vid-scifi-fantasy"></a>
 ## Sci-fi and fantasy
@@ -823,7 +823,7 @@ Natural ambient audio only: faint breeze, distant birds, the small click of the 
 
 </details>
 
-**[All 60 entries](pages/en/video-dialogue.md)**
+**[All 61 entries](pages/en/video-dialogue.md)**
 
 <a id="vid-music-dance"></a>
 ## Music and dance
@@ -1425,7 +1425,7 @@ Sound: a sly villain brass sting, a grunt of strain, a slow creak and a heavy ro
 
 </details>
 
-**[All 39 entries](pages/en/video-animal.md)**
+**[All 42 entries](pages/en/video-animal.md)**
 
 <a id="vid-vfx"></a>
 ## VFX and transformations
@@ -3183,9 +3183,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 260 · [`fashion`](pages/en/tags.md#tag-fashion) 175 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 150 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 121 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 114 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`dialogue`](pages/en/tags.md#tag-dialogue) 99 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 93 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 88 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 84 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 62 · [`reference-images`](pages/en/tags.md#tag-reference-images) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 54
+[`portrait`](pages/en/tags.md#tag-portrait) 261 · [`fashion`](pages/en/tags.md#tag-fashion) 175 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 152 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 121 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 114 · [`dialogue`](pages/en/tags.md#tag-dialogue) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 100 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 95 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 88 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 86 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 66 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`reference-images`](pages/en/tags.md#tag-reference-images) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 56
 
-**[All 3255 tags](pages/en/tags.md)**
+**[All 3258 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

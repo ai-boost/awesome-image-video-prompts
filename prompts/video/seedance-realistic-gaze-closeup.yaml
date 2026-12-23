@@ -1,0 +1,37 @@
+id: seedance-realistic-gaze-closeup
+title:
+  en: Photorealistic close up of a woman's subtle gaze shift
+  zh: 写实特写，女性眼神细微转动与眨眼
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- portrait
+- photorealism
+- close-up
+- natural-light
+source:
+  name: '@ImaStudio_ai on X'
+  url: https://x.com/ImaStudio_ai/status/2135211887034056990
+  credit: ImaStudio_ai
+  captured: '2026-12-23'
+  posted: '2026-12-22'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ImaStudio_ai/status/2135211887034056990
+notes:
+  en: A fixed camera and one continuous shot keep the frame still, so attention stays on the micro movements. The prompt names the facial details to preserve (pores, lashes, moles) and locks soft window light and exposure, which keeps the face consistent across the clip.
+  zh: 固定机位加一个连续镜头，让画面保持稳定，注意力落在细微的动作上。提示词列出需要保留的面部细节（毛孔、睫毛、痣），并锁定柔和窗光与曝光，使人脸在整段视频中保持一致。
+prompt: |
+  Create an exactly 9-second photorealistic video in 9:16, 24fps, 216 frames, 720 × 1280.
+  A continuous extreme close-up of a young adult East Asian woman, captured with a fixed camera.
+  She looks near the camera, gently shifts her gaze to the right, briefly closes her eyes, slowly turns into a side profile, looks upward, and gradually returns her gaze toward the camera.
+  Preserve facial identity, natural skin pores, individual eyelashes, iris details, facial moles, realistic lip texture, and delicate strands of black hair.
+  Soft natural window lighting, realistic eye reflections, subtle breathing, and consistent exposure.
+  No cuts. No exaggerated expressions. Every movement should feel subtle, natural, and human.
+
+  Could you tell this was AI-generated without being told?
+
+  Try Seedance 2.5 on Ima Studio 👇
+  https://t.co/lOcJipR8Yx
+
+  #Midjourney #NanoBanana3 #Seedance25 #AIVideo #AIRealism #Photorealism #ImaStudio

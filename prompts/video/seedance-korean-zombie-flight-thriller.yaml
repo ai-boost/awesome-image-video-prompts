@@ -1,0 +1,55 @@
+id: seedance-korean-zombie-flight-thriller
+title:
+  en: Night airliner over clouds, zombie aviation thriller
+  zh: 夜间云层上空的客机，丧尸航空惊悚片
+model: Seedance 2.5
+mode: reference-to-video
+category: cinematic
+tags:
+- zombie
+- thriller
+- aviation
+- korean
+source:
+  name: '@doctorwasif on X'
+  url: https://x.com/doctorwasif/status/2123282204507926713
+  credit: doctorwasif
+  captured: '2026-12-23'
+  posted: '2026-11-19'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/doctorwasif/status/2123282204507926713
+notes:
+  en: A numbered shot list with a fixed 2 second length per shot sets the 30 second pacing. Repeating the fixed cabin layout and the reference face rules in one block keeps the set and the lead consistent across cuts.
+  zh: 用编号分镜并明确每个镜头2秒，控制30秒的节奏。把固定的机舱布局和参考脸部规则集中写在一段里，让场景和主角在各镜头间保持一致。
+prompt: |
+  Create a 30-second ultra-photorealistic Korean zombie-disaster thriller set aboard a packed wide-body jet flying at night.
+
+  Characters: Character A is the female lead. Preserve her exact reference face, hairstyle, outfit and body proportions throughout. A Korean flight attendant in a navy uniform with a red scarf, a sweating middle-aged man in a gray suit (Patient Zero), ordinary passengers turning into zombies, and a Korean pilot.
+
+  Environment: Consistent airplane cabin with blue seats, two aisles, dim purple-blue lighting, overhead bins, yellow oxygen masks, front galley, beverage cart and reinforced cockpit door. Night clouds and a distant illuminated city outside.
+
+  15 rapid cinematic shots (2 seconds each):
+
+  1. Quiet flight, passengers sleeping; heroine listening to headphones.
+  2. Patient Zero trembles, sweats and develops dark neck veins.
+  3. Violent turbulence, flickering lights and falling luggage.
+  4. First passenger transforms and attacks.
+  5. Oxygen masks drop as zombies emerge.
+  6. Heroine escapes toward the front, pursued by infected passengers.
+  7. Flight attendant rams a metal beverage cart into zombies.
+  8. Heroine and attendant barricade the galley.
+  9. Infected passenger breaks through the cockpit door.
+  10. Pilot turns into a zombie and collapses onto controls.
+  11. Plane suddenly dives toward the city.
+  12. Zero-gravity chaos: heroine floats among oxygen masks and debris.
+  13. Terrified heroine sees the approaching city through the window.
+  14. She grips the flight attendant's hand as the plane descends.
+  15. Exterior shot: jet crashes behind the night skyline in a massive orange fireball. Smash cut to black.
+
+  Cinematography: Hollywood blockbuster realism, practical zombie makeup, dramatic close-ups, symmetrical aisle shots, handheld action, dynamic tracking, realistic physics, motion blur and seamless spatial continuity. Color grading transitions from cool blue to flashing red and fiery orange.
+
+  Audio: Jet engines, turbulence, screams, zombie snarls, oxygen mask hiss, beverage cart impacts, cockpit alarms, English "PULL UP" warning and final explosion. No narration.
+
+  Negative: No identity or outfit changes, duplicated characters, extra limbs, cartoon effects, fantasy powers, weapons, excessive gore, subtitles, random text or watermarks.
+
+  Goal: A coherent, terrifying, high-budget Korean zombie aviation disaster with escalating tension and a spectacular cinematic ending.
