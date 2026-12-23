@@ -1,6 +1,6 @@
 # 广告与产品
 
-[返回目录](../../README_zh.md) · 全部 144 条 · **1** · [2](video-commercial-2.md)
+[返回目录](../../README_zh.md) · 全部 146 条 · **1** · [2](video-commercial-2.md)
 
 <a id="kling-vintage-watch-macro"></a>
 ### 指尖捏着复古腕表的微距镜头
@@ -4153,6 +4153,80 @@ Use @Video 1 as the reference for camera movements and shot pacing. Replace the 
 </details>
 
 输入素材: [1](https://static--54.klingai-cdn-aws.com/kling-blog/file_by_url/5a2591442bc22e9f30c9c01a908746abf2ee781a2f2791f024f9ff727b240966.png) · [2](https://static-58.klingai-cdn-aws.com/kling-blog/file_by_url/515ab05993934539ab58c7ab75862b3282d18fd063246deb918114a6dda943af.png) · [3](https://static--68.klingai-cdn-aws.com/kling-blog/presigned_url/d948f107-f702-4591-842f-c502eaf4e446_1-3-1.mp4)
+
+<a id="muse-bathroom-serum-ugc-testimonial"></a>
+### 浴室精华 UGC 种草
+
+<a href="https://x.com/arcads_ai/status/2133575695179866503"><img src="../../previews/muse-bathroom-serum-ugc-testimonial.jpg" width="360"></a>
+
+浴室精华 UGC 种草口播，像真实手机自拍测评；六句证言台词、按压瓶手法和摸脸节拍都写进提示词。
+
+Muse Video 2.0 · 文生视频 · 出处: [@arcads_ai on X](https://x.com/arcads_ai/status/2133575695179866503)
+
+[`ugc`](tags.md#tag-ugc) [`skincare`](tags.md#tag-skincare) [`selfie`](tags.md#tag-selfie) [`talking-head`](tags.md#tag-talking-head) [`product`](tags.md#tag-product)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second vertical 9:16 UGC-style video, shot on a smartphone front camera, handheld with slight natural shake, in a bright modern bathroom in the morning. Natural window light, realistic skin texture with visible pores, no beauty filter, authentic creator energy.
+
+The same woman from the reference character sheet throughout: late 20s, long dark brown wavy hair, hazel eyes, natural makeup, small gold hoop earrings, wearing a plain white ribbed tank top. Keep her face, hair and outfit perfectly consistent in every shot.
+
+[0-5s] Hook, close-up selfie framing, she looks straight into the lens, slightly exasperated: 'Okay, I was NOT going to post this, but my skin has been freaking out for two weeks and nothing worked.'
+[5-12s] She picks up a small amber glass serum bottle from the counter, holds it next to her face, label to camera: 'Then my dermatologist friend told me to try this. I rolled my eyes. I have tried everything.'
+[12-20s] She dispenses two drops onto her fingertips and presses the serum into her cheek, showing the texture close to the lens: 'Look at that. It just sinks in. No sticky film, no pilling under makeup.'
+[20-26s] Slightly wider framing, she smiles, touches her jawline: 'Two weeks. That's it. My redness is basically gone and I stopped wearing foundation.'
+[26-30s] She holds the bottle up again, playful shrug: 'Link is in my bio. If it sells out again, don't blame me.'
+
+Audio: her natural speaking voice only, clear and close-miked, light bathroom room tone, no background music. Lip-sync must be exact. Captions: bold white text with black outline at the bottom, word-by-word karaoke highlighting.
+
+Negative: no morphing face, no extra fingers, no changing outfit or background, no cartoon or CGI look, no text overlays other than captions, no other people.
+```
+
+</details>
+
+<a id="muse-the-bloom-perfume-film-5-shots"></a>
+### 香水广告 THE BLOOM 五镜头
+
+<a href="https://x.com/badxstudio/status/2133384955082465300"><img src="../../previews/muse-the-bloom-perfume-film-5-shots.jpg" width="360"></a>
+
+五镜头香水广告片，围绕单一绽放母题，产品英雄镜头配合电影化光影节拍。
+
+Muse Video 2.0 · 文生视频 · 出处: [@badxstudio on X](https://x.com/badxstudio/status/2133384955082465300)
+
+[`perfume`](tags.md#tag-perfume) [`product`](tags.md#tag-product) [`cinematic`](tags.md#tag-cinematic) [`multi-shot`](tags.md#tag-multi-shot) [`advertising`](tags.md#tag-advertising)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A dreamlike high-fashion perfume film called THE BLOOM. One simple story: a perfume wakes up in the dark, its scent spreads, and everything it touches flowers. It begins in black night and ends in golden dawn. The perfume bottle is the star of every single frame. Photoreal, sumptuous, calm, every movement silky and weightless. 15 seconds, five shots of three seconds, clean hard cuts.
+
+THE BOTTLE is @image1, matched 100% in every shot: thick clear glass shaped like a small rounded character, filled with one clean, seamless, unbroken body of pale champagne perfume from collar to feet, cream oval face with two glossy black eyes, tiny smile and soft pink cheeks, cream fur cap, polished gold collar, diamond band, satin bow with gold edges, round white charm, dark gold lettering on the belly: infinity emblem, "MUSE", "EAU DE PARFUM", "100 ML ℮ 3.4 FL.OZ.". It is solid glass, upright and still as a sculpture while everything around it moves. Use only the bottle from the image and build a new world around it.
+
+COMPOSITION, the most important rule. In every shot the bottle is large and bright, and its whole front, face, glass, perfume, lettering and feet, is completely clear, sharp and unobstructed. Flowers, petals, light and scent live behind it, to its left and right, and low on the ground beside its feet, with clean empty space around its outline.
+
+0.0s to 3.0s. THE PERFUME WAKES. Deep black. The full bottle stands in the centre on a black mirror of still water, lit from behind. Inside the clear glass the champagne perfume wakes up: ribbons of liquid gold curl and unfurl through it like ink in water, gold dust glitters, and the glass lights up from within. The camera pushes in slowly and smoothly.
+3.0s HARD CUT.
+
+3.0s to 6.0s. THE FIRST FLOWERS. Same black water, low angle, the bottle standing tall and filling more than half the height of the frame. The golden glow of the perfume spreads outward across the dark water in a soft ring, and as the light reaches them, ivory peonies and pale irises rise on the left and on the right and open. The bottle stands clear in the middle with its reflection below. The camera glides gently closer.
+6.0s HARD CUT.
+
+6.0s to 9.0s. THE SCENT RISES. Full bottle, centred, feet and ground visible. A fine golden veil of scent rises from the fur cap and flows up and outward high behind the bottle like weightless silk, in wide slow folds that fill the dark background. Wherever the veil passes, the black behind it turns to soft pearl and champagne dawn light. The camera arcs slowly around the front of the bottle and highlights slide across the thick glass.
+9.0s HARD CUT.
+
+9.0s to 12.0s. THE GARDEN IN THE GLASS. Close front view in the new dawn light, the bottle centred with its face and lettering in frame. Behind it, living ivory and blush flowers grow upward on fine gold stems and open. They are seen through the clear glass and the champagne perfume, magnified, bent and glowing like a garden inside a lens, while the glass, the face and the gold lettering in front stay perfectly clean and sharp. The camera drifts slowly sideways so the refraction shimmers.
+12.0s HARD CUT.
+
+12.0s to 15.0s. THE BLOOM. Front view, the full bottle centred. One colossal ivory and blush flower unfolds behind it, hundreds of petals opening outward in perfect symmetry like a glowing halo, golden sunrise pouring through them. Low flowers sit only beside the feet. A few petals and gold dust float far behind. The perfume glows. The camera eases back to a stop and the final second is completely still, the lettering crisp and perfectly spelled.
+
+MOTION. Real physics with grace: liquid swirls and folds, the scent drifts like fine smoke and silk, petals flex as they open. One clear idea per shot, slow confident camera moves that settle smoothly.
+
+LIGHT AND COLOUR. Deep black and candle gold at the start, warming into pearl, champagne, ivory and soft blush. Strong backlight through the glass, glowing rims, true refraction and golden caustics, sparkling highlights, backgrounds softly out of focus so the bottle stands out. The only text is the lettering on the bottle.
+
+SOUND. A low warm hum and a slow heartbeat; a shimmer of liquid; soft water; a long airy breath as the scent rises; delicate chimes as flowers open; then one warm, swelling orchestral chord that blossoms and fades.
+```
+
+</details>
 
 <a id="seedance-90s-pixel-word-game-ad"></a>
 ### 90年代像素单词游戏广告，CRT开机
