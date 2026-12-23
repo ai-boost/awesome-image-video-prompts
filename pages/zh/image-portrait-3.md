@@ -175,7 +175,7 @@ n=9
 <a id="gpt-image-2-6-japanese-woman-turn-wink-gif"></a>
 ### 身穿碎花连衣裙的女性在街道上转身
 
-<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-japanese-woman-turn-wink-gif.gif" width="360"></a>
+<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-japanese-woman-turn-wink-gif.jpg" width="360"></a>
 
 在提示词中明确写出GIF格式，并按顺序描述转身、再向镜头眨眼两步动作，让模型生成一段连贯的短动态画面。输出中眨眼不太明显，动作主要由转身完成。
 
@@ -194,7 +194,7 @@ GPT Image 2.6 · 文生图 · 出处: [@koe_ai414 on X](https://x.com/koe_ai414/
 <a id="gpt-image-2-6-novel-character-gif"></a>
 ### 灰蓝衬衫女子站在阳光庭院中
 
-<a href="https://x.com/MrGafish/status/2118147815008518564"><img src="../../previews/gpt-image-2-6-novel-character-gif.gif" width="360"></a>
+<a href="https://x.com/MrGafish/status/2118147815008518564"><img src="../../previews/gpt-image-2-6-novel-character-gif.jpg" width="360"></a>
 
 提示词直接引用小说中的人物描写，把肤色、长发、淡妆、沉静冷峻的眼神和卷起袖子的衬衫等具体外观写清楚，让模型有明确的形象依据。开头点明生成 GIF 的形式，把文字场景转为一段动画。
 
