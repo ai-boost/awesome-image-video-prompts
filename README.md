@@ -104,13 +104,13 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1281 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (206)
+- [Video prompts](#video) (1286 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (207)
   - [Action, chases and sports](#vid-action) (258)
-  - [Sci-fi and fantasy](#vid-scifi-fantasy) (117)
+  - [Sci-fi and fantasy](#vid-scifi-fantasy) (118)
   - [Anime and animation](#vid-anime) (85)
-  - [Ads and product videos](#vid-commercial) (144)
-  - [Dialogue and talking heads](#vid-dialogue) (59)
+  - [Ads and product videos](#vid-commercial) (146)
+  - [Dialogue and talking heads](#vid-dialogue) (60)
   - [Music and dance](#vid-music-dance) (53)
   - [Phone footage and vlogs](#vid-vlog) (203)
   - [Nature, travel and aerial](#vid-nature) (13)
@@ -141,6 +141,11 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
+- 2026-12-23 · [An astronaut drifts away from a space station above Earth](pages/en/video-scifi-fantasy-2.md#seedance26-astronaut-drifts-from-station) · Seedance 2.6
+- 2026-12-23 · [Three children pose for a Christmas photo and find their grandfather in it](pages/en/video-cinematic-3.md#seedance26-family-christmas-grandpa-photo) · Seedance 2.6
+- 2026-12-23 · [A woman tumbles through her wardrobe into paper fashion-magazine worlds](pages/en/video-commercial-2.md#seedance26-fashion-wardrobe-paper-worlds) · Seedance 2.6
+- 2026-12-23 · [Three twelve-year-olds whisper about how they see the seasons in a blanket tent](pages/en/video-dialogue.md#seedance26-three-kids-whisper-blanket-tent) · Seedance 2.6
+- 2026-12-23 · [A vintage fashion show filmed in one take as the wind carries a scarf through three sets](pages/en/video-commercial-2.md#seedance26-vintage-fashion-show-one-take) · Seedance 2.6
 - 2026-12-22 · [Angry 3D toddler frowning in a family comedy](pages/en/video-cinematic.md#seedance-angry-toddler-family-comedy) · Seedance 2.5
 - 2026-12-22 · [Baby plays with the hair of a sleeping mother](pages/en/video-cinematic.md#seedance-baby-family-bedroom-short) · Seedance 2.5
 - 2026-12-22 · [Pastel blanket collection commercial with serif title card](pages/en/video-commercial-2.md#seedance-blanket-collection-commercial) · Seedance 2.5
@@ -148,11 +153,6 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - 2026-12-22 · [Kinetic character showcase with orbiting camera](pages/en/video-cinematic-2.md#seedance-kinetic-character-showcase-orbit) · Seedance 2.5
 - 2026-12-22 · [Pastel garden fashion film with floating clouds](pages/en/video-cinematic-2.md#seedance-pastel-garden-fashion-film) · Seedance 2.5
 - 2026-12-22 · [Woman in lavender gown among misty crystal ruins](pages/en/video-scifi-fantasy-2.md#seedance-violet-blade-character-showcase) · Seedance 2.5
-- 2026-12-15 · [Pixel cardinal sprite sheet with matching audio spectrogram](#nano-banana-cardinal-sprite-spectrogram) · Nano Banana 3
-- 2026-12-15 · [Cairo minarets split into photo and geometric poster](pages/en/image-poster.md#gpt-image-2-6-cairo-minarets-geometric-poster) · GPT Image 2.6
-- 2026-12-15 · [Adidas speaker concept with sage lattice grille](pages/en/image-product.md#nano-banana-adidas-acoustic-speaker) · Nano Banana 3
-- 2026-12-15 · [Man floats from cinema seat into movie screen](pages/en/video-scifi-fantasy.md#wan-telekinesis-cinema-screen-jump) · Wan 3.0
-- 2026-12-15 · [Low angle iPhone selfie of woman under ceiling light](pages/en/image-portrait.md#nano-banana-iphone-selfie-ceiling-close-up) · Nano Banana 3
 
 <a id="bymodel"></a>
 ## By model
@@ -166,6 +166,7 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Nano Banana 2.1](https://agentcraft.dev/en/prompts/image/nano-banana-2-1/): 100 prompts, each with its output and source
 - [Seedream 5.5](https://agentcraft.dev/en/prompts/image/seedream-5-5/): 20 prompts, each with its output and source
 - [Nano Banana 3](https://agentcraft.dev/en/prompts/image/nano-banana-3/): 17 prompts, each with its output and source
+- [Seedance 2.6](https://agentcraft.dev/en/prompts/video/seedance-2-6/): 5 prompts, each with its output and source
 
 <a id="video"></a>
 ## Video prompts
@@ -251,7 +252,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 206 entries](pages/en/video-cinematic.md)**
+**[All 207 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -447,7 +448,7 @@ SFX: <alarm rattle, slap, blanket rustle, water splash, braid tug, boot thud, bu
 
 </details>
 
-**[All 117 entries](pages/en/video-scifi-fantasy.md)**
+**[All 118 entries](pages/en/video-scifi-fantasy.md)**
 
 <a id="vid-anime"></a>
 ## Anime and animation
@@ -656,7 +657,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[All 144 entries](pages/en/video-commercial.md)**
+**[All 146 entries](pages/en/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## Dialogue and talking heads
@@ -822,7 +823,7 @@ Natural ambient audio only: faint breeze, distant birds, the small click of the 
 
 </details>
 
-**[All 59 entries](pages/en/video-dialogue.md)**
+**[All 60 entries](pages/en/video-dialogue.md)**
 
 <a id="vid-music-dance"></a>
 ## Music and dance
@@ -3182,9 +3183,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 260 · [`fashion`](pages/en/tags.md#tag-fashion) 173 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 148 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 121 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 113 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 97 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 93 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 84 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 62 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 54
+[`portrait`](pages/en/tags.md#tag-portrait) 260 · [`fashion`](pages/en/tags.md#tag-fashion) 175 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 150 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 121 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 114 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`dialogue`](pages/en/tags.md#tag-dialogue) 99 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 93 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 88 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 84 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 71 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 62 · [`reference-images`](pages/en/tags.md#tag-reference-images) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 54
 
-**[All 3252 tags](pages/en/tags.md)**
+**[All 3255 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

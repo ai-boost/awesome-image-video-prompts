@@ -1,0 +1,37 @@
+id: seedance26-fashion-wardrobe-paper-worlds
+title:
+  en: A woman tumbles through her wardrobe into paper fashion-magazine worlds
+  zh: 女孩跌进衣柜，穿越一页页纸质时尚杂志世界
+model: Seedance 2.6
+mode: reference-to-video
+category: commercial
+tags:
+- fashion
+- mixed-media
+- paper-craft
+- multi-shot
+- reference-images
+source:
+  name: 'BytePlus: Seedance 2.6'
+  url: https://ai.byteplus.com/en/activity/seedance2-6
+  credit: ByteDance
+  captured: '2026-12-22'
+  posted: '2026-12-16'
+video: https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/01%20sd2.6%20ad.mp4
+notes:
+  en: ByteDance's showcase for prompt adherence, 27 s in 4K. One prompt sets the order of every action, switches between live action and hand-drawn animation and times the final reveal. Uses a three-view character sheet and a bedroom photo as @Image1 and @Image2, which ByteDance didn't publish.
+  zh: 字节官方用来展示指令遵循的样片，27 秒 4K。一条提示词定下每个动作的先后，在真人和手绘动画之间切换，并卡准最后的揭晓。用到人物三视图和卧室照片两张参考图（@Image1、@Image2），官方未公开。
+prompt: |
+  30 seconds, 16:9 landscape. A fashion adventure that alternates between live action and handmade animation. The three views in @Image1 show one adult woman. Keep her short blonde bob curled under at the ends, blunt bangs, flower earrings and colorful bangles throughout. Her pink tank top and pale pink shorts in the reference are her clothes at home. Open and close in the same bright bedroom from @Image2, with a wooden window on the left, an open sky-blue wardrobe in the center and a mustard bench in the foreground. Each world inside the wardrobe is like a real vintage fashion magazine with pages you can turn. Give the paper rough edges, flat areas of color and real shadows cast by the paper sets. Every time the style changes, let her finish the movement she started in the previous shot.
+
+  Start behind her as she sorts through hangers in the blue wardrobe. They clack three times. Three identical clacks answer from deep inside. She stifles a laugh and taps once. One tap comes back. She pinches the end of a yellow cuff sticking out. Just as she lifts it to look, the sleeve whips away. She tumbles forward into the clothes. The camera follows her through yellow fabric to a pair of shoes already planted on a leopard-print rug. She straightens up and raises her eyes.
+
+  Round bulbs light up one by one in the mirror of a pink and blue dressing room. In the reflection a zebra-print hat flies over her head. She turns and all she sees is a cherry-red handbag still swinging. She reaches into the bag. Suddenly she and the camera tumble through its opening into a deep blue sky. She grabs a pink ribbon and it pulls open a parachute made from a pleated skirt. Empty trousers stride along a clothesline. A trouser leg swings close and the sole of a shoe brushes past the lens.
+
+  The same shoe lands on a hand-drawn black line. She is now a hand-drawn cel character too. Holding the pink ribbon, she glides along the line. A blue checked skirt, a thin white belt and a pearl necklace catch up with her along the line and fasten themselves one by one. She looks back at an index finger taller than she is, with a tiny yellow flower on its nail. The fingertip swipes left across the paper and turns the entire pink sky like a page. She makes a half turn and lands back in live action.
+
+  A little upside-down paper house. A gentleman in a hat walks upside down across the ceiling. Outside the window, a woman in a white bow holds up a polka-dot paper dress to see how it would look on her. The giant finger appears at the window again. It swipes right. The whole house slides sideways and she stumbles two steps before regaining her balance. It swipes left and she steps forward early, landing in the center of the next blue page. Now she understands. She waves left before the finger can move. Yellow, blue and pink pages flip in rapid succession. Black borders wipe across the frame, revealing her in live action in a blue checked suit, then a black-and-white full skirt. She catches the flying zebra-print hat and plants it firmly on her head.
+
+  Reserve the last five seconds. The giant index finger is poised for another swipe. She looks at it and raises her hand to signal stop. The finger actually stops. Pull focus from the yellow flower on the nail to the edge of the glass and move the camera back over her shoulder. It was her own finger all along. Wearing her original pink outfit at home, she sits on the bench holding her phone horizontally, with the same blue wardrobe behind her. On the phone, the short film she just generated is paused on her hat-wearing self raising a hand to stop the action. She moves her finger away and taps play. Her onscreen self tips the hat with a playful bow. She returns the bow from outside the screen. Leave only one small white word, “Seedance”.
+
+  Give the hangers and the finger tapping on glass the same rhythm. Accelerate the page turns. Go completely silent at the stop gesture and sound the final plucked note only when she taps play again. No dialogue. Stay at home for the ending. No subway, shopping interface or other branding.

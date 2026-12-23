@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 206 条 · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+[返回目录](../../README_zh.md) · 全部 207 条 · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
 
 <a id="seedance-toddler-mall-3d-short-film"></a>
 ### 扎双丘发髻的小女孩走过零食货架
@@ -633,6 +633,35 @@ Outside, show realistic infected people chasing commuters through a railway stat
 Realism: Photorealistic human skin, natural facial expressions, believable dog anatomy and behavior, realistic zombie makeup, authentic city details, accurate window reflections, natural train movement, overcast daylight, subtle handheld camera motion, and cinematic live-action color grading.
 
 Keep both the girl and puppy visible while giving the outside chaos equal visual importance. One continuous moving-train perspective, with no random camera changes. No static posing, frozen expressions, cartoonish zombies, glossy CGI, exaggerated acting, or artificial-looking AI visuals.
+```
+
+</details>
+
+<a id="seedance26-family-christmas-grandpa-photo"></a>
+### 三个孩子拍圣诞合照，在照片里发现了爷爷
+
+<a href="https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/03%20sd2.6%20famaily.mp4"><img src="../../previews/seedance26-family-christmas-grandpa-photo.jpg" width="360"></a>
+
+字节官方用来展示表演的样片，26 秒 4K。靠细小的动作推进故事：最小的女孩在照片里看见爷爷，开口前先停顿了一下。房间和孩子按参考图 @Image1，参考图官方未公开。
+
+Seedance 2.6 · 参考生视频 · 出处: [BytePlus: Seedance 2.6](https://ai.byteplus.com/en/activity/seedance2-6)
+
+[`christmas`](tags.md#tag-christmas) [`family`](tags.md#tag-family) [`dialogue`](tags.md#tag-dialogue) [`acting`](tags.md#tag-acting) [`reference-images`](tags.md#tag-reference-images)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+30 seconds, 16:9. A live-action family Christmas comedy. Match the living room, the children’s faces and their clothes to @Image1. The youngest sister in a pink sweater sits on the left. Her older sister wears a cream sweater and red Santa hat in the center. Their older brother in green sits on the right. A fire blazes in the fireplace. Red and gold glass ornaments cover a large Christmas tree at the back right. A teddy bear stays on the rug to the left. Remain in this room throughout. Mom wears an oatmeal sweater and carries a cream instant camera. Grandpa has white hair, round glasses, a red-and-white striped sweater and eyes that curve when he smiles.
+
+Just as the youngest reaches for the green satin ribbon on a red present, Mom raises the camera to her eye. “One picture!” Holding the ribbon, the girl looks up to negotiate. “Just one.” Mom lowers the camera and nods solemnly. The brother beckons his little sister toward the middle. The three children sit shoulder to shoulder, each making a peace sign with one hand at chest height. Palms face forward, index and middle fingers forming a clear V, the remaining fingers folded. Take a frontal close-up of just three faces trying to hold back their smiles. Cut to Mom pressing the shutter. She glances over the camera and winks toward the tree. A print with a white border emerges. She places it face down on the wooden coffee table and sets the camera beside it.
+
+The sound of tearing wrapping paper carries into the next shot. The older sister opens a gold box, takes out a red headband with a pair of fuzzy bunny ears and puts it on her little sister. The youngest pulls a small tambourine from her red box and strikes it excitedly. The floppy ears fall over her eyes. Her brother doubles over laughing and reaches out to straighten them.
+
+A little later Mom turns the developed print face up and lays it flat on the wooden table. Hold a steady overhead shot of the physical photo with all four white edges and the grain of the wood in clear view. On the right of the photo, a beaming white-haired Grandpa in round glasses and a red-and-white striped sweater leans out from beside the tree. His whole head and upper body are visible. The connection between his shoulder, sleeve and wrist looks natural. He makes a peace sign beside his face. The three smiling children sit close together on the left making peace signs. The youngest is still without her bunny ears. The entire photograph remains a static color print. Everyone is frozen at the instant the shutter clicked.
+
+Hard cut to the youngest girl’s face. She pushes the bunny ears aside and whips around. “Grandpa?” Follow her gaze to the back right. The same white-haired Grandpa peeks out from behind the Christmas tree, smiling, first his face and shoulders, then his hand forming the same V beside his face. She flies into his arms. Her brother and sister join the hug. With her arms around Grandpa’s neck, she turns to Mom and shouts, “One more!” Mom laughs and grabs the camera from the coffee table. The second shutter click lands at the peak of the family’s laughter.
+
+Light pizzicato strings and the crackle of the fire. During the close-up of the photo, hear only the youngest girl’s delighted gasp. Natural English dialogue, no narration or subtitles.
 ```
 
 </details>

@@ -1,6 +1,6 @@
 # 对白与口播
 
-[返回目录](../../README_zh.md) · 全部 59 条
+[返回目录](../../README_zh.md) · 全部 60 条
 
 <a id="seedance-cafe-table-multi-angle-reshoot"></a>
 ### 咖啡馆桌边讲话重拍成十三个新机位
@@ -3226,6 +3226,33 @@ Seedance 2.5 · 文生视频 · 出处: [@sakisuta_ on X](https://x.com/sakisuta
 
 ```text
 12-15秒: 眉が緩み、口角が小さく抑えたまま上がる。セリフ言語: 日本語。<Woman> は軽く、ほとんど息のような声で日本語で言う: {……あ、なんで謝るの}。終了状態: かすかに微笑んだまま、彼を見ている。
+```
+
+</details>
+
+<a id="seedance26-three-kids-whisper-blanket-tent"></a>
+### 三个 12 岁孩子在毯子帐篷里小声聊各自怎么"看见"季节
+
+<a href="https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/04%20sd2.6%20talk.mp4"><img src="../../previews/seedance26-three-kids-whisper-blanket-tent.jpg" width="360"></a>
+
+字节官方用来展示对白表演的样片，30 秒 4K，纯文字生成。镜头几乎不动，靠眼神、停顿和手电光的形状表现每个孩子在想什么。每句台词都用引号写明。
+
+Seedance 2.6 · 文生视频 · 出处: [BytePlus: Seedance 2.6](https://ai.byteplus.com/en/activity/seedance2-6)
+
+[`dialogue`](tags.md#tag-dialogue) [`children`](tags.md#tag-children) [`handheld`](tags.md#tag-handheld) [`torchlight`](tags.md#tag-torchlight) [`acting`](tags.md#tag-acting)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Live action. Place a small handheld camera inside a tent made of one white cotton blanket, at the eye level of three twelve-year-olds seated cross-legged, knees touching. On the left, a Black boy with short curls, navy bomber and grey tee. In the centre, a freckled blond boy in a faded red hoodie over white. On the right, a girl with a chestnut bob and mustard cardigan over grey. One warm hand torch held low between them is the only light. Stay inside, on this side of their triangle. Natural American whispers, close enough to hear breath catch.
+
+Open wide enough for all three faces. The cotton sags onto the girl’s fringe. She lifts it, and the patch of light above them opens into a circle. She leans towards the blond boy. “Okay... how do you see the seasons? In your head.”
+
+Cut past her shoulder. His eyes follow the round edge of the light. “I see it... like a circle. Everything's all around me.” On the girl listening, let her gaze follow his round the tent.
+
+A breath from the left turns our attention to the boy in navy. He sights down a straight seam in the cloth just past the lens. “I see rails. A straight line. I'm walking along it...” He catches the other boy’s quizzical look and smiles. “I'm not on a train. I'm just... walking.”
+
+The blond boy turns right. “What about you?” Stay with the girl in silence as she looks up. Her grip relaxes, the fabric twists down gently and that round light now catches a curl of cotton. Move closer only when her voice drops. “I see... a spiral. It follows the sun. And every year... it gets longer... and longer.” Her eyes come back to her friends. Almost to herself, “And all the seasons I've had... I can see them behind me.” Hold her smile as the cloth settles back against her fringe. One soft piano note beneath the last words. Keep the seasons entirely in their eyes and voices. No cutaways, illustrations or text.
 ```
 
 </details>

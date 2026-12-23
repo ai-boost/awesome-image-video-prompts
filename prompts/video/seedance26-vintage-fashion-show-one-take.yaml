@@ -1,0 +1,33 @@
+id: seedance26-vintage-fashion-show-one-take
+title:
+  en: A vintage fashion show filmed in one take as the wind carries a scarf through three sets
+  zh: 一镜到底的复古时装秀，一阵风带着丝巾穿过三个场景
+model: Seedance 2.6
+mode: reference-to-video
+category: commercial
+tags:
+- fashion
+- one-take
+- tracking-shot
+- multi-character
+- reference-images
+source:
+  name: 'BytePlus: Seedance 2.6'
+  url: https://ai.byteplus.com/en/activity/seedance2-6
+  credit: ByteDance
+  captured: '2026-12-22'
+  posted: '2026-12-16'
+video: https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/05%20sd2.6-ad2.mp4
+notes:
+  en: ByteDance's showcase for camera movement, 24 s. One continuous take follows a crosswind through four sets and hands off from one model to the next. Uses three model portraits as @Image1 to @Image3, which ByteDance didn't publish.
+  zh: 字节官方用来展示运镜的样片，24 秒。一个连续长镜头跟着一阵横风穿过四个场景，跟拍对象从一位模特交接到下一位。用到三位模特的参考图（@Image1 到 @Image3），官方未公开。
+prompt: |
+  24 seconds, 16:9. A live-action vintage fashion show. Start with a handheld stabilizer inside a purple studio and follow a single crosswind through an outdoor work area, a blue studio and a red open-air runway. One continuous take. Keep each adult model’s face and hairstyle consistent. @Image1 shows the woman with amethyst earrings, dark purple hair in a high updo and a pleated purple dress. @Image2 shows the woman in a silver headband, black sunglasses, a one-shoulder cobalt gown and black gloves. @Image3 shows the blonde woman with freckles, red lipstick, a black velvet gown and a gold bow. Give each a distinct path so they never collide. Saturated hard light like a vintage color fashion editorial, bold graphic silhouettes, real skin and fabric.
+
+  A fan starts up. The camera moves briskly beside the model in purple. She squints into the wind with a smile, sweeps her arm up in a wide arc and releases a long, sheer purple scarf. The scarf floats along the top of the frame toward the studio door. Tilt up slightly to follow it and run through the open doorway. Keep the model in purple lowering her hand at the bottom of the frame as the model in blue steps onto a long blue carpet on the other side.
+
+  The view opens up. Huge white sails billow in the distance. Rows of set backs, scaffolding and fashion assistants stretch all the way to the sea in the sunlight. Track sideways at a run to keep up with the long, powerful strides of the model in blue. She half faces the wind and a row of highlights travels across her sunglasses. A hanging length of blue fabric beside her blows sharply to one side. In one motion she spreads her arms, glides two steps and stops cleanly before a white line on the ground, the corners of her mouth lifting. Sweep low over the rippling metallic pleats of her gown, then rise to her shoulder, pass her eyeline and move with her into a blue studio open on both sides.
+
+  At the far end of the blue studio, the blonde model approaches from outside. A two-meter-wide runway separates the two women. The model in blue exits on the left and exchanges a smile with the blonde on the right. Turn smoothly and follow close behind the blonde’s shoulder. She swings her black train free and strides down three broad steps to a vermilion runway facing the sea. Tall red flags on both sides snap in the wind. She reaches the end, hits the last downbeat and turns halfway toward us. The setting sun catches the gold bow. She smiles first and the crowd cheers.
+
+  During the final steps, move backwards and rise to an extreme wide shot. The connected purple, blue and red sets stretch along the same coast. Nearby footsteps and the same gust of wind carry through the take. The percussion grows denser until only the flags and crowd remain. Give the camera the natural rise and fall of walking. Keep both models visible during each handoff, with continuous space and movement. No cuts, mirrors, black frames, transformations, text or dialogue.
