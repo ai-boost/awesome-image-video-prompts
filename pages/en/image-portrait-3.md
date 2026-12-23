@@ -317,7 +317,7 @@ n=9
 <a id="gpt-image-2-6-japanese-woman-turn-wink-gif"></a>
 ### Woman in floral dress turns on a street
 
-<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-japanese-woman-turn-wink-gif.gif" width="360"></a>
+<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-japanese-woman-turn-wink-gif.jpg" width="360"></a>
 
 Naming the GIF format and giving a two-step action in order, turning and then winking at the camera, gives the model a clear motion arc in one short clip. The wink is hard to see in the output, so the turn carries most of the motion.
 
@@ -336,7 +336,7 @@ GPT Image 2.6 · Text-to-image · Source: [@koe_ai414 on X](https://x.com/koe_ai
 <a id="gpt-image-2-6-novel-character-gif"></a>
 ### Woman in grey shirt in a sunlit courtyard
 
-<a href="https://x.com/MrGafish/status/2118147815008518564"><img src="../../previews/gpt-image-2-6-novel-character-gif.gif" width="360"></a>
+<a href="https://x.com/MrGafish/status/2118147815008518564"><img src="../../previews/gpt-image-2-6-novel-character-gif.jpg" width="360"></a>
 
 The prompt quotes a novel's character description, giving concrete traits (fair skin, long hair, light makeup, a cool confident gaze, rolled sleeves, jeans and sneakers) instead of a generic portrait request. Opening with the GIF framing tells the model to animate one scene from the text.
 
