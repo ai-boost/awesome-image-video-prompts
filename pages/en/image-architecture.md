@@ -802,7 +802,7 @@ Plaque must be rendered in aesthetically in an artistic mythpunk style.
 <a id="gpt-image-2-6-osaka-castle-construction-gif"></a>
 ### Osaka Castle rising from stone base to full keep
 
-<a href="https://x.com/jammaru_lab/status/2118153279821787623"><img src="../../previews/gpt-image-2-6-osaka-castle-construction-gif.gif" width="360"></a>
+<a href="https://x.com/jammaru_lab/status/2118153279821787623"><img src="../../previews/gpt-image-2-6-osaka-castle-construction-gif.jpg" width="360"></a>
 
 A single short request for a build sequence lets the model choose the stages itself: stone base, white walls, then the green tiered roofs, with the camera and setting held fixed across frames. Naming a real landmark gives the model a known silhouette to build toward.
 

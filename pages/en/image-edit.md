@@ -1191,7 +1191,7 @@ GPT Image 2.6 · Edit · Source: [@mirai_ai2050 on X](https://x.com/mirai_ai2050
 <a id="gpt-image-2-6-red-suit-mv-gif"></a>
 ### Anime woman in red suit posing in MV style
 
-<a href="https://x.com/Ayu_AI_0912/status/2118138025024839939"><img src="../../previews/gpt-image-2-6-red-suit-mv-gif.gif" width="360"></a>
+<a href="https://x.com/Ayu_AI_0912/status/2118138025024839939"><img src="../../previews/gpt-image-2-6-red-suit-mv-gif.jpg" width="360"></a>
 
 A single short instruction plus one reference image is enough: the model keeps the character's outfit and styling consistent across four poses and a close-up. The high-contrast red-on-black palette gives the sequence its music-video feel.
 
@@ -1253,7 +1253,7 @@ Footwear: A pair of chunky platform ankle boots with matte sandy blue gray (#7F8
 <a id="gpt-image-2-6-woman-waving-winking-gif"></a>
 ### Smiling woman waves and winks at camera
 
-<a href="https://x.com/daifuku_ailover/status/2118224031518454108"><img src="../../previews/gpt-image-2-6-woman-waving-winking-gif.gif" width="360"></a>
+<a href="https://x.com/daifuku_ailover/status/2118224031518454108"><img src="../../previews/gpt-image-2-6-woman-waving-winking-gif.jpg" width="360"></a>
 
 The whole prompt is a one-line instruction that points at the attached portrait, so the model supplies the motion itself. A clean light background and a face that stays centered keep identity and hairstyle stable across the wave, smile and wink frames.
 
@@ -1314,7 +1314,7 @@ Inputs: [1](https://developers.openai.com/images/platform/guides/image-prompting
 <a id="gpt-image-2-6-orange-tabby-cat-gif"></a>
 ### Orange tabby cat sitting with tail curled
 
-<a href="https://x.com/siennatries/status/2118154286811267282"><img src="../../previews/gpt-image-2-6-orange-tabby-cat-gif.gif" width="360"></a>
+<a href="https://x.com/siennatries/status/2118154286811267282"><img src="../../previews/gpt-image-2-6-orange-tabby-cat-gif.jpg" width="360"></a>
 
 The prompt keeps the pose from the source line drawing fixed and adds small motion cues (tail sway, breathing, head turn) plus a seamless loop request, so the animation stays on one subject. A clean coloured background and soft natural light keep the loop simple to read.
 
