@@ -1,0 +1,28 @@
+id: muse-claymation-mice-steal-cheese-storyboard
+title:
+  en: Claymation mice steal cheese (storyboard)
+  zh: 黏土动画老鼠偷奶酪
+model: Muse Video 2.0
+mode: text-to-video
+category: anime
+tags:
+- claymation
+- storyboard
+- animals
+- comedy
+source:
+  name: '@AngryTomtweets on X'
+  url: https://x.com/AngryTomtweets/status/2133381742438584732
+  credit: AngryTomtweets
+  captured: '2026-12-21'
+  posted: '2026-12-17'
+video: https://x.com/AngryTomtweets/status/2133381742438584732
+notes:
+  en: Claymation mice steal cheese, written as a storyboard-style prompt with shot-by-shot action beats.
+  zh: 黏土动画老鼠偷奶酪，分镜式提示词，逐镜头写明动作节拍。
+prompt: |
+  Shoot the storyboard in Image 1 as a claymation film: 20 seconds, six shots, one for each numbered panel, in order. The look: handmade plasticine puppets with visible fingerprints and tool marks, animated frame by frame at 12 frames a second, glass bead eyes, a miniature kitchen set of painted wood and card with tiny real props, warm practical light from a stove's little glow and a moonlit window, real miniature depth of field. It should look like a handmade film that took a year to shoot, never like 3D animation. The storyboard itself never appears; from the first frame it is the finished film.
+  
+  1: a cosy kitchen at night, a fat tabby cat asleep in a basket by the stove, the camera pushing in slowly. 2: two small mice peek out of a hole in the skirting board, one tall and thin, one round. 3: they tiptoe past the sleeping cat's twitching whiskers. 4: on the kitchen table, the last wedge of cheese under a glass dome; the round mouse lifts the dome while the thin one slides the wedge out. 5: close on the cat: one eye opens. 6: the mice run for their hole with the wedge carried between them, and the cat's paw lands just too late; hold.
+  
+  Sound from the first frame to the last: the cat's slow snoring, a ticking clock, tiny pattering feet, the soft clink of the glass dome, a squeak; no music, no speech.
