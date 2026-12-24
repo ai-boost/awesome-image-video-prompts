@@ -186,7 +186,7 @@ Use @ image as the exact character design: long pale-blonde hair, grey eyes, Sly
 <a id="gpt-image-2-6-wrong-person-sticker-gif"></a>
 ### Chibi swordsman in straw hat shouts wrong person caption
 
-<a href="https://x.com/0xluffy_eth/status/2118235544459387112"><img src="../../previews/gpt-image-2-6-wrong-person-sticker-gif.gif" width="360"></a>
+<a href="https://x.com/0xluffy_eth/status/2118235544459387112"><img src="../../previews/gpt-image-2-6-wrong-person-sticker-gif.jpg" width="360"></a>
 
 The prompt locks the uploaded character reference for hair, colours and props, and fixes a pure white square canvas with a short loop. The theme slot takes one short meme line set in bold top text, which stays in the same place across frames.
 
@@ -1008,7 +1008,7 @@ Nano Banana 2 · Text-to-image · Source: [@Xaroon_x on X](https://x.com/Xaroon_
 <a id="gpt-image-2-6-blue-hair-chibi-eating-rice-gif"></a>
 ### Chibi character eating rice with chopsticks
 
-<a href="https://x.com/Gorden_Sun/status/2118166046175908016"><img src="../../previews/gpt-image-2-6-blue-hair-chibi-eating-rice-gif.gif" width="360"></a>
+<a href="https://x.com/Gorden_Sun/status/2118166046175908016"><img src="../../previews/gpt-image-2-6-blue-hair-chibi-eating-rice-gif.jpg" width="360"></a>
 
 Attach the character as a reference image and describe only the new action and the on-image text, so the design carries over while the model animates it. Asking for a GIF with exact text gives a short looping sequence with a steady background.
 
@@ -1027,7 +1027,7 @@ GPT Image 2.6 · Edit · Source: [@Gorden_Sun on X](https://x.com/Gorden_Sun/sta
 <a id="gpt-image-2-6-fish-girl-dozes-off"></a>
 ### Chibi fish girl dozes off at keyboard
 
-<a href="https://x.com/op7418/status/2118181775688241456"><img src="../../previews/gpt-image-2-6-fish-girl-dozes-off.gif" width="360"></a>
+<a href="https://x.com/op7418/status/2118181775688241456"><img src="../../previews/gpt-image-2-6-fish-girl-dozes-off.jpg" width="360"></a>
 
 Two reference images lock the character design, and a fixed camera with a top caption slot keeps the layout steady across frames. The action is one escalating beat (eyes close, head drops, a zzz appears) that ends where it began so it loops, and the theme line is a fill-in slot that can take any meme.
 
@@ -1933,7 +1933,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 <a id="gpt-image-2-6-tanjiro-water-slash-gif"></a>
 ### Pixel art Tanjiro water strike loop
 
-<a href="https://x.com/Mayz1169/status/2118245929505669260"><img src="../../previews/gpt-image-2-6-tanjiro-water-slash-gif.gif" width="360"></a>
+<a href="https://x.com/Mayz1169/status/2118245929505669260"><img src="../../previews/gpt-image-2-6-tanjiro-water-slash-gif.jpg" width="360"></a>
 
 A reference image locks the character across frames, and the move is split into ready, wind up, strike, follow through and back to ready beats on a fixed camera with a shared ground line. Matching first and last frames make the GIF loop cleanly.
 
@@ -2147,7 +2147,7 @@ Happy Victory Monday 🙌🏻
 <a id="gpt-image-2-6-schoolgirl-reference-dance-gif"></a>
 ### School uniform character dancing in four frames
 
-<a href="https://x.com/munou_ac/status/2118220485150535796"><img src="../../previews/gpt-image-2-6-schoolgirl-reference-dance-gif.gif" width="360"></a>
+<a href="https://x.com/munou_ac/status/2118220485150535796"><img src="../../previews/gpt-image-2-6-schoolgirl-reference-dance-gif.jpg" width="360"></a>
 
 A short instruction that points to the reference image keeps the character's outfit, hair and proportions fixed across frames. The words dance and GIF are enough for the model to choose the motion, so no pose list is needed.
 
@@ -2213,7 +2213,7 @@ A collectible fuzzy designer-toy scene where $ SUBJECT becomes soft, expressive,
 <a id="gpt-image-2-6-chibi-cheongsam-girl-gif"></a>
 ### Chibi cheongsam girl performs a cute jump sequence
 
-<a href="https://x.com/shinshin86/status/2118225428976705908"><img src="../../previews/gpt-image-2-6-chibi-cheongsam-girl-gif.gif" width="360"></a>
+<a href="https://x.com/shinshin86/status/2118225428976705908"><img src="../../previews/gpt-image-2-6-chibi-cheongsam-girl-gif.jpg" width="360"></a>
 
 Attach the character as the second image and keep the instruction short. The model keeps the outfit and hairstyle from the reference while choosing its own cute motion, so the frames stay consistent.
 
@@ -2232,7 +2232,7 @@ GPT Image 2.6 · Edit · Source: [@shinshin86 on X](https://x.com/shinshin86/sta
 <a id="gpt-image-2-6-anime-mage-wink-gif"></a>
 ### Anime mage winks and smiles in animated loop
 
-<a href="https://x.com/uzuyanurp/status/2118133109980041703"><img src="../../previews/gpt-image-2-6-anime-mage-wink-gif.gif" width="360"></a>
+<a href="https://x.com/uzuyanurp/status/2118133109980041703"><img src="../../previews/gpt-image-2-6-anime-mage-wink-gif.jpg" width="360"></a>
 
 The reference image is the only input, and the prompt locks face, hair, costume and accessories while fixing the camera and background. The six-step expression sequence with fixed frame timing and a no-text rule keeps the loop stable.
 
@@ -2299,7 +2299,7 @@ A hyperrealistic, detailed close-up photograph of a meticulously crafted stop-mo
 <a id="gpt-image-2-6-dancing-frog-top-hat"></a>
 ### Dancing cartoon frog in a top hat
 
-<a href="https://x.com/princess414141/status/2118144125354877152"><img src="../../previews/gpt-image-2-6-dancing-frog-top-hat.gif" width="360"></a>
+<a href="https://x.com/princess414141/status/2118144125354877152"><img src="../../previews/gpt-image-2-6-dancing-frog-top-hat.jpg" width="360"></a>
 
 The prompt names one subject and its prop, then fixes the on-image text to a position, so the wording stays the same across frames while only the frog's pose changes. The loop reads as motion because the text anchors the frame.
 
@@ -2342,7 +2342,7 @@ GPT Image 2.6 · Edit · Source: [@kabumira862571 on X](https://x.com/kabumira86
 <a id="gpt-image-2-6-waving-laughing-character-gif"></a>
 ### Cartoon character waves and laughs in GIF
 
-<a href="https://x.com/okan_aitool/status/2118201578406772887"><img src="../../previews/gpt-image-2-6-waving-laughing-character-gif.gif" width="360"></a>
+<a href="https://x.com/okan_aitool/status/2118201578406772887"><img src="../../previews/gpt-image-2-6-waving-laughing-character-gif.jpg" width="360"></a>
 
 The prompt names only the existing character and the two actions, so the model keeps the character's design and animates the wave and the smile across frames. No camera or timing terms are needed.
 
@@ -2361,7 +2361,7 @@ GPT Image 2.6 · Edit · Source: [@okan_aitool on X](https://x.com/okan_aitool/s
 <a id="gpt-image-2-6-pixel-hero-sword-swing-gif"></a>
 ### Pixel art hero swinging glowing sword
 
-<a href="https://x.com/YaReYaRu30Life/status/2118166505603153922"><img src="../../previews/gpt-image-2-6-pixel-hero-sword-swing-gif.gif" width="360"></a>
+<a href="https://x.com/YaReYaRu30Life/status/2118166505603153922"><img src="../../previews/gpt-image-2-6-pixel-hero-sword-swing-gif.jpg" width="360"></a>
 
 Asking for a GIF directly and fixing the style as pixel art keeps the character consistent across frames. The glowing effect is described as a separate element on the sword, so the swing reads clearly as motion.
 
@@ -2381,7 +2381,7 @@ GIFを作成。ドット絵の勇者。
 <a id="gpt-image-2-6-chibi-boy-sticker-set"></a>
 ### Cartoon boy in twelve expression stickers with captions
 
-<a href="https://x.com/ai_bange/status/2118339480365277460"><img src="../../previews/gpt-image-2-6-chibi-boy-sticker-set.gif" width="360"></a>
+<a href="https://x.com/ai_bange/status/2118339480365277460"><img src="../../previews/gpt-image-2-6-chibi-boy-sticker-set.jpg" width="360"></a>
 
 Uploading one photo as the reference and listing twelve moods with an action for each keeps the character consistent across the set. Captions are written per pose and placed beside the head so the text stays readable and does not cover the face.
 
@@ -2458,7 +2458,7 @@ GPT Image 2.6 · Edit · Source: [@ai_bange on X](https://x.com/ai_bange/status/
 <a id="gpt-image-2-6-pixel-character-bolt-blast-gif"></a>
 ### Pixel man blasts nuts and bolts with purple lightning
 
-<a href="https://x.com/YaReYaRu30Life/status/2118167174053597233"><img src="../../previews/gpt-image-2-6-pixel-character-bolt-blast-gif.gif" width="360"></a>
+<a href="https://x.com/YaReYaRu30Life/status/2118167174053597233"><img src="../../previews/gpt-image-2-6-pixel-character-bolt-blast-gif.jpg" width="360"></a>
 
 Attaching a three-view character sheet as the reference keeps the design consistent across frames, and one line sets both the effect color and the action. The frames follow a clear beat: wind-up, lightning release, parts flying, then dust settling.
 
@@ -2477,7 +2477,7 @@ GPT Image 2.6 · Edit · Source: [@YaReYaRu30Life on X](https://x.com/YaReYaRu30
 <a id="gpt-image-2-6-diligent-bee-daily-checkin-gif"></a>
 ### Cartoon bee posts to X for daily check-in
 
-<a href="https://x.com/MrGafish/status/2118217749680025722"><img src="../../previews/gpt-image-2-6-diligent-bee-daily-checkin-gif.gif" width="360"></a>
+<a href="https://x.com/MrGafish/status/2118217749680025722"><img src="../../previews/gpt-image-2-6-diligent-bee-daily-checkin-gif.jpg" width="360"></a>
 
 A short Chinese brief names the format (GIF), the platform (X) and the meaning, and leaves the bee, props and caption to the model. The four frames repeat the same posting action, which keeps the loop steady.
 
@@ -2496,7 +2496,7 @@ GPT Image 2.6 · Text-to-image · Source: [@MrGafish on X](https://x.com/MrGafis
 <a id="gpt-image-2-6-whale-girl-eating-rice-gif"></a>
 ### Chibi whale girl eating rice from a bowl
 
-<a href="https://x.com/gantrols/status/2118147326351159730"><img src="../../previews/gpt-image-2-6-whale-girl-eating-rice-gif.gif" width="360"></a>
+<a href="https://x.com/gantrols/status/2118147326351159730"><img src="../../previews/gpt-image-2-6-whale-girl-eating-rice-gif.jpg" width="360"></a>
 
 A character reference image is attached, so the design stays the same across frames and the short prompt only has to name the subject and the eating action. Keeping the instruction minimal lets the reference drive the look of the animation.
 
@@ -2515,7 +2515,7 @@ Create a GIF of 鲸鱼娘干白饭饭，附图是人物形象参考图
 <a id="gpt-image-2-6-white-dog-heart-loop-gif"></a>
 ### Fluffy white line-art dog with a floating heart
 
-<a href="https://x.com/CalosLaw/status/2118199125707547102"><img src="../../previews/gpt-image-2-6-white-dog-heart-loop-gif.gif" width="360"></a>
+<a href="https://x.com/CalosLaw/status/2118199125707547102"><img src="../../previews/gpt-image-2-6-white-dog-heart-loop-gif.jpg" width="360"></a>
 
 Each motion is written as a small visible action (sway side to side, wag tail, smile with closed eyes, heart above head), so the frames stay readable at sticker size. The flat pure white background and the seamless loop and square framing instructions keep the animation consistent from frame to frame.
 
@@ -2534,7 +2534,7 @@ GPT Image 2.6 · Text-to-image · Source: [@CalosLaw on X](https://x.com/CalosLa
 <a id="gpt-image-2-6-claymation-kitten-ball-pit-gif"></a>
 ### Claymation kitten playing in a ball pit
 
-<a href="https://x.com/dreamwieber/status/2118191599872344467"><img src="../../previews/gpt-image-2-6-claymation-kitten-ball-pit-gif.gif" width="360"></a>
+<a href="https://x.com/dreamwieber/status/2118191599872344467"><img src="../../previews/gpt-image-2-6-claymation-kitten-ball-pit-gif.jpg" width="360"></a>
 
 The prompt names the medium (claymation) and the scene in one short line, and asks for an animated GIF, so the model picks the style and the playful motion itself. Adding a camera angle or frame count would give more control.
 
@@ -2613,7 +2613,7 @@ No text, captions, speech bubbles, numbering, logos, or watermarks.
 <a id="gpt-image-2-6-monkey-lantern-looping-gif"></a>
 ### Monkey in hooded coat holding a lantern
 
-<a href="https://developers.openai.com/api/docs/guides/image-prompting#generate-a-looping-gif"><img src="../../previews/gpt-image-2-6-monkey-lantern-looping-gif.gif" width="360"></a>
+<a href="https://developers.openai.com/api/docs/guides/image-prompting#generate-a-looping-gif"><img src="../../previews/gpt-image-2-6-monkey-lantern-looping-gif.jpg" width="360"></a>
 
 Locking the camera and describing one lift, look, blink and return arc from a fixed start pose makes the motion close cleanly into a loop. Naming the coat, lantern and cabin keeps the subject consistent across frames.
 
@@ -2632,7 +2632,7 @@ A little monkey in an olive-green hooded coat stands in a snowy pine forest at d
 <a id="gpt-image-2-6-orange-cat-goodnight-gif"></a>
 ### Orange cat yawns, hugs moon pillow under blanket
 
-<a href="https://x.com/eeseverlasting/status/2118248165396848968"><img src="../../previews/gpt-image-2-6-orange-cat-goodnight-gif.gif" width="360"></a>
+<a href="https://x.com/eeseverlasting/status/2118248165396848968"><img src="../../previews/gpt-image-2-6-orange-cat-goodnight-gif.jpg" width="360"></a>
 
 A short instruction plus one attached photo lets the model invent the story beats from yawn to sleep while keeping the character consistent. The Japanese phrase is named as the goal, so it appears as on-screen text in the final frame.
 
@@ -2651,7 +2651,7 @@ GPT Image 2.6 · Edit · Source: [@eeseverlasting on X](https://x.com/eeseverlas
 <a id="gpt-image-2-6-robot-accidental-selfie-gif"></a>
 ### Robot selfie with blinking eyes and hand gesture
 
-<a href="https://x.com/nixus404/status/2118180448840872167"><img src="../../previews/gpt-image-2-6-robot-accidental-selfie-gif.gif" width="360"></a>
+<a href="https://x.com/nixus404/status/2118180448840872167"><img src="../../previews/gpt-image-2-6-robot-accidental-selfie-gif.jpg" width="360"></a>
 
 The framing as an accidental selfie sets a handheld, close-up point of view, so the robot fills the frame and its small reactions read as casual. Making the subject the model itself gives the character a consistent identity across frames.
 
@@ -2670,7 +2670,7 @@ Create an animated GIF of yourself, as if you were taking an accidental selfie w
 <a id="gpt-image-2-6-robot-pouring-coffee-gif"></a>
 ### Cute robot pouring coffee into a cup
 
-<a href="https://x.com/sousoccer6/status/2118210705585537226"><img src="../../previews/gpt-image-2-6-robot-pouring-coffee-gif.gif" width="360"></a>
+<a href="https://x.com/sousoccer6/status/2118210705585537226"><img src="../../previews/gpt-image-2-6-robot-pouring-coffee-gif.jpg" width="360"></a>
 
 A one-line subject and action in Japanese is enough, since the model supplies the cafe setting, props and pouring motion. The frames keep the robot's face and apron consistent so the animation reads as one continuous shot.
 
