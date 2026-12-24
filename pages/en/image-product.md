@@ -1466,7 +1466,7 @@ Prompt: 2x2 grid, modify this prompt do this for 4 famous founding fathers, 2x2 
 <a id="gpt-image-2-6-idiom-riddle-ceramic-shelf-gif"></a>
 ### Four glossy ceramic toys on a blue shelf
 
-<a href="https://x.com/GeekCatX/status/2118160560290480519"><img src="../../previews/gpt-image-2-6-idiom-riddle-ceramic-shelf-gif.gif" width="360"></a>
+<a href="https://x.com/GeekCatX/status/2118160560290480519"><img src="../../previews/gpt-image-2-6-idiom-riddle-ceramic-shelf-gif.jpg" width="360"></a>
 
 A fixed camera and one shared master layer keep the text and scene still while only one figure hops in each 0.75 second segment. Stating the left-to-right order, the timeline, and the rule that only one object moves at a time makes the loop readable.
 
