@@ -802,7 +802,7 @@ Plaque must be rendered in aesthetically in an artistic mythpunk style.
 <a id="gpt-image-2-6-osaka-castle-construction-gif"></a>
 ### 大阪城从石垣逐层建成天守阁
 
-<a href="https://x.com/jammaru_lab/status/2118153279821787623"><img src="../../previews/gpt-image-2-6-osaka-castle-construction-gif.gif" width="360"></a>
+<a href="https://x.com/jammaru_lab/status/2118153279821787623"><img src="../../previews/gpt-image-2-6-osaka-castle-construction-gif.jpg" width="360"></a>
 
 只用一句简短的中文请求描述建造过程，模型会自行安排阶段：先石垣，再白墙，最后绿瓦天守阁，镜头和场景在各帧保持不变。指定真实地标，让模型有明确的轮廓可以逐步趋近。
 

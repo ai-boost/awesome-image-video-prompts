@@ -1982,7 +1982,7 @@ SEMANTIC_VARIABLES (AI infers from {{SUBJECT}}):
 <a id="gpt-image-2-6-pixel-jungle-radar-outpost-gif"></a>
 ### 像素风丛林哨站，卫星天线扫描循环动画
 
-<a href="https://x.com/dextune/status/2118523179702624694"><img src="../../previews/gpt-image-2-6-pixel-jungle-radar-outpost-gif.gif" width="360"></a>
+<a href="https://x.com/dextune/status/2118523179702624694"><img src="../../previews/gpt-image-2-6-pixel-jungle-radar-outpost-gif.jpg" width="360"></a>
 
 用 4×4 精灵图排列 16 帧、每帧约 200 毫秒，并固定镜头，使画面成为无缝循环。提示词把雷达光束、摆动绳索、飞鸟和小生物等动态元素逐一列出，同时固定建筑和树木位置，让画面在各帧之间保持稳定。
 
@@ -2175,7 +2175,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 <a id="gpt-image-2-6-tom-and-jerry-cheese-chase"></a>
 ### 杰瑞抢走奶酪，汤姆跃起追赶
 
-<a href="https://x.com/MrDasCreates/status/2118590560701481017"><img src="../../previews/gpt-image-2-6-tom-and-jerry-cheese-chase.gif" width="360"></a>
+<a href="https://x.com/MrDasCreates/status/2118590560701481017"><img src="../../previews/gpt-image-2-6-tom-and-jerry-cheese-chase.jpg" width="360"></a>
 
 按秒分段写出的分镜节拍让模型按顺序生成动作，挤压拉伸和滑稽打闹的明确提示带出夸张的卡通表演。固定1080×1080方形画幅和无缝循环的要求让GIF构图保持稳定。
 
@@ -2225,7 +2225,7 @@ TECHNICAL REQUIREMENTS:
 <a id="gpt-image-2-6-sheep-girl-chat-banner-gif"></a>
 ### 两行活动标题动图，配挥手的小羊少女
 
-<a href="https://x.com/iidaatcnt/status/2118218668408746367"><img src="../../previews/gpt-image-2-6-sheep-girl-chat-banner-gif.gif" width="360"></a>
+<a href="https://x.com/iidaatcnt/status/2118218668408746367"><img src="../../previews/gpt-image-2-6-sheep-girl-chat-banner-gif.jpg" width="360"></a>
 
 提示词直接写出画面上要显示的完整文字并指定两行排版，文字内容因此保持准确。角色、姿势和对话框样式交给模型决定，所以一句话即可。
 
@@ -2244,7 +2244,7 @@ GPT Image 2.6 · 文生图 · 出处: [@iidaatcnt on X](https://x.com/iidaatcnt/
 <a id="gpt-image-2-6-this-is-fine-dog-gif"></a>
 ### 卡通狗在着火的房间里继续喝茶
 
-<a href="https://x.com/shitunote/status/2118187063241777311"><img src="../../previews/gpt-image-2-6-this-is-fine-dog-gif.gif" width="360"></a>
+<a href="https://x.com/shitunote/status/2118187063241777311"><img src="../../previews/gpt-image-2-6-this-is-fine-dog-gif.jpg" width="360"></a>
 
 提示词按顺序写出四个情绪节拍：平静喝茶、察觉不对、慌张、再假装没事，画面也基本按这个顺序推进。同时写明帧数、扁平插画风格和无缝循环，让动作范围可控、结果更稳定。
 
