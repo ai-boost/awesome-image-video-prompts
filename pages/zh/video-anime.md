@@ -1,6 +1,6 @@
 # 动漫与动画
 
-[返回目录](../../README_zh.md) · 全部 85 条 · **1** · [2](video-anime-2.md)
+[返回目录](../../README_zh.md) · 全部 86 条 · **1** · [2](video-anime-2.md)
 
 <a id="seedance-two-friends-bedsheet-ghost-prank"></a>
 ### 手机镜头拍下两个朋友和床单鬼的恶作剧
@@ -3362,6 +3362,29 @@ Edit @Video 1 by transforming the entire video into the felt style shown in @Ima
 </details>
 
 输入素材: [1](https://static-12.klingai-cdn-aws.com/kling-blog/file_by_url/df26de15d0723c4dc3063da47dea63cdffa4310fbfe00165f12034dca85e358d.png) · [2](https://static-53.klingai-cdn-aws.com/kling-blog/presigned_url/243e4698-e9f5-4192-bdf5-c3aa01bbd121_1-1-1.mov)
+
+<a id="muse-claymation-mice-steal-cheese-storyboard"></a>
+### 黏土动画老鼠偷奶酪
+
+<a href="https://x.com/AngryTomtweets/status/2133381742438584732"><img src="../../previews/muse-claymation-mice-steal-cheese-storyboard.jpg" width="360"></a>
+
+黏土动画老鼠偷奶酪，分镜式提示词，逐镜头写明动作节拍。
+
+Muse Video 2.0 · 文生视频 · 出处: [@AngryTomtweets on X](https://x.com/AngryTomtweets/status/2133381742438584732)
+
+[`claymation`](tags.md#tag-claymation) [`storyboard`](tags.md#tag-storyboard) [`animals`](tags.md#tag-animals) [`comedy`](tags.md#tag-comedy)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Shoot the storyboard in Image 1 as a claymation film: 20 seconds, six shots, one for each numbered panel, in order. The look: handmade plasticine puppets with visible fingerprints and tool marks, animated frame by frame at 12 frames a second, glass bead eyes, a miniature kitchen set of painted wood and card with tiny real props, warm practical light from a stove's little glow and a moonlit window, real miniature depth of field. It should look like a handmade film that took a year to shoot, never like 3D animation. The storyboard itself never appears; from the first frame it is the finished film.
+
+1: a cosy kitchen at night, a fat tabby cat asleep in a basket by the stove, the camera pushing in slowly. 2: two small mice peek out of a hole in the skirting board, one tall and thin, one round. 3: they tiptoe past the sleeping cat's twitching whiskers. 4: on the kitchen table, the last wedge of cheese under a glass dome; the round mouse lifts the dome while the thin one slides the wedge out. 5: close on the cat: one eye opens. 6: the mice run for their hole with the wedge carried between them, and the cat's paw lands just too late; hold.
+
+Sound from the first frame to the last: the cat's slow snoring, a ticking clock, tiny pattering feet, the soft clink of the glass dome, a squeak; no music, no speech.
+```
+
+</details>
 
 <a id="omni-quantum-explainer"></a>
 ### 孔版印刷扁平风，讲清量子计算
