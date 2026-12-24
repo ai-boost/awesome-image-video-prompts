@@ -1,6 +1,6 @@
 # 动物与萌宠
 
-[返回目录](../../README_zh.md) · 全部 42 条
+[返回目录](../../README_zh.md) · 全部 45 条
 
 <a id="h3-tom-jerry-mac-desktop-icon-chaos"></a>
 ### 汤姆一个个把掉落的桌面图标放回原位
@@ -1103,6 +1103,68 @@ Seedance 2.5 · 文生视频 · 出处: [@laviniavelle on X](https://x.com/lavin
 
 </details>
 
+<a id="seedance-baby-otter-ice-cream-forest"></a>
+### 小水獭和蓝色小生物分享冰淇淋
+
+<a href="https://x.com/Zarnab_with_Ai/status/2097643808620196091"><img src="../../previews/seedance-baby-otter-ice-cream-forest.jpg" width="360"></a>
+
+用编号分镜列出场景，并固定角色外形描述，使小水獭在各个镜头中保持一致。每个镜头都写明镜头运动和光线，如逆光黄金时段的光斑与低角度特写，结尾的排除项列表则去掉文字和多余角色。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2097643808620196091) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`otter`](tags.md#tag-otter) [`3d-animation`](tags.md#tag-3d-animation) [`golden-hour`](tags.md#tag-golden-hour) [`friendship`](tags.md#tag-friendship)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated short film featuring an adorable chubby baby otter in a beautiful sunlit forest.
+
+The main character is a tiny, fluffy brown otter with a round face, large glossy expressive eyes, soft pink cheeks, a tiny black nose, and a small blue scarf tied around its neck. The character has extremely cute, childlike proportions and soft detailed fur.
+
+Scene 1: The video opens in a peaceful woodland during golden hour. Warm sunlight shines through lush green tree leaves, creating beautiful soft bokeh and volumetric light rays. The baby otter is sitting on a large tree branch, playfully holding a pink-and-white ice cream cone. It happily licks the ice cream and enjoys it with an innocent, joyful expression.
+
+Scene 2: Show a close-up of the otter's adorable face as it smiles and enjoys the ice cream. Emphasize its sparkling eyes, rosy cheeks, tiny mouth, detailed soft fur, and charming facial expressions.
+
+Scene 3: The otter climbs down from the tree and playfully moves through the sunny forest. Use smooth, natural character animation and gentle camera movement. The environment should feel magical, warm, peaceful, and wholesome.
+
+Scene 4: On the grassy forest floor, the otter discovers a tiny round pale-blue fluffy creature resting among the plants. The blue creature has soft fur, big expressive eyes, a small round body, and an innocent adorable appearance.
+
+Scene 5: The otter approaches the blue creature while holding its ice cream cone. They look at each other curiously and warmly. The otter happily offers the ice cream to its new friend.
+
+Scene 6: Show both characters sitting together in the grass, sharing the ice cream and enjoying a sweet friendship moment. Small flowers and petals gently float through the air around them. Warm golden sunlight filters through the trees, creating a dreamy cinematic atmosphere.
+
+Scene 7: End with a close-up of the happy otter holding the ice cream cone toward the camera, smiling with its eyes closed and rosy cheeks, while the little blue friend happily appears in the background.
+
+Visual style: high-end cinematic 3D animation, adorable family-friendly character design, soft realistic fur, expressive faces, detailed natural environment, warm golden-hour lighting, shallow depth of field, beautiful bokeh, volumetric sunlight, soft shadows, smooth fluid animation, cinematic camera movements, emotional storytelling, polished animated-film quality.
+
+Camera: cinematic establishing shots, smooth tracking shots, gentle dolly movements, close-up facial shots, low-angle character shots, and soft depth-of-field transitions.
+
+Mood: cute, joyful, wholesome, innocent, warm, magical, heartwarming friendship.
+
+No text, no subtitles, no watermark, no logos, no distorted anatomy, no extra characters.
+```
+
+</details>
+
+<a id="seedance-beaver-blue-fruit-crocodile"></a>
+### 河狸吃蓝果遇见鳄鱼
+
+<a href="https://x.com/Zarnab_with_Ai/status/2101851352666452327"><img src="../../previews/seedance-beaver-blue-fruit-crocodile.jpg" width="360"></a>
+
+提示词先锁定一个安静的河边场景，再给出一个有趣的动作点：鳄鱼从水里慢慢靠近，让角色的反应有明确起因。浅景深、电影感运镜等光线和镜头词让整段 3D 画面质感保持一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2101851352666452327) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`animal`](tags.md#tag-animal) [`humor`](tags.md#tag-humor) [`pixar-style`](tags.md#tag-pixar-style)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a cute, funny, cinematic 3D animated scene in a realistic cartoon style. A small, adorable brown beaver-like animal is sitting beside a calm river in a lush tropical forest, happily holding and eating a small blue fruit. A curious crocodile slowly approaches from the water behind it, creating a playful and suspenseful moment. The crocodile and the little animal interact in a humorous, harmless way, with exaggerated facial expressions and comedic reactions. Show the animal laughing, moving naturally, and reacting to the crocodile while maintaining a cute and wholesome atmosphere. Beautiful natural daylight, realistic water reflections, detailed fur and skin textures, expressive eyes, cinematic camera movement, shallow depth of field, vibrant colors, smooth character animation, high-quality 3D rendering, Pixar-inspired family-friendly animation, 4K, cinematic composition.
+```
+
+</details>
+
 <a id="seedance-bunnies-sofa-kiss-hug"></a>
 ### 两只毛茸茸的小兔子在沙发上亲吻
 
@@ -1766,6 +1828,29 @@ After finally catching the chicken, they laugh, exchange a few words, and she co
 Natural audio only: chicken clucks, footsteps, laughter, wing flaps, wind, birds, gate creaks, distant bicycle bells and casual dialogue. No music or narration.
 
 Negative prompt: No anime, CGI, plastic skin, robotic movement, impossible physics, floating objects, teleportation, distorted hands, extra fingers, duplicated people or chickens, chicken morphing, changing faces or outfits, exaggerated camera movement, commercial look, subtitles, logos or watermark.
+```
+
+</details>
+
+<a id="seedance-kittens-share-rose-sunset-beach"></a>
+### 橙色小猫在夕阳海滩献上玫瑰
+
+<a href="https://x.com/Zarnab_with_Ai/status/2101633366311219260"><img src="../../previews/seedance-kittens-share-rose-sunset-beach.jpg" width="360"></a>
+
+提示词把故事写成赠花、接受、靠近相拥的动作顺序，光线、镜头和质感等风格词单独列在后面，动作因此清晰可读。开头就固定竖屏 9:16 以及毛色和夕阳等细节，主体和配色更稳定。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2101633366311219260) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`kittens`](tags.md#tag-kittens) [`beach`](tags.md#tag-beach) [`sunset`](tags.md#tag-sunset) [`romance`](tags.md#tag-romance)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A heartwarming cinematic scene of two adorable fluffy kittens sitting together on a peaceful sandy beach at golden sunset. One kitten has soft orange fur and the other has pure white fluffy fur. The orange kitten gently holds a beautiful red rose and slowly offers it to the white kitten. The white kitten accepts the rose with a sweet, surprised expression. They look at each other affectionately, then move closer and cuddle together in a tender, romantic moment.
+
+Warm golden-hour sunlight, glowing orange sky, calm ocean waves in the background, soft reflections of the sunset on the water, gentle sea breeze, detailed sand texture, natural kitten movements, expressive faces, adorable emotional storytelling, cinematic composition, shallow depth of field, soft dreamy lighting, ultra-realistic fluffy fur, photorealistic quality, smooth camera movement, 4K, vertical 9:16.
+
+No text, no subtitles, no watermark.
 ```
 
 </details>

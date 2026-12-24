@@ -1,0 +1,49 @@
+id: seedance-baby-otter-ice-cream-forest
+title:
+  en: Baby otter shares ice cream with blue creature
+  zh: 小水獭和蓝色小生物分享冰淇淋
+model: Seedance 2.5
+mode: text-to-video
+category: animal
+tags:
+- otter
+- 3d-animation
+- golden-hour
+- friendship
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2097643808620196091
+  credit: Zarnab_with_Ai
+  captured: '2026-12-24'
+  posted: '2026-09-09'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2097643808620196091
+notes:
+  en: A numbered scene list with a locked character description keeps the otter consistent from shot to shot. Each shot names its camera move and lighting, such as backlit golden hour bokeh and low angle close ups, and a closing list of exclusions removes text and extra characters.
+  zh: 用编号分镜列出场景，并固定角色外形描述，使小水獭在各个镜头中保持一致。每个镜头都写明镜头运动和光线，如逆光黄金时段的光斑与低角度特写，结尾的排除项列表则去掉文字和多余角色。
+prompt: |
+  Create a heartwarming cinematic 3D animated short film featuring an adorable chubby baby otter in a beautiful sunlit forest.
+
+  The main character is a tiny, fluffy brown otter with a round face, large glossy expressive eyes, soft pink cheeks, a tiny black nose, and a small blue scarf tied around its neck. The character has extremely cute, childlike proportions and soft detailed fur.
+
+  Scene 1: The video opens in a peaceful woodland during golden hour. Warm sunlight shines through lush green tree leaves, creating beautiful soft bokeh and volumetric light rays. The baby otter is sitting on a large tree branch, playfully holding a pink-and-white ice cream cone. It happily licks the ice cream and enjoys it with an innocent, joyful expression.
+
+  Scene 2: Show a close-up of the otter's adorable face as it smiles and enjoys the ice cream. Emphasize its sparkling eyes, rosy cheeks, tiny mouth, detailed soft fur, and charming facial expressions.
+
+  Scene 3: The otter climbs down from the tree and playfully moves through the sunny forest. Use smooth, natural character animation and gentle camera movement. The environment should feel magical, warm, peaceful, and wholesome.
+
+  Scene 4: On the grassy forest floor, the otter discovers a tiny round pale-blue fluffy creature resting among the plants. The blue creature has soft fur, big expressive eyes, a small round body, and an innocent adorable appearance.
+
+  Scene 5: The otter approaches the blue creature while holding its ice cream cone. They look at each other curiously and warmly. The otter happily offers the ice cream to its new friend.
+
+  Scene 6: Show both characters sitting together in the grass, sharing the ice cream and enjoying a sweet friendship moment. Small flowers and petals gently float through the air around them. Warm golden sunlight filters through the trees, creating a dreamy cinematic atmosphere.
+
+  Scene 7: End with a close-up of the happy otter holding the ice cream cone toward the camera, smiling with its eyes closed and rosy cheeks, while the little blue friend happily appears in the background.
+
+  Visual style: high-end cinematic 3D animation, adorable family-friendly character design, soft realistic fur, expressive faces, detailed natural environment, warm golden-hour lighting, shallow depth of field, beautiful bokeh, volumetric sunlight, soft shadows, smooth fluid animation, cinematic camera movements, emotional storytelling, polished animated-film quality.
+
+  Camera: cinematic establishing shots, smooth tracking shots, gentle dolly movements, close-up facial shots, low-angle character shots, and soft depth-of-field transitions.
+
+  Mood: cute, joyful, wholesome, innocent, warm, magical, heartwarming friendship.
+
+  No text, no subtitles, no watermark, no logos, no distorted anatomy, no extra characters.

@@ -1,6 +1,6 @@
 # Animals and pets
 
-[Back to the list](../../README.md) · All 42 entries
+[Back to the list](../../README.md) · All 45 entries
 
 <a id="h3-tom-jerry-mac-desktop-icon-chaos"></a>
 ### Tom restores fallen desktop icons one by one
@@ -1103,6 +1103,68 @@ Seedance 2.5 · Text-to-video · Source: [@laviniavelle on X](https://x.com/lavi
 
 </details>
 
+<a id="seedance-baby-otter-ice-cream-forest"></a>
+### Baby otter shares ice cream with blue creature
+
+<a href="https://x.com/Zarnab_with_Ai/status/2097643808620196091"><img src="../../previews/seedance-baby-otter-ice-cream-forest.jpg" width="360"></a>
+
+A numbered scene list with a locked character description keeps the otter consistent from shot to shot. Each shot names its camera move and lighting, such as backlit golden hour bokeh and low angle close ups, and a closing list of exclusions removes text and extra characters.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2097643808620196091) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`otter`](tags.md#tag-otter) [`3d-animation`](tags.md#tag-3d-animation) [`golden-hour`](tags.md#tag-golden-hour) [`friendship`](tags.md#tag-friendship)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated short film featuring an adorable chubby baby otter in a beautiful sunlit forest.
+
+The main character is a tiny, fluffy brown otter with a round face, large glossy expressive eyes, soft pink cheeks, a tiny black nose, and a small blue scarf tied around its neck. The character has extremely cute, childlike proportions and soft detailed fur.
+
+Scene 1: The video opens in a peaceful woodland during golden hour. Warm sunlight shines through lush green tree leaves, creating beautiful soft bokeh and volumetric light rays. The baby otter is sitting on a large tree branch, playfully holding a pink-and-white ice cream cone. It happily licks the ice cream and enjoys it with an innocent, joyful expression.
+
+Scene 2: Show a close-up of the otter's adorable face as it smiles and enjoys the ice cream. Emphasize its sparkling eyes, rosy cheeks, tiny mouth, detailed soft fur, and charming facial expressions.
+
+Scene 3: The otter climbs down from the tree and playfully moves through the sunny forest. Use smooth, natural character animation and gentle camera movement. The environment should feel magical, warm, peaceful, and wholesome.
+
+Scene 4: On the grassy forest floor, the otter discovers a tiny round pale-blue fluffy creature resting among the plants. The blue creature has soft fur, big expressive eyes, a small round body, and an innocent adorable appearance.
+
+Scene 5: The otter approaches the blue creature while holding its ice cream cone. They look at each other curiously and warmly. The otter happily offers the ice cream to its new friend.
+
+Scene 6: Show both characters sitting together in the grass, sharing the ice cream and enjoying a sweet friendship moment. Small flowers and petals gently float through the air around them. Warm golden sunlight filters through the trees, creating a dreamy cinematic atmosphere.
+
+Scene 7: End with a close-up of the happy otter holding the ice cream cone toward the camera, smiling with its eyes closed and rosy cheeks, while the little blue friend happily appears in the background.
+
+Visual style: high-end cinematic 3D animation, adorable family-friendly character design, soft realistic fur, expressive faces, detailed natural environment, warm golden-hour lighting, shallow depth of field, beautiful bokeh, volumetric sunlight, soft shadows, smooth fluid animation, cinematic camera movements, emotional storytelling, polished animated-film quality.
+
+Camera: cinematic establishing shots, smooth tracking shots, gentle dolly movements, close-up facial shots, low-angle character shots, and soft depth-of-field transitions.
+
+Mood: cute, joyful, wholesome, innocent, warm, magical, heartwarming friendship.
+
+No text, no subtitles, no watermark, no logos, no distorted anatomy, no extra characters.
+```
+
+</details>
+
+<a id="seedance-beaver-blue-fruit-crocodile"></a>
+### Beaver eating blue fruit meets crocodile
+
+<a href="https://x.com/Zarnab_with_Ai/status/2101851352666452327"><img src="../../previews/seedance-beaver-blue-fruit-crocodile.jpg" width="360"></a>
+
+The prompt sets a calm river scene first, then gives one playful beat, a crocodile slowly approaching from the water, so the character reaction has a clear cause. Lighting and lens terms such as shallow depth of field and cinematic camera movement keep the 3D look consistent across the clip.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2101851352666452327) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`animal`](tags.md#tag-animal) [`humor`](tags.md#tag-humor) [`pixar-style`](tags.md#tag-pixar-style)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a cute, funny, cinematic 3D animated scene in a realistic cartoon style. A small, adorable brown beaver-like animal is sitting beside a calm river in a lush tropical forest, happily holding and eating a small blue fruit. A curious crocodile slowly approaches from the water behind it, creating a playful and suspenseful moment. The crocodile and the little animal interact in a humorous, harmless way, with exaggerated facial expressions and comedic reactions. Show the animal laughing, moving naturally, and reacting to the crocodile while maintaining a cute and wholesome atmosphere. Beautiful natural daylight, realistic water reflections, detailed fur and skin textures, expressive eyes, cinematic camera movement, shallow depth of field, vibrant colors, smooth character animation, high-quality 3D rendering, Pixar-inspired family-friendly animation, 4K, cinematic composition.
+```
+
+</details>
+
 <a id="seedance-bunnies-sofa-kiss-hug"></a>
 ### Two fluffy bunnies share a kiss on sofa
 
@@ -1766,6 +1828,29 @@ After finally catching the chicken, they laugh, exchange a few words, and she co
 Natural audio only: chicken clucks, footsteps, laughter, wing flaps, wind, birds, gate creaks, distant bicycle bells and casual dialogue. No music or narration.
 
 Negative prompt: No anime, CGI, plastic skin, robotic movement, impossible physics, floating objects, teleportation, distorted hands, extra fingers, duplicated people or chickens, chicken morphing, changing faces or outfits, exaggerated camera movement, commercial look, subtitles, logos or watermark.
+```
+
+</details>
+
+<a id="seedance-kittens-share-rose-sunset-beach"></a>
+### Orange kitten offers a rose on a sunset beach
+
+<a href="https://x.com/Zarnab_with_Ai/status/2101633366311219260"><img src="../../previews/seedance-kittens-share-rose-sunset-beach.jpg" width="360"></a>
+
+The prompt lays the story out as a sequence of beats (offer, accept, cuddle) and keeps the lighting, lens and texture terms in a separate block, so the action stays readable. Fixing the 9:16 vertical frame and the fur and sunset details up front gives a clear subject and palette.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2101633366311219260) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`kittens`](tags.md#tag-kittens) [`beach`](tags.md#tag-beach) [`sunset`](tags.md#tag-sunset) [`romance`](tags.md#tag-romance)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A heartwarming cinematic scene of two adorable fluffy kittens sitting together on a peaceful sandy beach at golden sunset. One kitten has soft orange fur and the other has pure white fluffy fur. The orange kitten gently holds a beautiful red rose and slowly offers it to the white kitten. The white kitten accepts the rose with a sweet, surprised expression. They look at each other affectionately, then move closer and cuddle together in a tender, romantic moment.
+
+Warm golden-hour sunlight, glowing orange sky, calm ocean waves in the background, soft reflections of the sunset on the water, gentle sea breeze, detailed sand texture, natural kitten movements, expressive faces, adorable emotional storytelling, cinematic composition, shallow depth of field, soft dreamy lighting, ultra-realistic fluffy fur, photorealistic quality, smooth camera movement, 4K, vertical 9:16.
+
+No text, no subtitles, no watermark.
 ```
 
 </details>

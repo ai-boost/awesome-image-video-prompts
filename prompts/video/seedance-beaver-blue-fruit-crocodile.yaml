@@ -1,0 +1,25 @@
+id: seedance-beaver-blue-fruit-crocodile
+title:
+  en: Beaver eating blue fruit meets crocodile
+  zh: 河狸吃蓝果遇见鳄鱼
+model: Seedance 2.5
+mode: text-to-video
+category: animal
+tags:
+- 3d-animation
+- animal
+- humor
+- pixar-style
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2101851352666452327
+  credit: Zarnab_with_Ai
+  captured: '2026-12-24'
+  posted: '2026-09-21'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2101851352666452327
+notes:
+  en: The prompt sets a calm river scene first, then gives one playful beat, a crocodile slowly approaching from the water, so the character reaction has a clear cause. Lighting and lens terms such as shallow depth of field and cinematic camera movement keep the 3D look consistent across the clip.
+  zh: 提示词先锁定一个安静的河边场景，再给出一个有趣的动作点：鳄鱼从水里慢慢靠近，让角色的反应有明确起因。浅景深、电影感运镜等光线和镜头词让整段 3D 画面质感保持一致。
+prompt: |
+  Create a cute, funny, cinematic 3D animated scene in a realistic cartoon style. A small, adorable brown beaver-like animal is sitting beside a calm river in a lush tropical forest, happily holding and eating a small blue fruit. A curious crocodile slowly approaches from the water behind it, creating a playful and suspenseful moment. The crocodile and the little animal interact in a humorous, harmless way, with exaggerated facial expressions and comedic reactions. Show the animal laughing, moving naturally, and reacting to the crocodile while maintaining a cute and wholesome atmosphere. Beautiful natural daylight, realistic water reflections, detailed fur and skin textures, expressive eyes, cinematic camera movement, shallow depth of field, vibrant colors, smooth character animation, high-quality 3D rendering, Pixar-inspired family-friendly animation, 4K, cinematic composition.

@@ -1,0 +1,29 @@
+id: seedance-kittens-share-rose-sunset-beach
+title:
+  en: Orange kitten offers a rose on a sunset beach
+  zh: 橙色小猫在夕阳海滩献上玫瑰
+model: Seedance 2.5
+mode: text-to-video
+category: animal
+tags:
+- kittens
+- beach
+- sunset
+- romance
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2101633366311219260
+  credit: Zarnab_with_Ai
+  captured: '2026-12-24'
+  posted: '2026-09-20'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2101633366311219260
+notes:
+  en: The prompt lays the story out as a sequence of beats (offer, accept, cuddle) and keeps the lighting, lens and texture terms in a separate block, so the action stays readable. Fixing the 9:16 vertical frame and the fur and sunset details up front gives a clear subject and palette.
+  zh: 提示词把故事写成赠花、接受、靠近相拥的动作顺序，光线、镜头和质感等风格词单独列在后面，动作因此清晰可读。开头就固定竖屏 9:16 以及毛色和夕阳等细节，主体和配色更稳定。
+prompt: |
+  A heartwarming cinematic scene of two adorable fluffy kittens sitting together on a peaceful sandy beach at golden sunset. One kitten has soft orange fur and the other has pure white fluffy fur. The orange kitten gently holds a beautiful red rose and slowly offers it to the white kitten. The white kitten accepts the rose with a sweet, surprised expression. They look at each other affectionately, then move closer and cuddle together in a tender, romantic moment.
+
+  Warm golden-hour sunlight, glowing orange sky, calm ocean waves in the background, soft reflections of the sunset on the water, gentle sea breeze, detailed sand texture, natural kitten movements, expressive faces, adorable emotional storytelling, cinematic composition, shallow depth of field, soft dreamy lighting, ultra-realistic fluffy fur, photorealistic quality, smooth camera movement, 4K, vertical 9:16.
+
+  No text, no subtitles, no watermark.

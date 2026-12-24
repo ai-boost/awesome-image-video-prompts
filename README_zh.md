@@ -104,7 +104,7 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 - [Seedream 5.5](#spotlight)
 - [最近新增](#recent)
 - [按模型](#bymodel)
-- [视频提示词](#video) (1297 条)
+- [视频提示词](#video) (1300 条)
   - [电影感场景与短片](#vid-cinematic) (211)
   - [动作、追逐与运动](#vid-action) (261)
   - [科幻与奇幻](#vid-scifi-fantasy) (118)
@@ -114,7 +114,7 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
   - [音乐与舞蹈](#vid-music-dance) (53)
   - [手机实拍与 Vlog](#vid-vlog) (203)
   - [自然、旅行与航拍](#vid-nature) (13)
-  - [动物与萌宠](#vid-animal) (42)
+  - [动物与萌宠](#vid-animal) (45)
   - [特效与变身转场](#vid-vfx) (104)
 - [图片提示词](#image) (1545 条)
   - [海报与编辑排版](#img-poster) (234)
@@ -141,6 +141,9 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 <a id="recent"></a>
 ## 最近新增
 
+- 2026-12-24 · [小水獭和蓝色小生物分享冰淇淋](pages/zh/video-animal.md#seedance-baby-otter-ice-cream-forest) · Seedance 2.5
+- 2026-12-24 · [河狸吃蓝果遇见鳄鱼](pages/zh/video-animal.md#seedance-beaver-blue-fruit-crocodile) · Seedance 2.5
+- 2026-12-24 · [橙色小猫在夕阳海滩献上玫瑰](pages/zh/video-animal.md#seedance-kittens-share-rose-sunset-beach) · Seedance 2.5
 - 2026-12-23 · [粉色巨龙在农场里用爪子按着下颌](pages/zh/video-dialogue.md#seedance-daisy-dragon-wobbly-tooth) · Seedance 2.5
 - 2026-12-23 · [两只生气的小鸡在花园小路上和好](pages/zh/video-animal.md#seedance-feuding-chicks-reconcile) · Seedance 2.5
 - 2026-12-23 · [樱花树下手捧郁金香的白色萌宠](pages/zh/video-animal.md#seedance-fluffy-baby-tulip-cherry-garden) · Seedance 2.5
@@ -150,15 +153,12 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 - 2026-12-23 · [晨光卧室中熟睡的母子](pages/zh/video-cinematic-2.md#seedance-mother-toddler-sunlit-bedroom) · Seedance 2.5
 - 2026-12-23 · [胖水獭在草地上追着小鸟奔跑](pages/zh/video-animal.md#seedance-otter-meadow-chase) · Seedance 2.5
 - 2026-12-23 · [巴黎街头飞镖一路击破气球与车窗](pages/zh/video-action-3.md#seedance-paris-dart-chase) · Seedance 2.5
-- 2026-12-23 · [写实特写，女性眼神细微转动与眨眼](pages/zh/video-cinematic-2.md#seedance-realistic-gaze-closeup) · Seedance 2.5
-- 2026-12-23 · [体育馆里，女生面对穿校服的男生](pages/zh/video-action-3.md#seedance-schoolgirl-fighter-electric-combat) · Seedance 2.5
-- 2026-12-23 · [宇航员从空间站外滑脱，飘离地球上空的舱体](pages/zh/video-scifi-fantasy-2.md#seedance26-astronaut-drifts-from-station) · Seedance 2.6
 
 <a id="bymodel"></a>
 ## 按模型
 
 - [MAGI-2](https://agentcraft.dev/zh/prompts/video/magi-2/): 14 条提示词，每条附成品和出处
-- [Seedance 2.5](https://agentcraft.dev/zh/prompts/video/seedance-2-5/): 769 条提示词，每条附成品和出处
+- [Seedance 2.5](https://agentcraft.dev/zh/prompts/video/seedance-2-5/): 772 条提示词，每条附成品和出处
 - [MiniMax H3](https://agentcraft.dev/zh/prompts/video/minimax-h3/): 316 条提示词，每条附成品和出处
 - [Wan 3.0](https://agentcraft.dev/zh/prompts/video/wan-3-0/): 68 条提示词，每条附成品和出处
 - [Kling 4.0](https://agentcraft.dev/zh/prompts/video/kling-4-0/): 43 条提示词，每条附成品和出处
@@ -1425,7 +1425,7 @@ Sound: a sly villain brass sting, a grunt of strain, a slow creak and a heavy ro
 
 </details>
 
-**[全部 42 条](pages/zh/video-animal.md)**
+**[全部 45 条](pages/zh/video-animal.md)**
 
 <a id="vid-vfx"></a>
 ## 特效与变身转场
@@ -3183,9 +3183,9 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 <a id="tags"></a>
 ## 按标签浏览
 
-[`portrait`](pages/zh/tags.md#tag-portrait) 261 · [`fashion`](pages/zh/tags.md#tag-fashion) 175 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 152 · [`anime`](pages/zh/tags.md#tag-anime) 136 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 121 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 114 · [`handheld`](pages/zh/tags.md#tag-handheld) 114 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 100 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 100 · [`editorial`](pages/zh/tags.md#tag-editorial) 100 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 95 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 89 · [`christmas`](pages/zh/tags.md#tag-christmas) 88 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 86 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 86 · [`macro`](pages/zh/tags.md#tag-macro) 81 · [`vlog`](pages/zh/tags.md#tag-vlog) 71 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`3d-animation`](pages/zh/tags.md#tag-3d-animation) 66 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 65 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 65 · [`selfie`](pages/zh/tags.md#tag-selfie) 64 · [`collage`](pages/zh/tags.md#tag-collage) 63 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 60 · [`comedy`](pages/zh/tags.md#tag-comedy) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 60 · [`martial-arts`](pages/zh/tags.md#tag-martial-arts) 56
+[`portrait`](pages/zh/tags.md#tag-portrait) 261 · [`fashion`](pages/zh/tags.md#tag-fashion) 175 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 152 · [`anime`](pages/zh/tags.md#tag-anime) 136 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 121 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 114 · [`handheld`](pages/zh/tags.md#tag-handheld) 114 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 101 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 100 · [`editorial`](pages/zh/tags.md#tag-editorial) 100 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 95 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 89 · [`christmas`](pages/zh/tags.md#tag-christmas) 88 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 86 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 86 · [`macro`](pages/zh/tags.md#tag-macro) 81 · [`vlog`](pages/zh/tags.md#tag-vlog) 71 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`3d-animation`](pages/zh/tags.md#tag-3d-animation) 68 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 65 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 65 · [`selfie`](pages/zh/tags.md#tag-selfie) 64 · [`collage`](pages/zh/tags.md#tag-collage) 63 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 60 · [`comedy`](pages/zh/tags.md#tag-comedy) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 60 · [`martial-arts`](pages/zh/tags.md#tag-martial-arts) 56
 
-**[全部 3258 个标签](pages/zh/tags.md)**
+**[全部 3260 个标签](pages/zh/tags.md)**
 
 <a id="contributing"></a>
 ## 投稿
