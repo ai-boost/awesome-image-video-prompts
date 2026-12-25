@@ -1,6 +1,39 @@
 # 手机实拍与 Vlog
 
-[返回目录](../../README_zh.md) · 全部 203 条 · [1](video-vlog.md) · [2](video-vlog-2.md) · **3**
+[返回目录](../../README_zh.md) · 全部 204 条 · [1](video-vlog.md) · [2](video-vlog-2.md) · **3**
+
+<a id="seedance-rainy-day-bookshop-vlog"></a>
+### 女生边走边说旁白，雨天走进温暖书店
+
+<a href="https://x.com/Zyrellix/status/2101901362850353176"><img src="../../previews/seedance-rainy-day-bookshop-vlog.jpg" width="360"></a>
+
+每句台词都绑定到具体场景和动作，台词、镜头运动与雨声按段落对齐。开头固定发型、耳环和服装，保证换场后人物形象前后一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zyrellix on X](https://x.com/Zyrellix/status/2101901362850353176) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`vlog`](tags.md#tag-vlog) [`dialogue`](tags.md#tag-dialogue) [`rain`](tags.md#tag-rain) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A pretty young woman with dark hair in a loose ponytail, gold hoop earrings, burgundy long-sleeve top and beige trench coat. Soft, natural young female voice speaking casually to camera in a warm, slightly British/neutral accent, like a personal vlog.
+She starts by a rain-streaked window looking out at wet cobblestone streets and says:
+“Yeah, I definitely wasn't planning on going anywhere today, but staying home sounded boring.”
+She puts on her trench coat, steps out the black front door into light rain, walks on shiny cobbles, smiles and says:
+“Okay, maybe this was a bad idea.”
+She notices a warm glowing independent bookshop, stops surprised:
+“Wait, I've never been in here.”
+She goes inside, browses wooden shelves, picks up a book and says:
+“Okay, this was worth leaving the house for.”
+Cut to her sitting by a rainy cafe window sipping coffee from a brown paper cup:
+“This is exactly what I needed.”
+She walks down a long empty cobblestone street at golden hour with coffee and a paper bag, sunlight flaring through her hair, then turns to camera smiling:
+“Okay, I'm really glad I went out.”
+“Random plans are usually the best ones.”
+Soft natural lighting, wet reflections, cozy cinematic color grade, handheld but smooth camera, quiet rain and footsteps under her voice. Warm, slightly melancholic then happy mood. No text on screen.
+```
+
+</details>
 
 <a id="seedance-rainy-japanese-neighborhood-vlog"></a>
 ### 日本公交站避雨的年轻女子望向雨中

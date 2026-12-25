@@ -1,6 +1,6 @@
 # Phone footage and vlogs
 
-[Back to the list](../../README.md) · All 203 entries · [1](video-vlog.md) · **2** · [3](video-vlog-3.md)
+[Back to the list](../../README.md) · All 204 entries · [1](video-vlog.md) · **2** · [3](video-vlog-3.md)
 
 <a id="seedance-grwm-bedroom-routine-red-reveal"></a>
 ### Woman films a bedroom get ready routine
@@ -3551,6 +3551,27 @@ She walks along the River Thames at sunset, turns toward the camera and smiles, 
 Overall: photorealistic, cinematic 4K, natural movement, realistic London environment, smooth transitions between locations, consistent character, consistent clothes, consistent face, no text, no watermark.
 
 #FlovaAI #Flovacpp
+```
+
+</details>
+
+<a id="seedance-luxury-airport-vlog-beige-blazer"></a>
+### Woman in beige blazer vlogs from luxury airport
+
+<a href="https://x.com/haroontechx/status/2135375586201838043"><img src="../../previews/seedance-luxury-airport-vlog-beige-blazer.jpg" width="360"></a>
+
+Fixes the character's age, hair and outfit first, then gives a walking route through the terminal so the camera can switch between her face and wide architecture shots. Naming concrete set pieces such as glass walls, flight screens and parked planes anchors the environment.
+
+Seedance 2.5 · Text-to-video · Source: [@haroontechx on X](https://x.com/haroontechx/status/2135375586201838043) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`vlog`](tags.md#tag-vlog) [`airport`](tags.md#tag-airport) [`travel`](tags.md#tag-travel) [`talking-head`](tags.md#tag-talking-head)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. 
+She shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.
+Maintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.
 ```
 
 </details>

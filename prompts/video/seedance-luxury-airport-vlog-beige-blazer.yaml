@@ -1,0 +1,25 @@
+id: seedance-luxury-airport-vlog-beige-blazer
+title:
+  en: Woman in beige blazer vlogs from luxury airport
+  zh: 米色西装女子在豪华机场拍摄旅行口播
+model: Seedance 2.5
+mode: text-to-video
+category: vlog
+tags:
+- vlog
+- airport
+- travel
+- talking-head
+source:
+  name: '@haroontechx on X'
+  url: https://x.com/haroontechx/status/2135375586201838043
+  credit: haroontechx
+  captured: '2026-12-25'
+  posted: '2026-12-22'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/haroontechx/status/2135375586201838043
+notes:
+  en: Fixes the character's age, hair and outfit first, then gives a walking route through the terminal so the camera can switch between her face and wide architecture shots. Naming concrete set pieces such as glass walls, flight screens and parked planes anchors the environment.
+  zh: 先固定人物的年龄、发型和服装，再安排她边走边对镜头说话的路线，让镜头在她的面部和宽幅建筑镜头之间切换。点名玻璃幕墙、航班信息屏和停机坪飞机等具体场景元素，让环境更稳定。
+prompt: "Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. \nShe shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.\nMaintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should\
+  \ feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.\n"

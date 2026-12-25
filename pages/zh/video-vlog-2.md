@@ -1,6 +1,6 @@
 # 手机实拍与 Vlog
 
-[返回目录](../../README_zh.md) · 全部 203 条 · [1](video-vlog.md) · **2** · [3](video-vlog-3.md)
+[返回目录](../../README_zh.md) · 全部 204 条 · [1](video-vlog.md) · **2** · [3](video-vlog-3.md)
 
 <a id="seedance-gym-day-selfie-vlog-60-seconds"></a>
 ### 六十秒健身日自拍日常vlog
@@ -3494,6 +3494,27 @@ Overall: photorealistic, cinematic 4K, natural movement, realistic London enviro
 
 </details>
 
+<a id="seedance-luxury-airport-vlog-beige-blazer"></a>
+### 米色西装女子在豪华机场拍摄旅行口播
+
+<a href="https://x.com/haroontechx/status/2135375586201838043"><img src="../../previews/seedance-luxury-airport-vlog-beige-blazer.jpg" width="360"></a>
+
+先固定人物的年龄、发型和服装，再安排她边走边对镜头说话的路线，让镜头在她的面部和宽幅建筑镜头之间切换。点名玻璃幕墙、航班信息屏和停机坪飞机等具体场景元素，让环境更稳定。
+
+Seedance 2.5 · 文生视频 · 出处: [@haroontechx on X](https://x.com/haroontechx/status/2135375586201838043) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`vlog`](tags.md#tag-vlog) [`airport`](tags.md#tag-airport) [`travel`](tags.md#tag-travel) [`talking-head`](tags.md#tag-talking-head)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. 
+She shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.
+Maintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.
+```
+
+</details>
+
 <a id="seedance-magic-pen-street-transport-vlog"></a>
 ### 魔法笔把街头交通变成卡通
 
@@ -4502,39 +4523,6 @@ Real-time throughout, no speed ramping, FOV holds exactly as stated per segment 
 
 POSITIVE LOCKS
 Same hands, sleeve and wrist cord across all four segments. Same rod, knife, board, basket and bottle, no substitutions across any cut. Same river, gravel bar and fire-ring geometry held across every segment. Fish skin and flesh stay anatomically real. Eyes stay natural — no eye glow. Contact shadows read clearly every segment. No logos, no UI, no subtitles anywhere in frame.
-```
-
-</details>
-
-<a id="seedance-rainy-day-bookshop-vlog"></a>
-### 女生边走边说旁白，雨天走进温暖书店
-
-<a href="https://x.com/Zyrellix/status/2101901362850353176"><img src="../../previews/seedance-rainy-day-bookshop-vlog.jpg" width="360"></a>
-
-每句台词都绑定到具体场景和动作，台词、镜头运动与雨声按段落对齐。开头固定发型、耳环和服装，保证换场后人物形象前后一致。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zyrellix on X](https://x.com/Zyrellix/status/2101901362850353176) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`vlog`](tags.md#tag-vlog) [`dialogue`](tags.md#tag-dialogue) [`rain`](tags.md#tag-rain) [`multi-shot`](tags.md#tag-multi-shot)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A pretty young woman with dark hair in a loose ponytail, gold hoop earrings, burgundy long-sleeve top and beige trench coat. Soft, natural young female voice speaking casually to camera in a warm, slightly British/neutral accent, like a personal vlog.
-She starts by a rain-streaked window looking out at wet cobblestone streets and says:
-“Yeah, I definitely wasn't planning on going anywhere today, but staying home sounded boring.”
-She puts on her trench coat, steps out the black front door into light rain, walks on shiny cobbles, smiles and says:
-“Okay, maybe this was a bad idea.”
-She notices a warm glowing independent bookshop, stops surprised:
-“Wait, I've never been in here.”
-She goes inside, browses wooden shelves, picks up a book and says:
-“Okay, this was worth leaving the house for.”
-Cut to her sitting by a rainy cafe window sipping coffee from a brown paper cup:
-“This is exactly what I needed.”
-She walks down a long empty cobblestone street at golden hour with coffee and a paper bag, sunlight flaring through her hair, then turns to camera smiling:
-“Okay, I'm really glad I went out.”
-“Random plans are usually the best ones.”
-Soft natural lighting, wet reflections, cozy cinematic color grade, handheld but smooth camera, quiet rain and footsteps under her voice. Warm, slightly melancholic then happy mood. No text on screen.
 ```
 
 </details>
