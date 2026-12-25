@@ -1191,7 +1191,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@mirai_ai2050 on X](https://x.com/m
 <a id="gpt-image-2-6-red-suit-mv-gif"></a>
 ### 红西装动漫女性摆出MV风格姿势
 
-<a href="https://x.com/Ayu_AI_0912/status/2118138025024839939"><img src="../../previews/gpt-image-2-6-red-suit-mv-gif.gif" width="360"></a>
+<a href="https://x.com/Ayu_AI_0912/status/2118138025024839939"><img src="../../previews/gpt-image-2-6-red-suit-mv-gif.jpg" width="360"></a>
 
 只需一句简短指令加一张参考图，模型就能在四个姿势和一个特写中保持角色的服装与造型一致。红黑高对比配色让整组画面带有MV的质感。
 
@@ -1253,7 +1253,7 @@ Footwear: A pair of chunky platform ankle boots with matte sandy blue gray (#7F8
 <a id="gpt-image-2-6-woman-waving-winking-gif"></a>
 ### 微笑女子挥手后向镜头眨眼
 
-<a href="https://x.com/daifuku_ailover/status/2118224031518454108"><img src="../../previews/gpt-image-2-6-woman-waving-winking-gif.gif" width="360"></a>
+<a href="https://x.com/daifuku_ailover/status/2118224031518454108"><img src="../../previews/gpt-image-2-6-woman-waving-winking-gif.jpg" width="360"></a>
 
 整段提示只是一句指向附图的指令，动作（挥手、微笑、眨眼）由模型自行补全。干净的浅色背景和居中的人脸，让每一帧中的五官与发型保持稳定。
 
@@ -1314,7 +1314,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 <a id="gpt-image-2-6-orange-tabby-cat-gif"></a>
 ### 橘色虎斑猫坐姿，尾巴卷起
 
-<a href="https://x.com/siennatries/status/2118154286811267282"><img src="../../previews/gpt-image-2-6-orange-tabby-cat-gif.gif" width="360"></a>
+<a href="https://x.com/siennatries/status/2118154286811267282"><img src="../../previews/gpt-image-2-6-orange-tabby-cat-gif.jpg" width="360"></a>
 
 提示词将原始线稿的姿势固定为约束，再加入尾巴摆动、呼吸起伏、头部转动等细微动作和无缝循环要求，让动画始终围绕同一主体。干净的彩色背景和柔和自然光让循环画面保持简洁。
 
