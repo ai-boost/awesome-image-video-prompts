@@ -1,0 +1,37 @@
+id: muse-bathroom-serum-ugc-testimonial
+title:
+  en: Bathroom serum UGC testimonial
+  zh: 浴室精华 UGC 种草
+model: Muse Video 2.0
+mode: text-to-video
+category: commercial
+tags:
+- ugc
+- skincare
+- selfie
+- talking-head
+- product
+source:
+  name: '@arcads_ai on X'
+  url: https://x.com/arcads_ai/status/2133575695179866503
+  credit: arcads_ai
+  captured: '2026-12-21'
+  posted: '2026-12-17'
+video: https://x.com/arcads_ai/status/2133575695179866503
+notes:
+  en: Bathroom serum UGC testimonial shot like a real phone selfie review; six short testimonial lines, pump-bottle handling and a cheek-touch beat written into the prompt.
+  zh: 浴室精华 UGC 种草口播，像真实手机自拍测评；六句证言台词、按压瓶手法和摸脸节拍都写进提示词。
+prompt: |
+  Create a 30-second vertical 9:16 UGC-style video, shot on a smartphone front camera, handheld with slight natural shake, in a bright modern bathroom in the morning. Natural window light, realistic skin texture with visible pores, no beauty filter, authentic creator energy.
+  
+  The same woman from the reference character sheet throughout: late 20s, long dark brown wavy hair, hazel eyes, natural makeup, small gold hoop earrings, wearing a plain white ribbed tank top. Keep her face, hair and outfit perfectly consistent in every shot.
+  
+  [0-5s] Hook, close-up selfie framing, she looks straight into the lens, slightly exasperated: 'Okay, I was NOT going to post this, but my skin has been freaking out for two weeks and nothing worked.'
+  [5-12s] She picks up a small amber glass serum bottle from the counter, holds it next to her face, label to camera: 'Then my dermatologist friend told me to try this. I rolled my eyes. I have tried everything.'
+  [12-20s] She dispenses two drops onto her fingertips and presses the serum into her cheek, showing the texture close to the lens: 'Look at that. It just sinks in. No sticky film, no pilling under makeup.'
+  [20-26s] Slightly wider framing, she smiles, touches her jawline: 'Two weeks. That's it. My redness is basically gone and I stopped wearing foundation.'
+  [26-30s] She holds the bottle up again, playful shrug: 'Link is in my bio. If it sells out again, don't blame me.'
+  
+  Audio: her natural speaking voice only, clear and close-miked, light bathroom room tone, no background music. Lip-sync must be exact. Captions: bold white text with black outline at the bottom, word-by-word karaoke highlighting.
+  
+  Negative: no morphing face, no extra fingers, no changing outfit or background, no cartoon or CGI look, no text overlays other than captions, no other people.

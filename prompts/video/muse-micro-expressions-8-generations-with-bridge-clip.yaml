@@ -1,0 +1,40 @@
+id: muse-micro-expressions-8-generations-with-bridge-clip
+title:
+  en: "Micro-expressions: 8 generations with bridge clips"
+  zh: 微表情：8 段生成 + 桥接片段
+model: Muse Video 2.0
+mode: text-to-video
+category: cinematic
+tags:
+- micro-expression
+- face-consistency
+- close-up
+- multi-shot
+source:
+  name: '@second_bassoon on X'
+  url: https://x.com/second_bassoon/status/2133697799141146822
+  credit: second_bassoon
+  captured: '2026-12-21'
+  posted: '2026-12-18'
+video: https://x.com/second_bassoon/status/2133697799141146822
+notes:
+  en: Eight generations of micro-expression close-ups stitched with bridge clips; a face-consistency stress test across expressions.
+  zh: 八段微表情特写用桥接片段缝合，是跨表情的人脸一致性压力测试。
+prompt: |
+  Clip 1: Extreme close-up of an elderly man's face against a plain dark background, soft window light from the left. He stares blankly, exhausted, eyes unfocused. Very slowly, his eyebrows lift a fraction as if hearing a distant familiar voice. Real skin texture, every wrinkle and pore visible, shallow depth of field. No camera movement. Silence except faint room tone.
+  
+  Clip 2 (bridge): Same man, same framing and lighting, identical face and grey sweater. The faint recognition fades; his gaze drops down and to the side, jaw tightening, holding back emotion. A single slow blink. Nothing else moves.
+  
+  Clip 3: Same setup. He looks back up, eyes now wet and shining. His lips part slightly, then press together as he fights a tremble. A tear gathers but does not fall. Breathing becomes audible, shaky.
+  
+  Clip 4 (bridge): Same man and framing. He closes his eyes for two full seconds, exhales slowly through his nose, shoulders dropping as grief settles. When his eyes open, they are red-rimmed but calmer.
+  
+  Clip 5: Same setup. A memory seems to reach him: the corners of his mouth twitch upward against his will, a fragile, surprised half-smile through tears. He gives one small, disbelieving shake of the head.
+  
+  Clip 6 (bridge): Same man, same light. The half-smile softens into something grateful; he wants to speak but only manages a whispered, broken 'thank you', lips trembling, eyes locked on someone just off camera.
+  
+  Clip 7: Same framing. He lifts one wrinkled hand slowly into frame and presses it flat over his heart, fingers spreading, holding it there. His expression settles into quiet peace, tears finally rolling down both cheeks.
+  
+  Clip 8: Same setup, final beat. He lowers his hand, looks directly into the lens with clear, calm eyes, and gives a single slow nod, as if saying goodbye. Hold on his face for two seconds, then fade to black. No text, no music, only his breathing and faint room tone throughout all clips.
+  
+  Consistency rules for every clip: identical face, age, grey sweater, background, lighting direction and camera position; photorealistic skin; no morphing; no extra people; no captions.
