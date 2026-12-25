@@ -1,6 +1,84 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 211 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 213 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+
+<a id="seedance-baby-family-bedroom-short"></a>
+### Baby plays with the hair of a sleeping mother
+
+<a href="https://x.com/Zarnab_with_Ai/status/2103436558422638792"><img src="../../previews/seedance-baby-family-bedroom-short.jpg" width="360"></a>
+
+The prompt splits the clip into timed beats from 0 to 19 seconds, each with one shot and its own camera move such as a close-up, a tracking shot from behind at baby eye level, or a low-angle view. A repeated identity lock block pins the baby's hair, white onesie and the parents' looks across cuts, while style and camera are kept as separate blocks so the scene text can change without losing the look.
+
+Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2103436558422638792) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`multi-shot`](tags.md#tag-multi-shot) [`tracking-shot`](tags.md#tag-tracking-shot)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated short film in a high-quality family-animation style, vertical 9:16.
+
+A cute chubby baby with big expressive eyes, soft brown hair, realistic baby proportions, wearing a simple white onesie, is in a warm cozy bedroom with his sleeping young mother.
+
+SCENE 1 — 0–5 seconds:
+The baby sits behind his sleeping mother on a comfortable bed and gently touches and plays with her hair. The mother sleeps peacefully with her head resting on a soft pillow. The baby smiles mischievously and looks at her with curiosity. Warm golden morning sunlight enters through sheer curtains. Cozy wooden bed, bedside lamp, soft blankets, peaceful family atmosphere. Cinematic close-up shots, shallow depth of field, soft volumetric lighting.
+
+SCENE 2 — 5–9 seconds:
+The baby slowly crawls over the bed toward the edge. The mother begins to wake up and looks surprised as she realizes the baby is moving away. She raises her head and reaches toward him. The baby continues crawling with an excited expression. Natural character movement and realistic baby gestures.
+
+SCENE 3 — 9–13 seconds:
+The baby carefully climbs down from the bed and crawls across the bedroom floor toward the open doorway. The camera follows from behind at the baby's eye level. Warm wooden flooring, soft morning light, cozy home interior, cinematic tracking shot.
+
+SCENE 4 — 13–16 seconds:
+The baby crawls through the hallway toward the entrance of the home. The camera smoothly follows behind him as he moves across the polished wooden floor. His tiny hands and knees move naturally. Emotional, playful family atmosphere.
+
+SCENE 5 — 16–19 seconds:
+A loving young father appears and picks up the baby in his arms. The father smiles warmly and looks at his child with affection. The baby happily touches his father's face and gives him a gentle kiss on the cheek. Warm indoor lighting, emotional close-up, beautiful family moment.
+
+STYLE:
+Premium cinematic 3D animation, adorable family-friendly aesthetic, expressive characters, realistic soft skin and hair, detailed facial expressions, physically accurate lighting, warm golden color palette, soft shadows, realistic cloth and blanket textures, smooth natural body movement, cinematic depth of field, subtle camera motion, high-end animated movie quality, polished rendering, emotionally wholesome storytelling.
+
+CAMERA:
+Smooth cinematic camera movement, close-ups, medium shots, low-angle baby perspective, gentle tracking shots, shallow depth of field, natural focus transitions.
+
+IMPORTANT:
+Maintain consistent character identity throughout the entire video. Keep the baby’s facial features, hairstyle, clothing, body proportions and appearance consistent. Keep the mother and father visually consistent between scenes. No text, no subtitles, no watermark, no distorted anatomy, no extra fingers or limbs, no flickering, no sudden character changes.
+```
+
+</details>
+
+<a id="seedance-beach-rescue-playful-seawater-spit"></a>
+### Beach rescue ends with playful seawater spit
+
+<a href="https://x.com/Harry_thingss/status/2104579594695409840"><img src="../../previews/seedance-beach-rescue-playful-seawater-spit.jpg" width="360"></a>
+
+Splits 15 seconds into three timed beats, each with its own shot size, camera move and emotional turn from panic to relief to laughter. A locked character block, a rack focus from hand to face, a sound list and a negative line keep identity, wardrobe and tone stable.
+
+Seedance 2.5 · Text-to-video · Source: [@Harry_thingss on X](https://x.com/Harry_thingss/status/2104579594695409840) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`beach`](tags.md#tag-beach) [`emotional-drama`](tags.md#tag-emotional-drama) [`timeline-prompt`](tags.md#tag-timeline-prompt) [`handheld`](tags.md#tag-handheld) [`golden-hour`](tags.md#tag-golden-hour)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+PHOTOREALISTIC CINEMATIC VIDEO, 15 sec, 16:9, 35mm lens, shallow depth of field, warm golden-hour light, high-end film look.
+
+CHARACTERS (identical in every frame): Woman, mid-20s, curvy Indian/Latina, wavy shoulder-length brown hair (soaked, on sand), soft makeup, wet olive-green sleeveless bodycon midi dress, gold chain necklace, hoop earrings, watch on left wrist, small floral tattoo on right forearm. Realistic skin, water droplets, sand grains. Boyfriend: early-30s, athletic, wet white t-shirt, dark shorts, short wet hair.
+
+LOCATION: Quiet beach, wet sand, foaming waves behind, side sunlight with rim light on wet hair and skin, light sea breeze.
+
+0-5s: Wide-to-medium shot, slow push-in at sand level. She lies on her back, eyes closed. He drops to his knees, urgently tilts her head and performs rescue-style chest compressions, realistic and non-graphic. Worried, panicked face; water drips from his hair. A wave washes near her feet.
+
+5-10s: Close-up, slight handheld push-in on her hand and face. Her fingers twitch, hand curls, eyelids flutter, chest rises with a breath. He notices, freezes, panic turns to deep relief. Rack focus from her hand to his face.
+
+10-15s: Medium close-up at sand level, both in frame. Still lying down, she opens her eyes, smiles mischievously, and playfully spits a small burst of seawater at his face. Droplets arc slowly, catching sunlight. He recoils, blinks, then laughs in shock. She looks relieved and amused. End on a warm two-shot.
+
+CAMERA: smooth, slight handheld, slow push-ins, no sudden cuts.
+AUDIO: waves, seagulls, wind, her small cough, soft laughter, light emotional score.
+NEGATIVE: no blood, no gore, no distortion, no extra fingers, no face morphing, no outfit or jewelry change, no text, no watermark, no cartoon or plastic skin.
+```
+
+</details>
 
 <a id="seedance-beret-woman-masked-men-formation"></a>
 ### Woman in beret stands calm among masked men in formation
@@ -4935,70 +5013,6 @@ Story: While preparing a giant taco, a strong gust of wind sends the tortilla fl
 She chases the hat through a neon alley, somehow keeping the tortilla balanced on her head. She finally returns to the food truck, places the tortilla down proudly, and looks at the camera. A tiny pigeon immediately steals it.
 
 Audio: Lively city ambience, footsteps, traffic, comedic whooshes, playful music, food-truck sounds, and exaggerated impact effects. No dialogue.
-```
-
-</details>
-
-<a id="seedance-teen-prank-goalpost-phones"></a>
-### Teen prank backfires as phones get stuck on goalpost
-
-<a href="https://x.com/ZoyaAi_/status/2113486934781595986"><img src="../../previews/seedance-teen-prank-goalpost-phones.jpg" width="360"></a>
-
-A timed shot list with a single style line up front keeps the structure clear across four shots. The jump cut into red smoke sets the chaos, and the low angle shot up the goalpost gives the comedic reversal a clear visual payoff.
-
-Seedance 2.5 · Text-to-video · Source: [@ZoyaAi_ on X](https://x.com/ZoyaAi_/status/2113486934781595986) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`teen-drama`](tags.md#tag-teen-drama) [`shot-list`](tags.md#tag-shot-list) [`golden-hour`](tags.md#tag-golden-hour) [`comedy`](tags.md#tag-comedy)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Prompt 
-
-A cinematic teen drama short film, shot in warm golden-hour autumn light on the aluminum bleachers of a high school football stadium. The overall tone is naturalistic and emotionally intimate with a sudden comedic-revenge twist. Shallow depth of field, soft bokeh from sunlight hitting metal bleacher rails, handheld documentary-style camera with gentle drift, 24fps film grain, warm orange-and-teal color grade, lens flares from low sun.
-
-**Shot 1 (0–5s):** Close-mid shot of a teenage girl with soft blonde hair pulled into a messy bun, wearing an off-shoulder cream sweater over a black tank top. She sits on metal bleachers scrolling intently on her phone. Beside her, a teenage boy in a light blue oversized hoodie with shaggy brown hair leans in close over her shoulder, peering at the screen with mild curiosity. Soft rim lighting from the setting sun behind them, blurred silver bleacher rows in the background, a few autumn leaves scattered on the seats.
-
-**Shot 2 (5–9s):** Sudden jump cut — a burst of red smoke or colored powder explodes into frame, enveloping a small group of three teens sitting further down the bleachers. They flinch back in surprise, hands raised defensively to shield their faces, hair and loose strands whipped by the gust of the blast. Golden sunlight scatters through the red haze creating a hazy, dreamlike, slightly chaotic visual. Quick, reactive camera shake sells the surprise.
-
-**Shot 3 (9–14s):** Intimate close-up portrait of a different girl — wavy, sunlit flyaway hair, delicate gold hoop earrings and a thin gold necklace, wearing a white knitted top. She looks down at her phone with a quiet, pensive, slightly worried expression, warm backlight haloing her hair, skin tones glowing in the low sun. The mood shifts from chaos to a quieter, tense beat.
-
-**Shot 4 (14–20s):** Low-angle wide shot looking straight up at a bright yellow steel goalpost crossbar cutting diagonally across a clear, deep-blue late-afternoon sky. Below it, three teenagers stand on the field looking upward with concern and frustration — one boy in a grey hoodie with a black backpack reaches up and starts climbing the vertical post, straining to reach something lodged at the top. Two girls stand nearby, one with long brown hair looking up anxiously, the other in a navy striped sweater raising both hands toward the sky in a pleading/frustrated gesture. Their phones are visibly stuck on top of the crossbar. Blurred autumn-orange treeline and stadium floodlight tower visible at the edges of frame.
-
-**Overall mood/theme:** "Messing with Amelia" backfires — a lighthearted teen revenge-prank narrative where the antagonist group's phones end up stranded on the stadium goalpost, and they're now desperately trying to climb up and fetch them. Comedic-ironic, youthful, slightly cinematic-trailer energy. Aspect ratio 1080x608, widescreen cinematic crop, subtle ambient wind/rustle sound design implied, no dialogue — purely visual storytelling with expressive reactions.
-```
-
-</details>
-
-<a id="seedance-tired-dad-daughter-drawing-reveal"></a>
-### Tired dad melts at daughter's handmade drawing
-
-<a href="https://x.com/Zarnab_with_Ai/status/2105974631106818101"><img src="../../previews/seedance-tired-dad-daughter-drawing-reveal.jpg" width="360"></a>
-
-The prompt sets out the 20 seconds as clear beats (work, distraction, the drawing reveal, the hug) and pins the look with a Pixar family film style, soft warm light and shallow depth of field. Naming small facial cues such as raised eyebrows and subtle eye movement makes the shift from tired to touched readable.
-
-Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2105974631106818101) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`emotional`](tags.md#tag-emotional) [`pixar-style`](tags.md#tag-pixar-style)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a heartwarming cinematic 20-second 3D animated family scene in a cozy home office during a warm evening.
-
-A young father with curly brown hair, expressive eyebrows, and a red-and-blue Spider-Man inspired sweater sits at a wooden desk working on a laptop. Beside him is his adorable little baby girl wearing a beige knitted outfit and a cute bear-ear winter hat.
-
-The baby watches her father closely while he works. The father occasionally looks at her with a tired but loving expression, drinks from a white coffee mug, and continues typing on his laptop. The baby sits beside him in a small high chair, curiously observing everything.
-
-Show the father becoming distracted when the baby interacts with a small red toy car and a plate of food on the desk. Include natural facial expressions, subtle eye movements, gentle hand gestures, and realistic parent-child interaction.
-
-Later, the baby proudly shows her father a handmade drawing of the two of them together with a heart. The father's expression changes from tired and stressed to emotional, surprised, and deeply touched.
-
-End with the father smiling warmly, turning toward his daughter, embracing her lovingly, and giving her a gentle hug.
-
-Style: high-quality cinematic 3D animation, Pixar-inspired family-film aesthetic, soft warm indoor lighting, detailed expressive faces, realistic fabric and hair textures, cozy atmosphere, shallow depth of field, smooth character animation, natural camera movement, emotional storytelling.
-
-Vertical 9:16 composition, cinematic framing, consistent character appearance throughout, smooth transitions, detailed environment, wholesome emotional ending.
 ```
 
 </details>
