@@ -1,6 +1,6 @@
 # 动漫与动画
 
-[返回目录](../../README_zh.md) · 全部 85 条 · [1](video-anime.md) · **2**
+[返回目录](../../README_zh.md) · 全部 86 条 · [1](video-anime.md) · **2**
 
 <a id="seedance-toddler-fruit-names-classroom"></a>
 ### 3D教室里幼儿认识水果名称

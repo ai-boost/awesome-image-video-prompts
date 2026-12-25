@@ -1982,7 +1982,7 @@ SEMANTIC_VARIABLES (AI infers from {{SUBJECT}}):
 <a id="gpt-image-2-6-pixel-jungle-radar-outpost-gif"></a>
 ### Looping pixel jungle outpost with radar dish
 
-<a href="https://x.com/dextune/status/2118523179702624694"><img src="../../previews/gpt-image-2-6-pixel-jungle-radar-outpost-gif.gif" width="360"></a>
+<a href="https://x.com/dextune/status/2118523179702624694"><img src="../../previews/gpt-image-2-6-pixel-jungle-radar-outpost-gif.jpg" width="360"></a>
 
 A 4x4 spritesheet of 16 frames at about 200 ms each, with a fixed camera, turns the scene into a seamless loop. The prompt lists each moving element separately (radar beam, rope swing, birds, creatures) and fixes the buildings and trees in place so the world stays stable between frames.
 
@@ -2175,7 +2175,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 <a id="gpt-image-2-6-tom-and-jerry-cheese-chase"></a>
 ### Jerry grabs cheese as Tom leaps into chase
 
-<a href="https://x.com/MrDasCreates/status/2118590560701481017"><img src="../../previews/gpt-image-2-6-tom-and-jerry-cheese-chase.gif" width="360"></a>
+<a href="https://x.com/MrDasCreates/status/2118590560701481017"><img src="../../previews/gpt-image-2-6-tom-and-jerry-cheese-chase.jpg" width="360"></a>
 
 Timed beats written shot by shot give the model a clear motion order, and explicit squash and stretch plus slapstick cues drive the exaggerated cartoon action. The fixed 1080 by 1080 frame and seamless loop request keep the GIF framing steady.
 
@@ -2225,7 +2225,7 @@ TECHNICAL REQUIREMENTS:
 <a id="gpt-image-2-6-sheep-girl-chat-banner-gif"></a>
 ### Two line chat event banner with a waving sheep girl
 
-<a href="https://x.com/iidaatcnt/status/2118218668408746367"><img src="../../previews/gpt-image-2-6-sheep-girl-chat-banner-gif.gif" width="360"></a>
+<a href="https://x.com/iidaatcnt/status/2118218668408746367"><img src="../../previews/gpt-image-2-6-sheep-girl-chat-banner-gif.jpg" width="360"></a>
 
 Quoting the exact on-image text and asking for a two-line layout keeps the wording correct. The character, pose and bubble style are left to the model, so one short line is enough.
 
@@ -2244,7 +2244,7 @@ GPT Image 2.6 · Text-to-image · Source: [@iidaatcnt on X](https://x.com/iidaat
 <a id="gpt-image-2-6-this-is-fine-dog-gif"></a>
 ### Cartoon dog sipping tea in a burning room
 
-<a href="https://x.com/shitunote/status/2118187063241777311"><img src="../../previews/gpt-image-2-6-this-is-fine-dog-gif.gif" width="360"></a>
+<a href="https://x.com/shitunote/status/2118187063241777311"><img src="../../previews/gpt-image-2-6-this-is-fine-dog-gif.jpg" width="360"></a>
 
 The prompt sets out a four-beat emotional arc in order: calm sipping, dawning alarm, panic, then pretending again, and the frames follow it closely. Naming the frame count, the flat illustration style and a seamless loop keeps the motion contained and repeatable.
 

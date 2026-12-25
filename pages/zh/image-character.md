@@ -186,7 +186,7 @@ Use @ image as the exact character design: long pale-blonde hair, grey eyes, Sly
 <a id="gpt-image-2-6-wrong-person-sticker-gif"></a>
 ### 草帽Q版剑客大喊你认错人了表情包
 
-<a href="https://x.com/0xluffy_eth/status/2118235544459387112"><img src="../../previews/gpt-image-2-6-wrong-person-sticker-gif.gif" width="360"></a>
+<a href="https://x.com/0xluffy_eth/status/2118235544459387112"><img src="../../previews/gpt-image-2-6-wrong-person-sticker-gif.jpg" width="360"></a>
 
 提示词先锁定上传角色图的发型、配色和道具，再固定纯白正方形画布与短循环。主题位填入一句短梗，粗体顶部文字在每一帧位置保持一致。
 
@@ -1008,7 +1008,7 @@ Nano Banana 2 · 文生图 · 出处: [@Xaroon_x on X](https://x.com/Xaroon_x/st
 <a id="gpt-image-2-6-blue-hair-chibi-eating-rice-gif"></a>
 ### Q版角色用筷子吃白米饭
 
-<a href="https://x.com/Gorden_Sun/status/2118166046175908016"><img src="../../previews/gpt-image-2-6-blue-hair-chibi-eating-rice-gif.gif" width="360"></a>
+<a href="https://x.com/Gorden_Sun/status/2118166046175908016"><img src="../../previews/gpt-image-2-6-blue-hair-chibi-eating-rice-gif.jpg" width="360"></a>
 
 上传角色图作为参考，只描述新动作和画面文字，角色设计会被保留，模型据此生成动画。明确要求GIF和准确文字，可得到背景稳定的短循环动画。
 
@@ -1027,7 +1027,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@Gorden_Sun on X](https://x.com/Gor
 <a id="gpt-image-2-6-fish-girl-dozes-off"></a>
 ### Q版大鱼女仆趴在键盘上打瞌睡
 
-<a href="https://x.com/op7418/status/2118181775688241456"><img src="../../previews/gpt-image-2-6-fish-girl-dozes-off.gif" width="360"></a>
+<a href="https://x.com/op7418/status/2118181775688241456"><img src="../../previews/gpt-image-2-6-fish-girl-dozes-off.jpg" width="360"></a>
 
 用两张参考图锁定角色设计，固定镜头加顶部字幕位让每一帧版式稳定。动作是一个逐步加深的单一笑点（闭眼、头垂下、冒出 zzz），结束状态接回开头以便循环，主题那一行是可替换的填空位。
 
@@ -1933,7 +1933,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 <a id="gpt-image-2-6-tanjiro-water-slash-gif"></a>
 ### 像素风炭治郎水流斩击循环动画
 
-<a href="https://x.com/Mayz1169/status/2118245929505669260"><img src="../../previews/gpt-image-2-6-tanjiro-water-slash-gif.gif" width="360"></a>
+<a href="https://x.com/Mayz1169/status/2118245929505669260"><img src="../../previews/gpt-image-2-6-tanjiro-water-slash-gif.jpg" width="360"></a>
 
 参考图锁定角色外观，动作拆分为起手、蓄力、出击、收势和回到起手几个节拍，镜头固定且所有帧共用同一地面线。首尾帧保持一致，因此 GIF 可以无缝循环。
 
@@ -2147,7 +2147,7 @@ Happy Victory Monday 🙌🏻
 <a id="gpt-image-2-6-schoolgirl-reference-dance-gif"></a>
 ### 校服少女角色四帧跳舞动画
 
-<a href="https://x.com/munou_ac/status/2118220485150535796"><img src="../../previews/gpt-image-2-6-schoolgirl-reference-dance-gif.gif" width="360"></a>
+<a href="https://x.com/munou_ac/status/2118220485150535796"><img src="../../previews/gpt-image-2-6-schoolgirl-reference-dance-gif.jpg" width="360"></a>
 
 一句指向参考图的简短指令，让角色的服装、发型和身材比例在各帧中保持不变。只用跳舞和 GIF 两个词，模型就能自行决定动作，无需列出姿势。
 
@@ -2213,7 +2213,7 @@ A collectible fuzzy designer-toy scene where $ SUBJECT becomes soft, expressive,
 <a id="gpt-image-2-6-chibi-cheongsam-girl-gif"></a>
 ### 穿旗袍的Q版少女做可爱跳跃动作
 
-<a href="https://x.com/shinshin86/status/2118225428976705908"><img src="../../previews/gpt-image-2-6-chibi-cheongsam-girl-gif.gif" width="360"></a>
+<a href="https://x.com/shinshin86/status/2118225428976705908"><img src="../../previews/gpt-image-2-6-chibi-cheongsam-girl-gif.jpg" width="360"></a>
 
 附上角色参考图，指令保持简短。模型会保留参考图中的服装和发型，并自行选择可爱的动作，因此各帧角色保持一致。
 
@@ -2232,7 +2232,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@shinshin86 on X](https://x.com/shi
 <a id="gpt-image-2-6-anime-mage-wink-gif"></a>
 ### 动漫法师角色眨眼微笑的循环动图
 
-<a href="https://x.com/uzuyanurp/status/2118133109980041703"><img src="../../previews/gpt-image-2-6-anime-mage-wink-gif.gif" width="360"></a>
+<a href="https://x.com/uzuyanurp/status/2118133109980041703"><img src="../../previews/gpt-image-2-6-anime-mage-wink-gif.jpg" width="360"></a>
 
 以参考图为唯一输入，提示词锁定脸部、发型、服装和饰品，并固定镜头与背景。六步表情顺序、固定帧时长和禁止文字的要求，让循环动画保持稳定。
 
@@ -2299,7 +2299,7 @@ A hyperrealistic, detailed close-up photograph of a meticulously crafted stop-mo
 <a id="gpt-image-2-6-dancing-frog-top-hat"></a>
 ### 戴礼帽跳舞的卡通青蛙
 
-<a href="https://x.com/princess414141/status/2118144125354877152"><img src="../../previews/gpt-image-2-6-dancing-frog-top-hat.gif" width="360"></a>
+<a href="https://x.com/princess414141/status/2118144125354877152"><img src="../../previews/gpt-image-2-6-dancing-frog-top-hat.jpg" width="360"></a>
 
 提示词只写一个主体和它的道具，并把画面顶部文字的位置与内容固定下来，所以各帧文字保持一致，只有青蛙的姿势在变化。文字作为固定锚点，让动作读起来更像连续动画。
 
@@ -2342,7 +2342,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@kabumira862571 on X](https://x.com
 <a id="gpt-image-2-6-waving-laughing-character-gif"></a>
 ### 卡通角色挥手大笑的GIF动画
 
-<a href="https://x.com/okan_aitool/status/2118201578406772887"><img src="../../previews/gpt-image-2-6-waving-laughing-character-gif.gif" width="360"></a>
+<a href="https://x.com/okan_aitool/status/2118201578406772887"><img src="../../previews/gpt-image-2-6-waving-laughing-character-gif.jpg" width="360"></a>
 
 提示词只点明已有角色和两个动作，模型保留角色原有造型，并在各帧中完成挥手和微笑的动画。无需写镜头或时间参数。
 
@@ -2361,7 +2361,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@okan_aitool on X](https://x.com/ok
 <a id="gpt-image-2-6-pixel-hero-sword-swing-gif"></a>
 ### 像素风勇者挥舞发光剑
 
-<a href="https://x.com/YaReYaRu30Life/status/2118166505603153922"><img src="../../previews/gpt-image-2-6-pixel-hero-sword-swing-gif.gif" width="360"></a>
+<a href="https://x.com/YaReYaRu30Life/status/2118166505603153922"><img src="../../previews/gpt-image-2-6-pixel-hero-sword-swing-gif.jpg" width="360"></a>
 
 直接要求生成 GIF 并指定像素画风，使各帧角色保持一致。剑上的光效被单独描述，挥动的动作因此在各帧中清楚可读。
 
@@ -2381,7 +2381,7 @@ GIFを作成。ドット絵の勇者。
 <a id="gpt-image-2-6-chibi-boy-sticker-set"></a>
 ### 卡通小男孩十二款表情包配文字
 
-<a href="https://x.com/ai_bange/status/2118339480365277460"><img src="../../previews/gpt-image-2-6-chibi-boy-sticker-set.gif" width="360"></a>
+<a href="https://x.com/ai_bange/status/2118339480365277460"><img src="../../previews/gpt-image-2-6-chibi-boy-sticker-set.jpg" width="360"></a>
 
 上传一张照片作为角色参考，并为十二种心情分别设计动作，角色外观在整组中保持一致。文案按每个动作单独设计并放在角色旁边，既清晰可读，也不遮挡脸部。
 
@@ -2458,7 +2458,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@ai_bange on X](https://x.com/ai_ba
 <a id="gpt-image-2-6-pixel-character-bolt-blast-gif"></a>
 ### 像素风男子用紫色闪电击飞螺母与螺栓
 
-<a href="https://x.com/YaReYaRu30Life/status/2118167174053597233"><img src="../../previews/gpt-image-2-6-pixel-character-bolt-blast-gif.gif" width="360"></a>
+<a href="https://x.com/YaReYaRu30Life/status/2118167174053597233"><img src="../../previews/gpt-image-2-6-pixel-character-bolt-blast-gif.jpg" width="360"></a>
 
 附上三面图作为参考，角色设计在各帧中保持一致；一句提示词同时指定了特效颜色和动作。画面依次推进：蓄力、放出闪电、零件飞散、尘土落下。
 
@@ -2477,7 +2477,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@YaReYaRu30Life on X](https://x.com
 <a id="gpt-image-2-6-diligent-bee-daily-checkin-gif"></a>
 ### 卡通小蜜蜂在手机上发帖打卡
 
-<a href="https://x.com/MrGafish/status/2118217749680025722"><img src="../../previews/gpt-image-2-6-diligent-bee-daily-checkin-gif.gif" width="360"></a>
+<a href="https://x.com/MrGafish/status/2118217749680025722"><img src="../../previews/gpt-image-2-6-diligent-bee-daily-checkin-gif.jpg" width="360"></a>
 
 简短的中文提示说明了格式（GIF）、平台（X）和寓意，把小蜜蜂、道具和文案交给模型发挥。四帧重复同一个发帖动作，循环起来很稳。
 
@@ -2496,7 +2496,7 @@ GPT Image 2.6 · 文生图 · 出处: [@MrGafish on X](https://x.com/MrGafish/st
 <a id="gpt-image-2-6-whale-girl-eating-rice-gif"></a>
 ### 鲸鱼娘用勺子吃白米饭
 
-<a href="https://x.com/gantrols/status/2118147326351159730"><img src="../../previews/gpt-image-2-6-whale-girl-eating-rice-gif.gif" width="360"></a>
+<a href="https://x.com/gantrols/status/2118147326351159730"><img src="../../previews/gpt-image-2-6-whale-girl-eating-rice-gif.jpg" width="360"></a>
 
 附上角色参考图，每一帧的人物形象都能保持一致，提示词只需说明主体和吃饭的动作。指令保持简短，由参考图决定动画中的角色外观。
 
@@ -2515,7 +2515,7 @@ Create a GIF of 鲸鱼娘干白饭饭，附图是人物形象参考图
 <a id="gpt-image-2-6-white-dog-heart-loop-gif"></a>
 ### 头顶飘爱心的白色线条小狗
 
-<a href="https://x.com/CalosLaw/status/2118199125707547102"><img src="../../previews/gpt-image-2-6-white-dog-heart-loop-gif.gif" width="360"></a>
+<a href="https://x.com/CalosLaw/status/2118199125707547102"><img src="../../previews/gpt-image-2-6-white-dog-heart-loop-gif.jpg" width="360"></a>
 
 提示词把每个动作写成清晰可见的小动作（左右摇摆、摇尾巴、笑眼、头顶爱心），让表情包尺寸下每一帧都容易辨认。纯白背景加上首尾无缝循环和正方形构图的要求，使各帧形象保持一致。
 
@@ -2534,7 +2534,7 @@ GPT Image 2.6 · 文生图 · 出处: [@CalosLaw on X](https://x.com/CalosLaw/st
 <a id="gpt-image-2-6-claymation-kitten-ball-pit-gif"></a>
 ### 黏土定格风小猫在球池中玩耍
 
-<a href="https://x.com/dreamwieber/status/2118191599872344467"><img src="../../previews/gpt-image-2-6-claymation-kitten-ball-pit-gif.gif" width="360"></a>
+<a href="https://x.com/dreamwieber/status/2118191599872344467"><img src="../../previews/gpt-image-2-6-claymation-kitten-ball-pit-gif.jpg" width="360"></a>
 
 提示词用一句话同时点明媒介（黏土定格风）和场景，并要求生成动态 GIF，因此风格和嬉戏动作都由模型自行决定。若想更可控，可以补充镜头角度或帧数。
 
@@ -2613,7 +2613,7 @@ No text, captions, speech bubbles, numbering, logos, or watermarks.
 <a id="gpt-image-2-6-monkey-lantern-looping-gif"></a>
 ### 身披连帽大衣手提灯笼的小猴子
 
-<a href="https://developers.openai.com/api/docs/guides/image-prompting#generate-a-looping-gif"><img src="../../previews/gpt-image-2-6-monkey-lantern-looping-gif.gif" width="360"></a>
+<a href="https://developers.openai.com/api/docs/guides/image-prompting#generate-a-looping-gif"><img src="../../previews/gpt-image-2-6-monkey-lantern-looping-gif.jpg" width="360"></a>
 
 固定镜头，并描述从固定起始姿势出发的抬灯、抬头眨眼再放回的单一动作弧线，动作才能平滑闭合成循环。明确写出大衣、灯笼和小屋等元素，能让每一帧的主体保持一致。
 
@@ -2632,7 +2632,7 @@ A little monkey in an olive-green hooded coat stands in a snowy pine forest at d
 <a id="gpt-image-2-6-orange-cat-goodnight-gif"></a>
 ### 橘猫打哈欠后抱着月亮抱枕裹进毯子
 
-<a href="https://x.com/eeseverlasting/status/2118248165396848968"><img src="../../previews/gpt-image-2-6-orange-cat-goodnight-gif.gif" width="360"></a>
+<a href="https://x.com/eeseverlasting/status/2118248165396848968"><img src="../../previews/gpt-image-2-6-orange-cat-goodnight-gif.jpg" width="360"></a>
 
 一句简短指令加上一张参考图，模型就能自行补全从打哈欠到入睡的故事节奏，同时保持角色外观一致。日文台词被明确写进需求，因此会以画面文字的形式出现在最后一帧。
 
@@ -2651,7 +2651,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@eeseverlasting on X](https://x.com
 <a id="gpt-image-2-6-robot-accidental-selfie-gif"></a>
 ### 机器人自拍时眨眼并抬手
 
-<a href="https://x.com/nixus404/status/2118180448840872167"><img src="../../previews/gpt-image-2-6-robot-accidental-selfie-gif.gif" width="360"></a>
+<a href="https://x.com/nixus404/status/2118180448840872167"><img src="../../previews/gpt-image-2-6-robot-accidental-selfie-gif.jpg" width="360"></a>
 
 将画面设定为意外自拍，形成手持近景视角，机器人占满画面，其小动作显得随意自然。让主体是模型自身，使角色在各帧中保持一致。
 
@@ -2670,7 +2670,7 @@ Create an animated GIF of yourself, as if you were taking an accidental selfie w
 <a id="gpt-image-2-6-robot-pouring-coffee-gif"></a>
 ### 可爱机器人往杯中倒咖啡
 
-<a href="https://x.com/sousoccer6/status/2118210705585537226"><img src="../../previews/gpt-image-2-6-robot-pouring-coffee-gif.gif" width="360"></a>
+<a href="https://x.com/sousoccer6/status/2118210705585537226"><img src="../../previews/gpt-image-2-6-robot-pouring-coffee-gif.jpg" width="360"></a>
 
 只用一句主体加动作的日文提示即可，模型会自行补全咖啡馆场景、道具和倒水动作，各帧中机器人的脸和围裙保持一致，动画读起来像同一个连续镜头。
 
