@@ -3648,7 +3648,7 @@ frame_duration_ms =
 <a id="gpt-image-2-6-pelican-riding-bicycle-gif"></a>
 ### Pelican in a helmet riding a bicycle
 
-<a href="https://x.com/SSHCodes/status/2118127375481504100"><img src="../../previews/gpt-image-2-6-pelican-riding-bicycle-gif.gif" width="360"></a>
+<a href="https://x.com/SSHCodes/status/2118127375481504100"><img src="../../previews/gpt-image-2-6-pelican-riding-bicycle-gif.jpg" width="360"></a>
 
 A single plain sentence that names the subject, the action and the gif format is enough. The model keeps the pelican, bike and seaside backdrop consistent across frames, so the loop reads as one continuous ride.
 
@@ -3690,7 +3690,7 @@ prompt: {"subject": {"description": "A beautiful young woman with long straight 
 <a id="gpt-image-2-6-heisei-flip-phone-decomail-gif"></a>
 ### Flip phone shows Heisei decomail animation in Tokyo street
 
-<a href="https://x.com/rem_rev/status/2118252486360498485"><img src="../../previews/gpt-image-2-6-heisei-flip-phone-decomail-gif.gif" width="360"></a>
+<a href="https://x.com/rem_rev/status/2118252486360498485"><img src="../../previews/gpt-image-2-6-heisei-flip-phone-decomail-gif.jpg" width="360"></a>
 
 A one-line Japanese prompt names only the era and the format, and the model fills in iconic period props: a flip phone, Shibuya 109, and Tokyo Tower. Asking for an SNS GIF produces a short sequence where the phone screen content changes from frame to frame.
 
@@ -3709,7 +3709,7 @@ GPT Image 2.6 · Text-to-image · Source: [@rem_rev on X](https://x.com/rem_rev/
 <a id="gpt-image-2-6-sunglasses-cat-dancing-gif"></a>
 ### Sunglasses cat dancing in a purple-lit room
 
-<a href="https://x.com/SSSS_CRYPTOMAN/status/2118144429848748108"><img src="../../previews/gpt-image-2-6-sunglasses-cat-dancing-gif.gif" width="360"></a>
+<a href="https://x.com/SSSS_CRYPTOMAN/status/2118144429848748108"><img src="../../previews/gpt-image-2-6-sunglasses-cat-dancing-gif.jpg" width="360"></a>
 
 A one-line brief that names the output format (GIF), the subject and the tone (meme). The model fills in the dance, room and styling, and the four frames loop cleanly.
 
@@ -3728,7 +3728,7 @@ GPT Image 2.6 · Text-to-image · Source: [@SSSS_CRYPTOMAN on X](https://x.com/S
 <a id="gpt-image-2-6-elderly-man-splitting-firewood-gif"></a>
 ### Elderly man splitting firewood in a snowy yard
 
-<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-elderly-man-splitting-firewood-gif.gif" width="360"></a>
+<a href="https://x.com/koe_ai414/status/2118153765094351279"><img src="../../previews/gpt-image-2-6-elderly-man-splitting-firewood-gif.jpg" width="360"></a>
 
 One plain sentence names the subject, season, place and action, and the closing GIF request makes the output an animated loop. The swing, snow and wooden house are left for the model to fill in, so no camera or style direction is needed.
 
@@ -3747,7 +3747,7 @@ GPT Image 2.6 · Text-to-image · Source: [@koe_ai414 on X](https://x.com/koe_ai
 <a id="gpt-image-2-6-luminol-beaker-vortex-gif"></a>
 ### Glowing beaker vortex turns blue, green and magenta
 
-<a href="https://x.com/ZHENGJUNTING92/status/2118252052556255364"><img src="../../previews/gpt-image-2-6-luminol-beaker-vortex-gif.gif" width="360"></a>
+<a href="https://x.com/ZHENGJUNTING92/status/2118252052556255364"><img src="../../previews/gpt-image-2-6-luminol-beaker-vortex-gif.jpg" width="360"></a>
 
 Pinning the camera to a close overhead view of the beaker rim keeps the swirl readable. Ordering the beats as spin, drip, then glow, and naming each dye with its emission colour, gives the output a clear sequence and palette.
 
@@ -3832,7 +3832,7 @@ NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exagg
 <a id="gpt-image-2-6-paper-boat-bobbing-gif"></a>
 ### White paper boat bobbing on rippling blue water
 
-<a href="https://x.com/thinkszyg/status/2118166234495947044"><img src="../../previews/gpt-image-2-6-paper-boat-bobbing-gif.gif" width="360"></a>
+<a href="https://x.com/thinkszyg/status/2118166234495947044"><img src="../../previews/gpt-image-2-6-paper-boat-bobbing-gif.jpg" width="360"></a>
 
 Naming the output as a looping GIF and the motion in one plain sentence is enough. The model keeps the camera fixed and adds the water ripples and reflections on its own.
 
@@ -3851,7 +3851,7 @@ Make a looping GIF of a paper boat bobbing on the water.
 <a id="gpt-image-2-6-polka-dot-bodysuit-hip-wiggle-gif"></a>
 ### Man in polka dot bodysuit doing a hip wiggle
 
-<a href="https://x.com/TaikiTaiki04/status/2118177315176001988"><img src="../../previews/gpt-image-2-6-polka-dot-bodysuit-hip-wiggle-gif.gif" width="360"></a>
+<a href="https://x.com/TaikiTaiki04/status/2118177315176001988"><img src="../../previews/gpt-image-2-6-polka-dot-bodysuit-hip-wiggle-gif.jpg" width="360"></a>
 
 One short Japanese sentence that names the GIF format and a single motion is enough to get a looping dance clip. The plain green backdrop keeps the figure's outline steady from frame to frame.
 
@@ -3987,7 +3987,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 <a id="gpt-image-2-6-ginger-kitten-feather-gif"></a>
 ### Ginger kitten paws at feather toy in living room
 
-<a href="https://x.com/meigesir/status/2118248846648287720"><img src="../../previews/gpt-image-2-6-ginger-kitten-feather-gif.gif" width="360"></a>
+<a href="https://x.com/meigesir/status/2118248846648287720"><img src="../../previews/gpt-image-2-6-ginger-kitten-feather-gif.jpg" width="360"></a>
 
 A fixed camera at floor height and frame by frame beats (the kitten grows and its paw reaches the lens) make the loop easy to read. The closing line about the same kitten, room and lighting keeps the subject consistent across the animation.
 
@@ -4006,7 +4006,7 @@ Animated 9-frame looping GIF. Fixed camera at floor level, bright cozy living ro
 <a id="gpt-image-2-6-nyc-snow-globe-gif"></a>
 ### NYC snow globe with falling snow
 
-<a href="https://x.com/dreamwieber/status/2118190877567037732"><img src="../../previews/gpt-image-2-6-nyc-snow-globe-gif.gif" width="360"></a>
+<a href="https://x.com/dreamwieber/status/2118190877567037732"><img src="../../previews/gpt-image-2-6-nyc-snow-globe-gif.jpg" width="360"></a>
 
 A short prompt that names only the subject and the medium (snow globe) lets the model supply the glass refraction, warm light and skyline detail. The animated gif request keeps the scene fixed while the snow drifts across frames.
 
@@ -4025,7 +4025,7 @@ generate an animated gif of a beautiful NYC snow globe
 <a id="gpt-image-2-6-psychedelic-cat-dancing-gif"></a>
 ### Kitten dances on hind legs before psychedelic swirls
 
-<a href="https://x.com/xedrik7/status/2118258491043483978"><img src="../../previews/gpt-image-2-6-psychedelic-cat-dancing-gif.gif" width="360"></a>
+<a href="https://x.com/xedrik7/status/2118258491043483978"><img src="../../previews/gpt-image-2-6-psychedelic-cat-dancing-gif.jpg" width="360"></a>
 
 A short subject with one clear motion verb, dancing, gives the model a single action to animate. The phrase psychedelic gif sets both the swirling background and the animated format in one step.
 
@@ -4044,7 +4044,7 @@ psychedelic gif of cat dancing
 <a id="gpt-image-2-6-robot-dancing-lagos-street-gif"></a>
 ### Robot dancing on a busy Lagos street
 
-<a href="https://x.com/o_adeeko/status/2118203950306410729"><img src="../../previews/gpt-image-2-6-robot-dancing-lagos-street-gif.gif" width="360"></a>
+<a href="https://x.com/o_adeeko/status/2118203950306410729"><img src="../../previews/gpt-image-2-6-robot-dancing-lagos-street-gif.jpg" width="360"></a>
 
 A single sentence names the subject, action, setting and a looping request, which keeps the four frames as one consistent pose cycle. The loop instruction does the work of making the animation repeat cleanly.
 
@@ -4063,7 +4063,7 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 <a id="gpt-image-2-6-steaming-ramen-bowl-chopsticks"></a>
 ### Steaming ramen bowl with chopsticks on dark counter
 
-<a href="https://x.com/Superboy4949/status/2118627045379105006"><img src="../../previews/gpt-image-2-6-steaming-ramen-bowl-chopsticks.gif" width="360"></a>
+<a href="https://x.com/Superboy4949/status/2118627045379105006"><img src="../../previews/gpt-image-2-6-steaming-ramen-bowl-chopsticks.jpg" width="360"></a>
 
 Lighting does the work here: a single warm lantern source from the left against a dark background gives the bowl its glow and depth. Small sensory details such as rising steam, glossy noodles and chopsticks on the rim make the still feel real.
 
