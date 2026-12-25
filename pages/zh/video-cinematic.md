@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 211 条 · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 213 条 · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
 
 <a id="h3-character-detail-montage"></a>
 ### 二十镜头角色细节蒙太奇，最后才露脸
@@ -4035,6 +4035,87 @@ Edit @Video 1 to remove the foreground person. Keep everything else unchanged, i
 
 输入素材: [1](https://static--19.klingai-cdn-aws.com/kling-blog/presigned_url/968b27e4-43a2-4757-b744-074878d87095_1-4-1.mp4)
 
+<a id="muse-micro-expressions-8-generations-with-bridge-clip"></a>
+### 微表情：8 段生成 + 桥接片段
+
+<a href="https://x.com/second_bassoon/status/2133697799141146822"><img src="../../previews/muse-micro-expressions-8-generations-with-bridge-clip.jpg" width="360"></a>
+
+八段微表情特写用桥接片段缝合，是跨表情的人脸一致性压力测试。
+
+Muse Video 2.0 · 文生视频 · 出处: [@second_bassoon on X](https://x.com/second_bassoon/status/2133697799141146822)
+
+[`micro-expression`](tags.md#tag-micro-expression) [`face-consistency`](tags.md#tag-face-consistency) [`close-up`](tags.md#tag-close-up) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Clip 1: Extreme close-up of an elderly man's face against a plain dark background, soft window light from the left. He stares blankly, exhausted, eyes unfocused. Very slowly, his eyebrows lift a fraction as if hearing a distant familiar voice. Real skin texture, every wrinkle and pore visible, shallow depth of field. No camera movement. Silence except faint room tone.
+
+Clip 2 (bridge): Same man, same framing and lighting, identical face and grey sweater. The faint recognition fades; his gaze drops down and to the side, jaw tightening, holding back emotion. A single slow blink. Nothing else moves.
+
+Clip 3: Same setup. He looks back up, eyes now wet and shining. His lips part slightly, then press together as he fights a tremble. A tear gathers but does not fall. Breathing becomes audible, shaky.
+
+Clip 4 (bridge): Same man and framing. He closes his eyes for two full seconds, exhales slowly through his nose, shoulders dropping as grief settles. When his eyes open, they are red-rimmed but calmer.
+
+Clip 5: Same setup. A memory seems to reach him: the corners of his mouth twitch upward against his will, a fragile, surprised half-smile through tears. He gives one small, disbelieving shake of the head.
+
+Clip 6 (bridge): Same man, same light. The half-smile softens into something grateful; he wants to speak but only manages a whispered, broken 'thank you', lips trembling, eyes locked on someone just off camera.
+
+Clip 7: Same framing. He lifts one wrinkled hand slowly into frame and presses it flat over his heart, fingers spreading, holding it there. His expression settles into quiet peace, tears finally rolling down both cheeks.
+
+Clip 8: Same setup, final beat. He lowers his hand, looks directly into the lens with clear, calm eyes, and gives a single slow nod, as if saying goodbye. Hold on his face for two seconds, then fade to black. No text, no music, only his breathing and faint room tone throughout all clips.
+
+Consistency rules for every clip: identical face, age, grey sweater, background, lighting direction and camera position; photorealistic skin; no morphing; no extra people; no captions.
+```
+
+</details>
+
+<a id="muse-the-stopped-clock-hong-kong-crime-short"></a>
+### 《停摆的钟》港式犯罪短片
+
+<a href="https://x.com/joshesye/status/2133463965032222865"><img src="../../previews/muse-the-stopped-clock-hong-kong-crime-short.jpg" width="360"></a>
+
+30 秒香港犯罪短片，以停摆的钟为母题；多镜头结构，带对白与同步音频。
+
+Muse Video 2.0 · 文生视频 · 出处: [@joshesye on X](https://x.com/joshesye/status/2133463965032222865)
+
+[`crime`](tags.md#tag-crime) [`short-film`](tags.md#tag-short-film) [`multi-shot`](tags.md#tag-multi-shot) [`dialogue`](tags.md#tag-dialogue) [`hong-kong`](tags.md#tag-hong-kong)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+DIRECTOR PROMPT /《停摆的钟》
+Duration：30秒
+Aspect Ratio：16:9 横屏
+Genre：香港犯罪片、双女主、卧底悬疑、身份反转、心理博弈。
+
+OVERALL STYLE / 整体风格
+写实港式犯罪电影质感，深夜香港旧城区，冷青绿色霓虹与钨丝暖黄双色光交织，高对比度，深邃阴影，真实皮肤纹理，轻微胶片颗粒，电影级浅景深，克制的手持呼吸感。
+潮湿、安静、危险、暧昧而充满猜疑。
+摄影机像一个藏在暗处的第三者，始终观察两个女人的眼神、手指、呼吸、停顿和细微表情变化。
+镜头运动必须服务剧情信息的揭露。前半段通过缓慢推进制造压迫感，中段通过横移揭示空间关系，结尾用一次缓慢拉远收束情绪。
+所有对白为粤语，低声、克制，带真实的呼吸和停顿。环境声：远处电车铃、雨滴落在铁皮棚、老式挂钟的滴答声——但挂钟在结尾停摆。
+
+CHARACTERS / 人物
+阿玲（30岁）：卧底警员，短发，黑色风衣，左手腕一道旧疤。表面冷静，手指却一直摩挲一枚旧硬币。
+阿May（28岁）：茶餐厅老板娘的女儿，长卷发，红色针织衫，笑容甜美，眼神却始终在试探。
+
+SCENE / 场景
+深夜打烊后的旧式茶餐厅。卷闸门半拉，霓虹招牌的绿光从门缝切进来。墙上挂钟显示11:58。桌上两杯冻柠茶，一部翻盖手机，一把没有上膛的手枪被餐巾盖住一半。
+
+SHOT LIST / 分镜
+[0-6s] 全景缓慢推进：空荡的茶餐厅，阿玲背对镜头坐在卡座里，挂钟滴答。阿May端着柠茶走入画面，放在她面前，轻声：'你迟到了三年。'
+[6-12s] 过肩近景：阿玲抬眼，手指停住硬币：'你等的人，三年前已经死了。'阿May的笑容僵了半秒，随即更甜：'那你是谁？'
+[12-19s] 横移镜头揭示桌下：阿May的脚尖正轻轻把一只黑色手提包推向阿玲；与此同时，阿玲的手在桌下握住了枪柄。两人上半身却仍在微笑对视。
+[19-25s] 特写交替：翻盖手机在桌上震动，屏幕显示'阿妈'。阿May眼神第一次慌乱。阿玲把手机推回去：'接吧。她等你回家吃饭。'
+[25-30s] 缓慢拉远至全景：阿May接起电话，背过身去，肩膀微微发抖。阿玲起身走向卷闸门，停在绿光里回头。挂钟的秒针停在12点整，滴答声消失。黑屏前最后一句画外音，阿玲：'钟停了，我们就都自由了。'
+
+NEGATIVE / 禁止
+不要枪战，不要爆炸，不要夸张表演，不要偶像剧式打光，不要人物换脸或服装变化，不要多余人物，不要字幕，不要英文对白。
+```
+
+</details>
+
 <a id="omni-shoes-tilt-up"></a>
 ### 从鞋子起幅，上摇，再拉开
 
@@ -4195,105 +4276,6 @@ Visual Style: Premium Pixar-inspired 3D animation, stylized yet highly detailed 
 Character Consistency: Maintain consistent facial features, hairstyles, clothing, body proportions, and colors throughout all scenes. Ensure smooth transitions, believable body language, realistic tears, synchronized facial expressions, and no character morphing.
 
 Audio: Natural toddler crying, subtle indoor ambience, soft footsteps, and light comedic background music. No dialogue or subtitles.
-```
-
-</details>
-
-<a id="seedance-baby-family-bedroom-short"></a>
-### 宝宝在卧室里玩弄熟睡母亲的头发
-
-<a href="https://x.com/Zarnab_with_Ai/status/2103436558422638792"><img src="../../previews/seedance-baby-family-bedroom-short.jpg" width="360"></a>
-
-提示词把片段按0到19秒拆成多个时间段，每段一个镜头并写明运镜，例如特写、宝宝视角高度从背后跟随的平移、低角度拍摄。结尾单独重复身份锁定要求，固定宝宝的发型、白色连体衣以及父母的外观，风格与镜头也写成独立段落，便于更换场景文字而不丢失整体质感。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2103436558422638792) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`multi-shot`](tags.md#tag-multi-shot) [`tracking-shot`](tags.md#tag-tracking-shot)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a heartwarming cinematic 3D animated short film in a high-quality family-animation style, vertical 9:16.
-
-A cute chubby baby with big expressive eyes, soft brown hair, realistic baby proportions, wearing a simple white onesie, is in a warm cozy bedroom with his sleeping young mother.
-
-SCENE 1 — 0–5 seconds:
-The baby sits behind his sleeping mother on a comfortable bed and gently touches and plays with her hair. The mother sleeps peacefully with her head resting on a soft pillow. The baby smiles mischievously and looks at her with curiosity. Warm golden morning sunlight enters through sheer curtains. Cozy wooden bed, bedside lamp, soft blankets, peaceful family atmosphere. Cinematic close-up shots, shallow depth of field, soft volumetric lighting.
-
-SCENE 2 — 5–9 seconds:
-The baby slowly crawls over the bed toward the edge. The mother begins to wake up and looks surprised as she realizes the baby is moving away. She raises her head and reaches toward him. The baby continues crawling with an excited expression. Natural character movement and realistic baby gestures.
-
-SCENE 3 — 9–13 seconds:
-The baby carefully climbs down from the bed and crawls across the bedroom floor toward the open doorway. The camera follows from behind at the baby's eye level. Warm wooden flooring, soft morning light, cozy home interior, cinematic tracking shot.
-
-SCENE 4 — 13–16 seconds:
-The baby crawls through the hallway toward the entrance of the home. The camera smoothly follows behind him as he moves across the polished wooden floor. His tiny hands and knees move naturally. Emotional, playful family atmosphere.
-
-SCENE 5 — 16–19 seconds:
-A loving young father appears and picks up the baby in his arms. The father smiles warmly and looks at his child with affection. The baby happily touches his father's face and gives him a gentle kiss on the cheek. Warm indoor lighting, emotional close-up, beautiful family moment.
-
-STYLE:
-Premium cinematic 3D animation, adorable family-friendly aesthetic, expressive characters, realistic soft skin and hair, detailed facial expressions, physically accurate lighting, warm golden color palette, soft shadows, realistic cloth and blanket textures, smooth natural body movement, cinematic depth of field, subtle camera motion, high-end animated movie quality, polished rendering, emotionally wholesome storytelling.
-
-CAMERA:
-Smooth cinematic camera movement, close-ups, medium shots, low-angle baby perspective, gentle tracking shots, shallow depth of field, natural focus transitions.
-
-IMPORTANT:
-Maintain consistent character identity throughout the entire video. Keep the baby’s facial features, hairstyle, clothing, body proportions and appearance consistent. Keep the mother and father visually consistent between scenes. No text, no subtitles, no watermark, no distorted anatomy, no extra fingers or limbs, no flickering, no sudden character changes.
-```
-
-</details>
-
-<a id="seedance-beach-rescue-playful-seawater-spit"></a>
-### 海滩急救以顽皮喷水收尾
-
-<a href="https://x.com/Harry_thingss/status/2104579594695409840"><img src="../../previews/seedance-beach-rescue-playful-seawater-spit.jpg" width="360"></a>
-
-把15秒拆成三个定时段落，每段都有景别、运镜和情绪转折，从惊慌到释然再到大笑。固定的角色描述、从手到脸的变焦、声音清单和负面提示共同稳住人物、服装和基调。
-
-Seedance 2.5 · 文生视频 · 出处: [@Harry_thingss on X](https://x.com/Harry_thingss/status/2104579594695409840) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`beach`](tags.md#tag-beach) [`emotional-drama`](tags.md#tag-emotional-drama) [`timeline-prompt`](tags.md#tag-timeline-prompt) [`handheld`](tags.md#tag-handheld) [`golden-hour`](tags.md#tag-golden-hour)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-PHOTOREALISTIC CINEMATIC VIDEO, 15 sec, 16:9, 35mm lens, shallow depth of field, warm golden-hour light, high-end film look.
-
-CHARACTERS (identical in every frame): Woman, mid-20s, curvy Indian/Latina, wavy shoulder-length brown hair (soaked, on sand), soft makeup, wet olive-green sleeveless bodycon midi dress, gold chain necklace, hoop earrings, watch on left wrist, small floral tattoo on right forearm. Realistic skin, water droplets, sand grains. Boyfriend: early-30s, athletic, wet white t-shirt, dark shorts, short wet hair.
-
-LOCATION: Quiet beach, wet sand, foaming waves behind, side sunlight with rim light on wet hair and skin, light sea breeze.
-
-0-5s: Wide-to-medium shot, slow push-in at sand level. She lies on her back, eyes closed. He drops to his knees, urgently tilts her head and performs rescue-style chest compressions, realistic and non-graphic. Worried, panicked face; water drips from his hair. A wave washes near her feet.
-
-5-10s: Close-up, slight handheld push-in on her hand and face. Her fingers twitch, hand curls, eyelids flutter, chest rises with a breath. He notices, freezes, panic turns to deep relief. Rack focus from her hand to his face.
-
-10-15s: Medium close-up at sand level, both in frame. Still lying down, she opens her eyes, smiles mischievously, and playfully spits a small burst of seawater at his face. Droplets arc slowly, catching sunlight. He recoils, blinks, then laughs in shock. She looks relieved and amused. End on a warm two-shot.
-
-CAMERA: smooth, slight handheld, slow push-ins, no sudden cuts.
-AUDIO: waves, seagulls, wind, her small cough, soft laughter, light emotional score.
-NEGATIVE: no blood, no gore, no distortion, no extra fingers, no face morphing, no outfit or jewelry change, no text, no watermark, no cartoon or plastic skin.
-```
-
-</details>
-
-<a id="seedance-beret-woman-masked-men-formation"></a>
-### 贝雷帽女子静立于蓝头套男群列队之中
-
-<a href="https://x.com/noorlewisx/status/2117850726021914955"><img src="../../previews/seedance-beret-woman-masked-men-formation.jpg" width="360"></a>
-
-提示词将女子固定在画面中央，并详细列出服装与配饰，使主体形象保持稳定；对群体统一描述相同的西装、衬衫、领带和头套，让背景人群整齐列队，无需逐一命名。
-
-Seedance 2.5 · 文生视频 · 出处: [@noorlewisx on X](https://x.com/noorlewisx/status/2117850726021914955) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`fashion`](tags.md#tag-fashion) [`editorial`](tags.md#tag-editorial) [`crowd`](tags.md#tag-crowd) [`masks`](tags.md#tag-masks)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A cinematic fashion editorial still of a striking woman standing confidently in the center of a large group of young men. She has fair skin, sharp features, dark hair in a low bun, wearing a black beret, an elegant black off-shoulder velvet top, layered pearl necklaces, and pearl earrings. She holds a cigarette near her lips with a calm, intense gaze.
-Surrounding her are dozens of men in identical black suits, white shirts, and striped ties, all wearing light blue distressed balaclavas with eye and mouth cutouts. Some have small emblems on their jackets. They stand in rigid formation, creating a powerful, almost cult-like atmosphere.
-Wide shot composition, the woman perfectly centered, men filling the frame in front of a brick building with a large arched doorway. Dramatic natural lighting, high fashion mood, photorealistic, ultra detailed, 8k, cinematic color grading
 ```
 
 </details>
