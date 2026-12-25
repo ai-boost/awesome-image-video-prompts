@@ -1,0 +1,24 @@
+id: fooocus-flatlay-linen-blazer-tryon
+title:
+  en: Flat-lay linen blazer virtual try-on preserving collar and fabric drape
+  zh: 亚麻西装平铺图虚拟试穿（保留领口贴合与面料垂感）
+model: Nano Banana Pro
+mode: image-edit
+category: fashion
+tags:
+- virtual-try-on
+- fashion
+- ecommerce
+- reference-image
+- identity-preserving
+source:
+  name: Fooocus.one AI Clothes Changer
+  url: https://fooocus.one/apps/ai-clothes-changer
+  credit: Fooocus.one Community
+  captured: '2026-12-19'
+  posted: '2026-12-19'
+notes:
+  en: 'Transfers a flat-lay linen blazer from Image 2 onto the portrait in Image 1 while locking face, hairstyle, posture, and daylight direction. Works cleanly when arm posture leaves the torso unobstructed.'
+  zh: 将图 2 中的亚麻西装平铺图自然穿在图 1 人物身上，严格保留人脸、发型、姿态与自然光影方向，适合电商平铺图上身预览。
+prompt: |
+  Replace the upper-body top worn by the person in Image 1 with the oatmeal linen blazer shown in Image 2. Preserve the person's exact face, skin tone, hairstyle, hand position, body proportions, and original outdoor daylight background from Image 1. Match the woven linen texture, lapel notch shape, collar fit, button spacing, and natural fabric drape around the shoulders and waist from Image 2, blending shadows seamlessly with the ambient lighting.
