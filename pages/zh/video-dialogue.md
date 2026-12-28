@@ -1,6 +1,6 @@
 # 对白与口播
 
-[返回目录](../../README_zh.md) · 全部 61 条
+[返回目录](../../README_zh.md) · 全部 62 条
 
 <a id="seedance-cafe-table-multi-angle-reshoot"></a>
 ### 咖啡馆桌边讲话重拍成十三个新机位
@@ -2821,6 +2821,156 @@ Seedance 2.5 · 文生视频 · 出处: [@Zyrellix on X](https://x.com/Zyrellix/
 ```text
 A cinematic 30-second short film, photorealistic, Korean riverside picnic aesthetic, late afternoon golden hour fading into night.A young East-Asian woman with a short black bob sits cross-legged on a beige gingham picnic blanket on green grass beside a wide river. Behind her: a long blue bridge, distant city skyline, and a tall tower. She wears an oversized white-and-blue pinstripe shirt, loose black necktie, sheer tulle overskirt, dark mini skirt, white socks, and black loafers. In front of her: a plastic cup of iced cola, a cardboard fried-chicken box, a small fluffy pom-pom, and extra chicken pieces.A chubby gray-and-white tabby cat wearing a knitted beige tiger hat with ears, stripes, and cartoon teeth sits and walks on the blanket.Shot 1 (0–3s): Wide shot. Girl calmly eats a fried chicken drumstick. The cat rolls on its back, then stands and walks toward her, staring at the chicken.Shot 2 (3–6s): Girl looks at the cat and says clearly in English, soft but firm: “No. This is mine.” The cat rears up on hind legs and bats at her arm like a tiny tiger.Shot 3 (6–10s): Wind blows her hair. She flinches, eyes squeezed shut, mouth open in a comic yell as the cat slaps her sleeve, then she sighs and says clearly: “Okay, okay. Eat. Just eat.”
 Shot 4 (10–16s): Cat grabs a drumstick from the box with both paws, sits upright like a person, and nibbles it with eyes half-closed, blissful. Girl watches, then takes another bite of her own chicken.Shot 5 (16–19s): Girl stands up, gathers her tulle skirt, and says clearly: “I’ll come back. Leave it.” She walks out of frame to the left. Cat stays sitting, still holding the drumstick.Shot 6 (19–23s): Time-lapse. Sky turns orange sunset, then deep blue dusk. City lights and bridge lights bloom. Cat finishes eating, flops onto its side, rolls on the blanket, belly up, hat still on.Shot 7 (23–30s): Night. Close-up of the cat sitting neatly on the blanket beside leftover chicken and the cola cup. Soft city bokeh behind. Cat looks slightly guilty, then looks at the empty space where the girl sat, ears drooping. No more dialogue. Soft ambient river wind and distant city hum. End on a still close-up of the tiger-hatted cat.
+```
+
+</details>
+
+<a id="seedance-lost-reindeer-christmas-village"></a>
+### 夜晚雪中圣诞村庄的鸟瞰画面
+
+<a href="https://x.com/ItsAnayaNoor/status/2136693904502325548"><img src="../../previews/seedance-lost-reindeer-christmas-village.jpg" width="360"></a>
+
+按秒数划分的分场脚本，加上重复使用的角色设定以保持一致，并为每个角色的台词配上声音和语气说明。开场的航拍镜头先定下氛围，再引入提灯的女孩。
+
+Seedance 2.5 · 文生视频 · 出处: [@ItsAnayaNoor on X](https://x.com/ItsAnayaNoor/status/2136693904502325548) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`christmas`](tags.md#tag-christmas) [`3d-animation`](tags.md#tag-3d-animation) [`lip-sync`](tags.md#tag-lip-sync)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+The Little Reindeer Who Lost His Way
+
+Video Duration: Exactly 45 Seconds
+Aspect Ratio: 16:9 Landscape
+Animation Style: High-quality cinematic 3D animated movie
+Theme: Christmas Magic, Friendship, Kindness and Adventure
+Language: English dialogue with natural character voices.
+
+Character Design and Consistency
+
+Main Girl: A beautiful 8-year-old animated girl with big expressive brown eyes, long wavy brown hair, rosy cheeks, and a cheerful personality. She wears a bright blue winter coat with white fur edges, a white knitted scarf, matching gloves, and brown winter boots.
+
+Baby Reindeer: An adorable small brown baby reindeer with big shiny eyes, a tiny red nose, small antlers, soft fluffy fur, and a little red Christmas bell around its neck.
+
+Santa Claus: A friendly elderly man with a long white beard, round glasses, a traditional red Christmas suit, and a warm smiling face.
+
+Keep all characters visually identical throughout the entire video. Maintain consistent facial features, clothing, body proportions, and colors.
+
+Scene 1: A Mysterious Sound in the Snow (0–7 Seconds)
+
+Open with a beautiful cinematic aerial view of a magical snowy forest during Christmas Eve. Tall pine trees are covered with white snow, colorful lights decorate nearby wooden cottages, and snowflakes gently fall under the moonlight.
+
+A little girl wearing a blue winter coat walks through a snowy forest path, carrying a small glowing lantern.
+
+Suddenly, she hears a tiny sound coming from behind a snow-covered tree.
+
+Girl (curiously): "Hello? Is somebody there?"
+
+She slowly turns toward the tree and notices two little eyes glowing in the darkness.
+
+Scene 2: Meeting the Baby Reindeer (7–14 Seconds)
+
+The camera moves closer to reveal an adorable baby reindeer sitting alone in the snow. It looks cold, frightened, and confused.
+
+The girl gently kneels beside it and smiles.
+
+Girl (softly): "Oh! You're all alone. Where is your family?"
+
+Baby Reindeer (sadly): "I lost my way. I can't find Santa!"
+
+The girl looks surprised and gently touches its head.
+
+Girl: "Don't worry. I'll help you find him!"
+
+Scene 3: A Magical Journey Begins (14–22 Seconds)
+
+The girl and baby reindeer begin walking together through the beautiful snowy forest.
+
+They cross a tiny wooden bridge over a frozen river. Glowing Christmas lanterns hang from the trees. Small birds sit on snowy branches, and magical glowing butterflies fly around them.
+
+The baby reindeer suddenly notices a trail of sparkling golden footprints in the snow.
+
+Baby Reindeer (excitedly): "Look! These are Santa's magic footprints!"
+
+Girl (happily): "Then let's follow them!"
+
+Show a smooth tracking shot as they follow the glowing trail.
+
+Scene 4: The Christmas Miracle (22–30 Seconds)
+
+They arrive at a magical clearing where a giant Christmas tree stands surrounded by beautiful snow-covered pine trees.
+
+Suddenly, the golden star on top of the tree begins glowing brightly.
+
+A magical golden beam rises into the sky, creating a beautiful sparkling Christmas signal.
+
+The baby reindeer jumps with excitement.
+
+Baby Reindeer: "That's Santa's Christmas signal!"
+
+Girl (excitedly): "He will find us now!"
+
+The camera slowly moves upward as magical golden particles spread across the night sky.
+
+Scene 5: Santa Arrives (30–38 Seconds)
+
+A beautiful red sleigh appears in the sky, pulled by several flying reindeer.
+
+Santa Claus gently lands beside the Christmas tree.
+
+He sees the baby reindeer and opens his arms happily.
+
+Santa Claus (joyfully): "There you are, my little friend! I've been looking everywhere for you!"
+
+Baby Reindeer (happily): "Santa! I found my way back!"
+
+Santa gently hugs the baby reindeer and turns toward the little girl.
+
+Santa Claus: "Thank you for helping my little friend. You have a very kind heart!"
+
+Scene 6: The Best Christmas Gift (38–45 Seconds)
+
+Santa gives the little girl a beautiful glowing golden Christmas gift box.
+
+The baby reindeer happily stands beside her and rings its little red bell.
+
+The girl smiles and looks at Santa.
+
+Girl (happily): "This is the best Christmas ever!"
+
+Santa laughs warmly.
+
+Show a breathtaking final wide shot of Santa's sleigh flying into the starry sky while the little girl waves goodbye. Beautiful fireworks illuminate the snowy forest and magical Christmas lights glow everywhere.
+
+End with a heartwarming cinematic Christmas atmosphere.
+
+Voice and Dialogue Instructions
+
+- All spoken dialogue must be in natural English.
+- Use a sweet, expressive young female voice for the little girl.
+- Use a cute, gentle, slightly playful voice for the baby reindeer.
+- Use a warm, deep, friendly elderly male voice for Santa Claus.
+- Accurate lip synchronization with every spoken sentence.
+- Characters should move their mouths naturally while speaking.
+- Use clear pronunciation and emotionally expressive delivery.
+- Do not overlap different characters' dialogue.
+- Include natural pauses between conversations.
+- Background music must remain soft during dialogue so every word is clearly audible.
+
+Visual Quality and Animation
+
+Premium cinematic 3D animated movie quality, adorable character designs, expressive eyes, detailed fluffy fur, realistic snow particles, beautiful winter lighting, magical glowing effects, smooth character movements, natural facial expressions, cinematic camera angles, and seamless scene transitions.
+
+Audio
+
+Magical Christmas orchestral background music, soft sleigh bells, gentle snowfall ambience, forest sounds, character voices, and emotional sound effects.
+
+Negative Instructions
+
+No character redesign, no changing outfits, no distorted faces, no unnatural mouth movements, no incorrect lip sync, no extra limbs, no blurry backgrounds, no subtitles, no captions, no watermark, and no logos.
+
+Final Output: Exactly 45 seconds, 16:9 landscape, high-quality 3D animated Christmas short film with English dialogue and accurate lip synchronization.
 ```
 
 </details>

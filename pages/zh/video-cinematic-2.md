@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 211 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 212 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-bicycle-courier-city-sequence"></a>
 ### 自行车快递员穿行市中心车流
@@ -381,6 +381,49 @@ Seedance 2.5 · 文生视频 · 出处: [@noorlewisx on X](https://x.com/noorlew
 
 ```text
 A young female chef in a white double-breasted chef’s coat stands in the middle of a busy professional kitchen, holding a large white plate with medium-rare steak, roasted potatoes, yellow sauce, and microgreens. Suddenly the food slowly levitates and floats in mid-air above the plate in dramatic slow motion while she looks shocked. The pieces gently land back perfectly on the plate. She then presents the dish to a stern older male head chef behind the pass who inspects it and says “It’s a go.” Cinematic lighting, steam, open flames, copper pans, highly detailed, realistic, film still style.
+```
+
+</details>
+
+<a id="seedance-christmas-cream-prank-classroom"></a>
+### 圣诞教室里端着奶油派的学生
+
+<a href="https://x.com/alizagori1/status/2136733459309609158"><img src="../../previews/seedance-christmas-cream-prank-classroom.jpg" width="360"></a>
+
+提示词按场景分段，并在每段重复固定的角色外观描述，使人物面部、发型和校服在各镜头间保持一致。明确的镜头指令（特写、动态角度）和物理细节（奶油飞溅、转椅滑动）推动喜剧节奏。
+
+Seedance 2.5 · 文生视频 · 出处: [@alizagori1 on X](https://x.com/alizagori1/status/2136733459309609158) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`christmas`](tags.md#tag-christmas) [`comedy`](tags.md#tag-comedy) [`prank`](tags.md#tag-prank) [`photorealistic`](tags.md#tag-photorealistic)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a photorealistic, cinematic Christmas comedy video set inside a beautifully decorated school classroom. Feature three young adult students wearing elegant navy-blue school uniforms with gold trim. Maintain consistent facial features, hairstyles, and outfits throughout the entire video.
+
+Scene 1 – The Christmas Surprise:
+Inside a sunlit classroom decorated with a beautiful Christmas tree, a young man stands holding a large plate covered with whipped cream. A girl with a short pink bob hairstyle secretly signals her friend with a finger on her lips. The second girl, with long black hair tied in a ponytail, stands nearby. Show close-up shots of their playful expressions and the cream-covered pie.
+
+Scene 2 – The Unexpected Prank:
+The girls trick the young man into standing in the perfect position. The pink-haired girl suddenly pushes the whipped-cream pie toward his face, covering it completely. Show the cream splashing naturally, his shocked reaction, and the girls trying not to laugh. Use dynamic camera angles and realistic facial expressions.
+
+Scene 3 – The Sneaky Trap:
+While the young man is distracted, the girls secretly place a small red ball behind his foot and attach a thin string to a nearby Christmas tree. He accidentally steps on the ball and loses his balance, then sits on a rolling office chair. The chair starts rolling backward across the classroom as the string pulls him toward the Christmas tree. Show his confused and hilarious reactions.
+
+Scene 4 – The Christmas Finale:
+The young man ends up sitting in front of the Christmas tree, tangled in glowing golden fairy lights. His face is still covered in whipped cream. The two girls stand on either side of him, smiling and laughing at their successful prank. End with a cinematic wide shot of the three students and the sparkling Christmas tree.
+
+Visual Style:
+
+- Photorealistic cinematic quality, vertical 9:16, 4K.
+- Warm natural daylight with beautiful Christmas decorations.
+- Smooth camera movements and creative close-up shots.
+- Realistic body movements, physics, and whipped-cream effects.
+- Expressive facial reactions and natural comedic timing.
+- Consistent character identity and clothing across all scenes.
+- Festive, playful, lighthearted Christmas atmosphere.
+
+Negative Prompt: No distorted faces, no extra fingers or limbs, no character inconsistencies, no unnatural body movements, no floating objects, no blurry frames, no unwanted text, no subtitles, no watermark.
 ```
 
 </details>
@@ -5015,25 +5058,6 @@ Audio: Playful orchestral comedy music, subtle footsteps, soft paper rustling, t
 Consistency requirements: Maintain identical character designs, clothing, hairstyles, facial features, and proportions throughout every shot. Smooth animation, coherent actions, accurate hand movements, no flickering, no extra fingers, no character distortion, and no sudden scene changes.
 
 Format: 16:9, 4K quality, 24 fps, approximately 22 seconds, family-friendly comedic storytelling.
-```
-
-</details>
-
-<a id="seedance-toddler-flour-bag-kitchen-mess"></a>
-### 幼童偷拖面粉袋撒满厨房
-
-<a href="https://x.com/Zarnab_with_Ai/status/2109109590067675629"><img src="../../previews/seedance-toddler-flour-bag-kitchen-mess.jpg" width="360"></a>
-
-按顺序写出十五秒内的动作节拍（偷拿、搬运、撕袋、妈妈转身、宝宝微笑），让喜剧节奏清晰。用皮克斯风格三维动画、暖色阳光、平滑运镜和 9:16 竖屏画幅锁定画面风格。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2109109590067675629) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`kitchen`](tags.md#tag-kitchen) [`family`](tags.md#tag-family)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 15-second vertical 3D animated cinematic comedy video. A young mother is baking in a beautiful, sunlit kitchen when her adorable, mischievous toddler secretly grabs a large paper flour bag. The baby struggles to carry it across the wooden floor, accidentally tearing the bag and spilling white flour everywhere. The mother turns around in surprise, while the baby ends up sitting in a fluffy pile of flour, looking innocent before breaking into a cute smile. Warm golden sunlight, realistic flour particles, expressive cartoon faces, detailed kitchen environment, smooth camera movements, Pixar-style 3D animation, soft cinematic lighting, realistic textures, adorable storytelling, humorous ending, 9:16 aspect ratio, high-quality rendering.
 ```
 
 </details>

@@ -104,13 +104,13 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1301 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (211)
+- [Video prompts](#video) (1303 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (212)
   - [Action, chases and sports](#vid-action) (261)
   - [Sci-fi and fantasy](#vid-scifi-fantasy) (118)
   - [Anime and animation](#vid-anime) (85)
   - [Ads and product videos](#vid-commercial) (146)
-  - [Dialogue and talking heads](#vid-dialogue) (61)
+  - [Dialogue and talking heads](#vid-dialogue) (62)
   - [Music and dance](#vid-music-dance) (53)
   - [Phone footage and vlogs](#vid-vlog) (204)
   - [Nature, travel and aerial](#vid-nature) (13)
@@ -141,6 +141,8 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
+- 2026-12-28 · [Student holding whipped cream pie in a Christmas classroom](pages/en/video-cinematic-2.md#seedance-christmas-cream-prank-classroom) · Seedance 2.5
+- 2026-12-28 · [Aerial view of a snowy Christmas village at night](pages/en/video-dialogue.md#seedance-lost-reindeer-christmas-village) · Seedance 2.5
 - 2026-12-25 · [Woman in beige blazer vlogs from luxury airport](pages/en/video-vlog-2.md#seedance-luxury-airport-vlog-beige-blazer) · Seedance 2.5
 - 2026-12-24 · [Baby otter shares ice cream with blue creature](pages/en/video-animal.md#seedance-baby-otter-ice-cream-forest) · Seedance 2.5
 - 2026-12-24 · [Beaver eating blue fruit meets crocodile](pages/en/video-animal.md#seedance-beaver-blue-fruit-crocodile) · Seedance 2.5
@@ -151,14 +153,12 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - 2026-12-23 · [Korean classroom students study before a backpack blast](pages/en/video-cinematic-2.md#seedance-korean-classroom-backpack-blast) · Seedance 2.5
 - 2026-12-23 · [Three schoolgirls in a sunlit Korean classroom](pages/en/video-action-2.md#seedance-korean-classroom-schoolgirls) · Seedance 2.5
 - 2026-12-23 · [Night airliner over clouds, zombie aviation thriller](pages/en/video-cinematic-2.md#seedance-korean-zombie-flight-thriller) · Seedance 2.5
-- 2026-12-23 · [Mother and young child asleep in sunlit bedroom](pages/en/video-cinematic-2.md#seedance-mother-toddler-sunlit-bedroom) · Seedance 2.5
-- 2026-12-23 · [Chubby otter runs across meadow beside bird](pages/en/video-animal.md#seedance-otter-meadow-chase) · Seedance 2.5
 
 <a id="bymodel"></a>
 ## By model
 
 - [MAGI-2](https://agentcraft.dev/en/prompts/video/magi-2/): 14 prompts, each with its output and source
-- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 773 prompts, each with its output and source
+- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 775 prompts, each with its output and source
 - [MiniMax H3](https://agentcraft.dev/en/prompts/video/minimax-h3/): 316 prompts, each with its output and source
 - [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 68 prompts, each with its output and source
 - [Kling 4.0](https://agentcraft.dev/en/prompts/video/kling-4-0/): 43 prompts, each with its output and source
@@ -252,7 +252,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 211 entries](pages/en/video-cinematic.md)**
+**[All 212 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -823,7 +823,7 @@ Natural ambient audio only: faint breeze, distant birds, the small click of the 
 
 </details>
 
-**[All 61 entries](pages/en/video-dialogue.md)**
+**[All 62 entries](pages/en/video-dialogue.md)**
 
 <a id="vid-music-dance"></a>
 ## Music and dance
@@ -3183,9 +3183,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 261 · [`fashion`](pages/en/tags.md#tag-fashion) 175 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 152 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 121 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 114 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 101 · [`dialogue`](pages/en/tags.md#tag-dialogue) 100 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 95 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 89 · [`christmas`](pages/en/tags.md#tag-christmas) 88 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 86 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 72 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 68 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`reference-images`](pages/en/tags.md#tag-reference-images) 60 · [`comedy`](pages/en/tags.md#tag-comedy) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 56
+[`portrait`](pages/en/tags.md#tag-portrait) 261 · [`fashion`](pages/en/tags.md#tag-fashion) 175 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 152 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 121 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 114 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 101 · [`dialogue`](pages/en/tags.md#tag-dialogue) 100 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 95 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 90 · [`christmas`](pages/en/tags.md#tag-christmas) 90 · [`reference-image`](pages/en/tags.md#tag-reference-image) 86 · [`fantasy`](pages/en/tags.md#tag-fantasy) 86 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 72 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 69 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`selfie`](pages/en/tags.md#tag-selfie) 64 · [`collage`](pages/en/tags.md#tag-collage) 63 · [`comedy`](pages/en/tags.md#tag-comedy) 61 · [`reference-images`](pages/en/tags.md#tag-reference-images) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 56
 
-**[All 3260 tags](pages/en/tags.md)**
+**[All 3261 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

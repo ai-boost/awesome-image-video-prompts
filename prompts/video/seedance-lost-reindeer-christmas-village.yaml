@@ -1,0 +1,155 @@
+id: seedance-lost-reindeer-christmas-village
+title:
+  en: Aerial view of a snowy Christmas village at night
+  zh: 夜晚雪中圣诞村庄的鸟瞰画面
+model: Seedance 2.5
+mode: text-to-video
+category: dialogue
+tags:
+- christmas
+- 3d-animation
+- lip-sync
+source:
+  name: '@ItsAnayaNoor on X'
+  url: https://x.com/ItsAnayaNoor/status/2136693904502325548
+  credit: ItsAnayaNoor
+  captured: '2026-12-28'
+  posted: '2026-12-26'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ItsAnayaNoor/status/2136693904502325548
+notes:
+  en: A timed scene breakdown with second ranges, a repeated character sheet for consistency, and a voice line per character with delivery notes. The opening aerial shot sets the mood before the girl and her lantern are introduced.
+  zh: 按秒数划分的分场脚本，加上重复使用的角色设定以保持一致，并为每个角色的台词配上声音和语气说明。开场的航拍镜头先定下氛围，再引入提灯的女孩。
+prompt: |
+  The Little Reindeer Who Lost His Way
+
+  Video Duration: Exactly 45 Seconds
+  Aspect Ratio: 16:9 Landscape
+  Animation Style: High-quality cinematic 3D animated movie
+  Theme: Christmas Magic, Friendship, Kindness and Adventure
+  Language: English dialogue with natural character voices.
+
+  Character Design and Consistency
+
+  Main Girl: A beautiful 8-year-old animated girl with big expressive brown eyes, long wavy brown hair, rosy cheeks, and a cheerful personality. She wears a bright blue winter coat with white fur edges, a white knitted scarf, matching gloves, and brown winter boots.
+
+  Baby Reindeer: An adorable small brown baby reindeer with big shiny eyes, a tiny red nose, small antlers, soft fluffy fur, and a little red Christmas bell around its neck.
+
+  Santa Claus: A friendly elderly man with a long white beard, round glasses, a traditional red Christmas suit, and a warm smiling face.
+
+  Keep all characters visually identical throughout the entire video. Maintain consistent facial features, clothing, body proportions, and colors.
+
+  Scene 1: A Mysterious Sound in the Snow (0–7 Seconds)
+
+  Open with a beautiful cinematic aerial view of a magical snowy forest during Christmas Eve. Tall pine trees are covered with white snow, colorful lights decorate nearby wooden cottages, and snowflakes gently fall under the moonlight.
+
+  A little girl wearing a blue winter coat walks through a snowy forest path, carrying a small glowing lantern.
+
+  Suddenly, she hears a tiny sound coming from behind a snow-covered tree.
+
+  Girl (curiously): "Hello? Is somebody there?"
+
+  She slowly turns toward the tree and notices two little eyes glowing in the darkness.
+
+  Scene 2: Meeting the Baby Reindeer (7–14 Seconds)
+
+  The camera moves closer to reveal an adorable baby reindeer sitting alone in the snow. It looks cold, frightened, and confused.
+
+  The girl gently kneels beside it and smiles.
+
+  Girl (softly): "Oh! You're all alone. Where is your family?"
+
+  Baby Reindeer (sadly): "I lost my way. I can't find Santa!"
+
+  The girl looks surprised and gently touches its head.
+
+  Girl: "Don't worry. I'll help you find him!"
+
+  Scene 3: A Magical Journey Begins (14–22 Seconds)
+
+  The girl and baby reindeer begin walking together through the beautiful snowy forest.
+
+  They cross a tiny wooden bridge over a frozen river. Glowing Christmas lanterns hang from the trees. Small birds sit on snowy branches, and magical glowing butterflies fly around them.
+
+  The baby reindeer suddenly notices a trail of sparkling golden footprints in the snow.
+
+  Baby Reindeer (excitedly): "Look! These are Santa's magic footprints!"
+
+  Girl (happily): "Then let's follow them!"
+
+  Show a smooth tracking shot as they follow the glowing trail.
+
+  Scene 4: The Christmas Miracle (22–30 Seconds)
+
+  They arrive at a magical clearing where a giant Christmas tree stands surrounded by beautiful snow-covered pine trees.
+
+  Suddenly, the golden star on top of the tree begins glowing brightly.
+
+  A magical golden beam rises into the sky, creating a beautiful sparkling Christmas signal.
+
+  The baby reindeer jumps with excitement.
+
+  Baby Reindeer: "That's Santa's Christmas signal!"
+
+  Girl (excitedly): "He will find us now!"
+
+  The camera slowly moves upward as magical golden particles spread across the night sky.
+
+  Scene 5: Santa Arrives (30–38 Seconds)
+
+  A beautiful red sleigh appears in the sky, pulled by several flying reindeer.
+
+  Santa Claus gently lands beside the Christmas tree.
+
+  He sees the baby reindeer and opens his arms happily.
+
+  Santa Claus (joyfully): "There you are, my little friend! I've been looking everywhere for you!"
+
+  Baby Reindeer (happily): "Santa! I found my way back!"
+
+  Santa gently hugs the baby reindeer and turns toward the little girl.
+
+  Santa Claus: "Thank you for helping my little friend. You have a very kind heart!"
+
+  Scene 6: The Best Christmas Gift (38–45 Seconds)
+
+  Santa gives the little girl a beautiful glowing golden Christmas gift box.
+
+  The baby reindeer happily stands beside her and rings its little red bell.
+
+  The girl smiles and looks at Santa.
+
+  Girl (happily): "This is the best Christmas ever!"
+
+  Santa laughs warmly.
+
+  Show a breathtaking final wide shot of Santa's sleigh flying into the starry sky while the little girl waves goodbye. Beautiful fireworks illuminate the snowy forest and magical Christmas lights glow everywhere.
+
+  End with a heartwarming cinematic Christmas atmosphere.
+
+  Voice and Dialogue Instructions
+
+  - All spoken dialogue must be in natural English.
+  - Use a sweet, expressive young female voice for the little girl.
+  - Use a cute, gentle, slightly playful voice for the baby reindeer.
+  - Use a warm, deep, friendly elderly male voice for Santa Claus.
+  - Accurate lip synchronization with every spoken sentence.
+  - Characters should move their mouths naturally while speaking.
+  - Use clear pronunciation and emotionally expressive delivery.
+  - Do not overlap different characters' dialogue.
+  - Include natural pauses between conversations.
+  - Background music must remain soft during dialogue so every word is clearly audible.
+
+  Visual Quality and Animation
+
+  Premium cinematic 3D animated movie quality, adorable character designs, expressive eyes, detailed fluffy fur, realistic snow particles, beautiful winter lighting, magical glowing effects, smooth character movements, natural facial expressions, cinematic camera angles, and seamless scene transitions.
+
+  Audio
+
+  Magical Christmas orchestral background music, soft sleigh bells, gentle snowfall ambience, forest sounds, character voices, and emotional sound effects.
+
+  Negative Instructions
+
+  No character redesign, no changing outfits, no distorted faces, no unnatural mouth movements, no incorrect lip sync, no extra limbs, no blurry backgrounds, no subtitles, no captions, no watermark, and no logos.
+
+  Final Output: Exactly 45 seconds, 16:9 landscape, high-quality 3D animated Christmas short film with English dialogue and accurate lip synchronization.

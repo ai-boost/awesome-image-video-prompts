@@ -1,0 +1,49 @@
+id: seedance-christmas-cream-prank-classroom
+title:
+  en: Student holding whipped cream pie in a Christmas classroom
+  zh: 圣诞教室里端着奶油派的学生
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- christmas
+- comedy
+- prank
+- photorealistic
+source:
+  name: '@alizagori1 on X'
+  url: https://x.com/alizagori1/status/2136733459309609158
+  credit: alizagori1
+  captured: '2026-12-28'
+  posted: '2026-12-26'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/alizagori1/status/2136733459309609158
+notes:
+  en: The prompt breaks the action into numbered scenes and repeats a fixed character description, which keeps faces, hair and uniforms consistent across cuts. Explicit camera direction (close shots, dynamic angles) and physical cues such as splashing cream and a rolling chair drive the comedy beats.
+  zh: 提示词按场景分段，并在每段重复固定的角色外观描述，使人物面部、发型和校服在各镜头间保持一致。明确的镜头指令（特写、动态角度）和物理细节（奶油飞溅、转椅滑动）推动喜剧节奏。
+prompt: |
+  Create a photorealistic, cinematic Christmas comedy video set inside a beautifully decorated school classroom. Feature three young adult students wearing elegant navy-blue school uniforms with gold trim. Maintain consistent facial features, hairstyles, and outfits throughout the entire video.
+
+  Scene 1 – The Christmas Surprise:
+  Inside a sunlit classroom decorated with a beautiful Christmas tree, a young man stands holding a large plate covered with whipped cream. A girl with a short pink bob hairstyle secretly signals her friend with a finger on her lips. The second girl, with long black hair tied in a ponytail, stands nearby. Show close-up shots of their playful expressions and the cream-covered pie.
+
+  Scene 2 – The Unexpected Prank:
+  The girls trick the young man into standing in the perfect position. The pink-haired girl suddenly pushes the whipped-cream pie toward his face, covering it completely. Show the cream splashing naturally, his shocked reaction, and the girls trying not to laugh. Use dynamic camera angles and realistic facial expressions.
+
+  Scene 3 – The Sneaky Trap:
+  While the young man is distracted, the girls secretly place a small red ball behind his foot and attach a thin string to a nearby Christmas tree. He accidentally steps on the ball and loses his balance, then sits on a rolling office chair. The chair starts rolling backward across the classroom as the string pulls him toward the Christmas tree. Show his confused and hilarious reactions.
+
+  Scene 4 – The Christmas Finale:
+  The young man ends up sitting in front of the Christmas tree, tangled in glowing golden fairy lights. His face is still covered in whipped cream. The two girls stand on either side of him, smiling and laughing at their successful prank. End with a cinematic wide shot of the three students and the sparkling Christmas tree.
+
+  Visual Style:
+
+  - Photorealistic cinematic quality, vertical 9:16, 4K.
+  - Warm natural daylight with beautiful Christmas decorations.
+  - Smooth camera movements and creative close-up shots.
+  - Realistic body movements, physics, and whipped-cream effects.
+  - Expressive facial reactions and natural comedic timing.
+  - Consistent character identity and clothing across all scenes.
+  - Festive, playful, lighthearted Christmas atmosphere.
+
+  Negative Prompt: No distorted faces, no extra fingers or limbs, no character inconsistencies, no unnatural body movements, no floating objects, no blurry frames, no unwanted text, no subtitles, no watermark.
