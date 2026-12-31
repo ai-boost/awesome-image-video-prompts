@@ -3174,6 +3174,7 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 - [smixs/visual-skills](https://github.com/smixs/visual-skills): Film-director skills for agents, from dramaturgy and blocking to per-model prompt syntax.
 - [UnderleveledBuilder/awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills): Curated skills for AI short dramas, from script and storyboard to video prompts.
 - [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts): Videos rendered from code written by Claude Opus 5.5, with copy-ready prompts.
+- [SpecStream](https://specstream.ai): Live web data engine and MCP server for cited web search, page extraction, and structured B2B dataset queries.
 
 <a id="threed"></a>
 ## 3D with agents
