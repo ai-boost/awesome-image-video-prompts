@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 212 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 213 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-bicycle-courier-city-sequence"></a>
 ### 自行车快递员穿行市中心车流
@@ -336,6 +336,65 @@ Keep tears physically consistent once they appear. Tears should remain visible o
 Maintain consistent clothing, hairstyle, jewelry and facial identity.
 No sudden emotional changes, no disappearing tears, no duplicated people, no changing café layout, no unnatural body movements.
 NEGATIVE: plastic skin, fake tears, exaggerated crying, cartoon expressions, melodramatic acting, screaming, physical violence, distorted faces, extra fingers, identity drift, outfit changes, CGI
+```
+
+</details>
+
+<a id="seedance-cafeteria-cream-prank"></a>
+### 食堂女生策划奶油恶作剧
+
+<a href="https://x.com/MalikAi883/status/2137480563514859662"><img src="../../previews/seedance-cafeteria-cream-prank.jpg" width="360"></a>
+
+带时间戳的分镜列表让模型按镜头逐段执行，每一段都为下一段埋下伏笔。结尾回到开场构图，形成闭环并保持人物一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@MalikAi883 on X](https://x.com/MalikAi883/status/2137480563514859662) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`comedy`](tags.md#tag-comedy) [`school`](tags.md#tag-school) [`slapstick`](tags.md#tag-slapstick) [`food`](tags.md#tag-food)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Scene Description:
+
+A bright, spacious Korean school cafeteria filled with students sitting at long tables. A young schoolgirl with black hair tied in a ponytail wears a white sailor-style school uniform with navy collar and red ribbon. Another group of girls wearing dark navy blazers secretly plans a messy food prank involving yellow sauce and a pink dessert.
+
+Scene-by-Scene Sequence:
+
+Scene 1 (0–6 seconds): Peaceful Lunch
+
+Show a young schoolgirl sitting alone at a cafeteria table, enjoying her meal. She wears a white and navy school uniform and has a neatly tied ponytail. Students eat and chat in the background.
+
+Scene 2 (6–12 seconds): The Secret Prank
+
+Three schoolgirls in navy blazers sit together behind a cafeteria table. They secretly pour bright yellow sauce onto the floor beneath the table. Show their mischievous expressions and the sauce spreading across the shiny floor.
+
+Scene 3 (12–18 seconds): The Accident
+
+A schoolgirl wearing a dark blazer walks through the cafeteria and slips on the yellow sauce. She falls onto the floor in a dramatic but comedic moment. Other students turn around in surprise.
+
+Scene 4 (18–24 seconds): Another Surprise
+
+Return to the ponytailed girl peacefully eating at her table. A girl in a navy blazer approaches from behind, carrying a large pink dessert bowl. She places it near the seated girl's head.
+
+Scene 5 (24–30 seconds): The Messy Prank
+
+The pink dessert is suddenly pushed onto the girl's head and face. Show a close-up of her shocked expression as cream covers her hair, face and uniform. The other girls react with laughter.
+
+Scene 6 (30–36 seconds): Revenge Begins
+
+Two girls stand together, one covered in cream. They look toward the pranksters with determined expressions. Show them preparing a surprise while the cafeteria students watch.
+
+Scene 7 (36–40 seconds): Dessert Explosion
+
+A girl suddenly throws a large amount of yellow and white cream into the air. Show the dessert flying dramatically above the cafeteria tables in slow motion as the girls react.
+
+Scene 8 (40–44 seconds): The Final Bite
+
+Cut back to the original ponytailed schoolgirl sitting peacefully at the cafeteria table. She takes a bite of her dessert as if nothing happened. End with a close-up of her enjoying the food.
+
+Visual Quality:
+
+Photorealistic Korean characters, consistent faces and school uniforms, realistic cafeteria environment, detailed food and cream textures, believable slipping movements, expressive reactions, cinematic slow motion, smooth transitions and professional comedy-film color grading.
 ```
 
 </details>
@@ -5021,43 +5080,6 @@ End with the father smiling warmly, turning toward his daughter, embracing her l
 Style: high-quality cinematic 3D animation, Pixar-inspired family-film aesthetic, soft warm indoor lighting, detailed expressive faces, realistic fabric and hair textures, cozy atmosphere, shallow depth of field, smooth character animation, natural camera movement, emotional storytelling.
 
 Vertical 9:16 composition, cinematic framing, consistent character appearance throughout, smooth transitions, detailed environment, wholesome emotional ending.
-```
-
-</details>
-
-<a id="seedance-toddler-banknote-prank-3d-comedy"></a>
-### 幼童把钞票递给父亲的3D喜剧
-
-<a href="https://x.com/Zarnab_with_Ai/status/2113094951684931713"><img src="../../previews/seedance-toddler-banknote-prank-3d-comedy.jpg" width="360"></a>
-
-按秒数划分的分镜段落让模型按顺序执行动作。结尾的一致性段落重复人物造型、服装和防闪烁要求，使每个镜头中的家人保持一致。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2113094951684931713) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`family-comedy`](tags.md#tag-family-comedy) [`pixar-style`](tags.md#tag-pixar-style) [`close-up`](tags.md#tag-close-up)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 22-second, high-quality 3D animated family comedy with a polished Pixar-inspired aesthetic. Set the scene in a luxurious, warmly lit living room with soft golden lighting, elegant furniture, and cinematic depth of field.
-
-A stylish, curly-haired man wearing a black suit, gold chain, and luxury watch sits on a sofa beside his adorable toddler daughter. The little girl wears a pink knitted outfit, has big expressive eyes, and carries a colorful toy hammer. Her beautiful young mother stands nearby wearing a white blouse and elegant pink trousers.
-
-Scene sequence:
-
-- 0–4 seconds: The toddler approaches her father with a small banknote, innocently trying to feed it to him. He leans forward, confused but amused.
-- 4–8 seconds: The father humorously pretends to bite the money while the little girl watches with excitement. Use close-up shots of their expressive faces.
-- 8–12 seconds: The toddler turns toward her mother and proudly shows her the money. The mother smiles playfully and produces a colorful toy hammer.
-- 12–17 seconds: The father suddenly realizes what is happening. His eyes widen in shock as he sees the toy hammer and the money exchange. The mother and daughter exchange mischievous smiles.
-- 17–22 seconds: The mother holds up the money while the toddler happily grips her toy hammer. The father leans backward in exaggerated comic panic, raising his hands as if he has been tricked into paying for the toy.
-
-Visual style: Ultra-detailed 3D character animation, realistic fabric textures, expressive facial movements, natural body motion, cinematic camera angles, smooth transitions, warm ambient lighting, shallow depth of field, professional animated-movie quality.
-
-Audio: Playful orchestral comedy music, subtle footsteps, soft paper rustling, toy handling sounds, and humorous reaction sound effects. No dialogue or subtitles.
-
-Consistency requirements: Maintain identical character designs, clothing, hairstyles, facial features, and proportions throughout every shot. Smooth animation, coherent actions, accurate hand movements, no flickering, no extra fingers, no character distortion, and no sudden scene changes.
-
-Format: 16:9, 4K quality, 24 fps, approximately 22 seconds, family-friendly comedic storytelling.
 ```
 
 </details>

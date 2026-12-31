@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 212 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 213 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-beret-woman-masked-men-formation"></a>
 ### Woman in beret stands calm among masked men in formation
@@ -357,6 +357,65 @@ Keep tears physically consistent once they appear. Tears should remain visible o
 Maintain consistent clothing, hairstyle, jewelry and facial identity.
 No sudden emotional changes, no disappearing tears, no duplicated people, no changing café layout, no unnatural body movements.
 NEGATIVE: plastic skin, fake tears, exaggerated crying, cartoon expressions, melodramatic acting, screaming, physical violence, distorted faces, extra fingers, identity drift, outfit changes, CGI
+```
+
+</details>
+
+<a id="seedance-cafeteria-cream-prank"></a>
+### Cafeteria girls stage a messy cream prank
+
+<a href="https://x.com/MalikAi883/status/2137480563514859662"><img src="../../previews/seedance-cafeteria-cream-prank.jpg" width="360"></a>
+
+A timestamped scene list gives the model a shot by shot plan, and each beat sets up the next. Returning to the opening framing for the final scene closes the loop and keeps the character consistent.
+
+Seedance 2.5 · Text-to-video · Source: [@MalikAi883 on X](https://x.com/MalikAi883/status/2137480563514859662) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`comedy`](tags.md#tag-comedy) [`school`](tags.md#tag-school) [`slapstick`](tags.md#tag-slapstick) [`food`](tags.md#tag-food)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Scene Description:
+
+A bright, spacious Korean school cafeteria filled with students sitting at long tables. A young schoolgirl with black hair tied in a ponytail wears a white sailor-style school uniform with navy collar and red ribbon. Another group of girls wearing dark navy blazers secretly plans a messy food prank involving yellow sauce and a pink dessert.
+
+Scene-by-Scene Sequence:
+
+Scene 1 (0–6 seconds): Peaceful Lunch
+
+Show a young schoolgirl sitting alone at a cafeteria table, enjoying her meal. She wears a white and navy school uniform and has a neatly tied ponytail. Students eat and chat in the background.
+
+Scene 2 (6–12 seconds): The Secret Prank
+
+Three schoolgirls in navy blazers sit together behind a cafeteria table. They secretly pour bright yellow sauce onto the floor beneath the table. Show their mischievous expressions and the sauce spreading across the shiny floor.
+
+Scene 3 (12–18 seconds): The Accident
+
+A schoolgirl wearing a dark blazer walks through the cafeteria and slips on the yellow sauce. She falls onto the floor in a dramatic but comedic moment. Other students turn around in surprise.
+
+Scene 4 (18–24 seconds): Another Surprise
+
+Return to the ponytailed girl peacefully eating at her table. A girl in a navy blazer approaches from behind, carrying a large pink dessert bowl. She places it near the seated girl's head.
+
+Scene 5 (24–30 seconds): The Messy Prank
+
+The pink dessert is suddenly pushed onto the girl's head and face. Show a close-up of her shocked expression as cream covers her hair, face and uniform. The other girls react with laughter.
+
+Scene 6 (30–36 seconds): Revenge Begins
+
+Two girls stand together, one covered in cream. They look toward the pranksters with determined expressions. Show them preparing a surprise while the cafeteria students watch.
+
+Scene 7 (36–40 seconds): Dessert Explosion
+
+A girl suddenly throws a large amount of yellow and white cream into the air. Show the dessert flying dramatically above the cafeteria tables in slow motion as the girls react.
+
+Scene 8 (40–44 seconds): The Final Bite
+
+Cut back to the original ponytailed schoolgirl sitting peacefully at the cafeteria table. She takes a bite of her dessert as if nothing happened. End with a close-up of her enjoying the food.
+
+Visual Quality:
+
+Photorealistic Korean characters, consistent faces and school uniforms, realistic cafeteria environment, detailed food and cream textures, believable slipping movements, expressive reactions, cinematic slow motion, smooth transitions and professional comedy-film color grading.
 ```
 
 </details>
@@ -4978,37 +5037,6 @@ Story: While preparing a giant taco, a strong gust of wind sends the tortilla fl
 She chases the hat through a neon alley, somehow keeping the tortilla balanced on her head. She finally returns to the food truck, places the tortilla down proudly, and looks at the camera. A tiny pigeon immediately steals it.
 
 Audio: Lively city ambience, footsteps, traffic, comedic whooshes, playful music, food-truck sounds, and exaggerated impact effects. No dialogue.
-```
-
-</details>
-
-<a id="seedance-teen-prank-goalpost-phones"></a>
-### Teen prank backfires as phones get stuck on goalpost
-
-<a href="https://x.com/ZoyaAi_/status/2113486934781595986"><img src="../../previews/seedance-teen-prank-goalpost-phones.jpg" width="360"></a>
-
-A timed shot list with a single style line up front keeps the structure clear across four shots. The jump cut into red smoke sets the chaos, and the low angle shot up the goalpost gives the comedic reversal a clear visual payoff.
-
-Seedance 2.5 · Text-to-video · Source: [@ZoyaAi_ on X](https://x.com/ZoyaAi_/status/2113486934781595986) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`teen-drama`](tags.md#tag-teen-drama) [`shot-list`](tags.md#tag-shot-list) [`golden-hour`](tags.md#tag-golden-hour) [`comedy`](tags.md#tag-comedy)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Prompt 
-
-A cinematic teen drama short film, shot in warm golden-hour autumn light on the aluminum bleachers of a high school football stadium. The overall tone is naturalistic and emotionally intimate with a sudden comedic-revenge twist. Shallow depth of field, soft bokeh from sunlight hitting metal bleacher rails, handheld documentary-style camera with gentle drift, 24fps film grain, warm orange-and-teal color grade, lens flares from low sun.
-
-**Shot 1 (0–5s):** Close-mid shot of a teenage girl with soft blonde hair pulled into a messy bun, wearing an off-shoulder cream sweater over a black tank top. She sits on metal bleachers scrolling intently on her phone. Beside her, a teenage boy in a light blue oversized hoodie with shaggy brown hair leans in close over her shoulder, peering at the screen with mild curiosity. Soft rim lighting from the setting sun behind them, blurred silver bleacher rows in the background, a few autumn leaves scattered on the seats.
-
-**Shot 2 (5–9s):** Sudden jump cut — a burst of red smoke or colored powder explodes into frame, enveloping a small group of three teens sitting further down the bleachers. They flinch back in surprise, hands raised defensively to shield their faces, hair and loose strands whipped by the gust of the blast. Golden sunlight scatters through the red haze creating a hazy, dreamlike, slightly chaotic visual. Quick, reactive camera shake sells the surprise.
-
-**Shot 3 (9–14s):** Intimate close-up portrait of a different girl — wavy, sunlit flyaway hair, delicate gold hoop earrings and a thin gold necklace, wearing a white knitted top. She looks down at her phone with a quiet, pensive, slightly worried expression, warm backlight haloing her hair, skin tones glowing in the low sun. The mood shifts from chaos to a quieter, tense beat.
-
-**Shot 4 (14–20s):** Low-angle wide shot looking straight up at a bright yellow steel goalpost crossbar cutting diagonally across a clear, deep-blue late-afternoon sky. Below it, three teenagers stand on the field looking upward with concern and frustration — one boy in a grey hoodie with a black backpack reaches up and starts climbing the vertical post, straining to reach something lodged at the top. Two girls stand nearby, one with long brown hair looking up anxiously, the other in a navy striped sweater raising both hands toward the sky in a pleading/frustrated gesture. Their phones are visibly stuck on top of the crossbar. Blurred autumn-orange treeline and stadium floodlight tower visible at the edges of frame.
-
-**Overall mood/theme:** "Messing with Amelia" backfires — a lighthearted teen revenge-prank narrative where the antagonist group's phones end up stranded on the stadium goalpost, and they're now desperately trying to climb up and fetch them. Comedic-ironic, youthful, slightly cinematic-trailer energy. Aspect ratio 1080x608, widescreen cinematic crop, subtle ambient wind/rustle sound design implied, no dialogue — purely visual storytelling with expressive reactions.
 ```
 
 </details>
