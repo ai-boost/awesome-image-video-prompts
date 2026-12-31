@@ -61,3 +61,7 @@ community:
     url: https://github.com/joeseesun/opus-video-prompts
     en: Videos rendered from code written by Claude Opus 5.5, with copy-ready prompts.
     zh: 用 Claude Opus 5.5 写代码渲染视频的案例和提示词。
+  - name: Photo AI Prompts
+    url: https://photoaiprompts.com/
+    en: Free library of 100 tested AI photo prompts with example outputs, camera/lens/lighting breakdowns, and a 6-slot optical prompt builder (no sign-up).
+    zh: 免费 AI 摄影提示词库，收录 100 条实测提示词与成图示例、镜头布光拆解及六槽位相机提示词生成器（免登录）。
