@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 213 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[返回目录](../../README_zh.md) · 全部 214 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-bicycle-courier-city-sequence"></a>
 ### 自行车快递员穿行市中心车流
@@ -55,6 +55,35 @@ The pumpkins behind it begin shaking violently as black smoke erupts from the gr
 The cat slowly walks toward the camera, staring directly into the lens. Its glowing eyes become brighter with every step.
 It suddenly stops inches from the camera, opens its mouth impossibly wide, revealing rows of terrifying sharp teeth, and unleashes a horrifying demonic scream.
 FINAL SHOT: Extreme close-up of the cat's fiery orange eyes and monstrous grin. The pumpkins behind it simultaneously explode into darkness as the screen cuts to black.
+```
+
+</details>
+
+<a id="seedance-black-coat-snowfield-walk"></a>
+### 黑大衣女子独行雪原
+
+<a href="https://x.com/ZyrenaNoor/status/2138145665750274234"><img src="../../previews/seedance-black-coat-snowfield-walk.jpg" width="360"></a>
+
+提示词按镜头顺序书写：先是侧面远景跟拍，再转为带明确运镜的近景人像，最后以远景背影收尾。统一的风格段落（镜头、色调、光线）以及人物一致性和防闪烁约束，保证各镜头之间画面稳定。
+
+Seedance 2.5 · 文生视频 · 出处: [@ZyrenaNoor on X](https://x.com/ZyrenaNoor/status/2138145665750274234) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`winter`](tags.md#tag-winter) [`snow`](tags.md#tag-snow) [`fashion`](tags.md#tag-fashion) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create an ultra-realistic cinematic winter fashion film featuring a beautiful young woman walking alone through a vast snowy landscape. She wears an elegant oversized black winter coat with a cozy black scarf, and has long, naturally flowing black hair.
+
+Soft snowflakes gently fall around her as the cold winter breeze moves her hair naturally. Begin with a wide cinematic side shot of her walking through the snow-covered field. Slowly transition into beautiful close-up portraits as she turns toward the camera with a gentle, natural smile.
+
+Capture delicate facial expressions, dreamy eye contact, subtle head movements, and peaceful emotional moments. She occasionally looks down and smiles softly before looking back toward the camera.
+
+End with a wide rear shot of her slowly walking away into the endless snowy landscape.
+
+Visual style: Korean winter cinematic aesthetic, soft blue-gray color grading, dreamy atmosphere, natural overcast lighting, shallow depth of field, realistic snowfall, 85mm portrait lens, smooth camera movements, professional fashion cinematography, photorealistic 4K quality.
+
+Maintain consistent facial identity, natural skin texture, realistic hair physics, and elegant movements throughout. No face distortion, no flickering, no sudden scene changes, no artificial expressions.
 ```
 
 </details>
@@ -5047,39 +5076,6 @@ A cinematic teen drama short film, shot in warm golden-hour autumn light on the 
 **Shot 4 (14–20s):** Low-angle wide shot looking straight up at a bright yellow steel goalpost crossbar cutting diagonally across a clear, deep-blue late-afternoon sky. Below it, three teenagers stand on the field looking upward with concern and frustration — one boy in a grey hoodie with a black backpack reaches up and starts climbing the vertical post, straining to reach something lodged at the top. Two girls stand nearby, one with long brown hair looking up anxiously, the other in a navy striped sweater raising both hands toward the sky in a pleading/frustrated gesture. Their phones are visibly stuck on top of the crossbar. Blurred autumn-orange treeline and stadium floodlight tower visible at the edges of frame.
 
 **Overall mood/theme:** "Messing with Amelia" backfires — a lighthearted teen revenge-prank narrative where the antagonist group's phones end up stranded on the stadium goalpost, and they're now desperately trying to climb up and fetch them. Comedic-ironic, youthful, slightly cinematic-trailer energy. Aspect ratio 1080x608, widescreen cinematic crop, subtle ambient wind/rustle sound design implied, no dialogue — purely visual storytelling with expressive reactions.
-```
-
-</details>
-
-<a id="seedance-tired-dad-daughter-drawing-reveal"></a>
-### 疲惫的爸爸看到女儿的画后动容
-
-<a href="https://x.com/Zarnab_with_Ai/status/2105974631106818101"><img src="../../previews/seedance-tired-dad-daughter-drawing-reveal.jpg" width="360"></a>
-
-提示词把20秒拆成清晰的段落（工作、分心、看画、拥抱），并用皮克斯式家庭电影风格、柔和暖光和浅景深固定画面。描述眉毛、眼神等细微面部动作，让从疲惫到感动的情绪转变更加清楚。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2105974631106818101) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`emotional`](tags.md#tag-emotional) [`pixar-style`](tags.md#tag-pixar-style)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a heartwarming cinematic 20-second 3D animated family scene in a cozy home office during a warm evening.
-
-A young father with curly brown hair, expressive eyebrows, and a red-and-blue Spider-Man inspired sweater sits at a wooden desk working on a laptop. Beside him is his adorable little baby girl wearing a beige knitted outfit and a cute bear-ear winter hat.
-
-The baby watches her father closely while he works. The father occasionally looks at her with a tired but loving expression, drinks from a white coffee mug, and continues typing on his laptop. The baby sits beside him in a small high chair, curiously observing everything.
-
-Show the father becoming distracted when the baby interacts with a small red toy car and a plate of food on the desk. Include natural facial expressions, subtle eye movements, gentle hand gestures, and realistic parent-child interaction.
-
-Later, the baby proudly shows her father a handmade drawing of the two of them together with a heart. The father's expression changes from tired and stressed to emotional, surprised, and deeply touched.
-
-End with the father smiling warmly, turning toward his daughter, embracing her lovingly, and giving her a gentle hug.
-
-Style: high-quality cinematic 3D animation, Pixar-inspired family-film aesthetic, soft warm indoor lighting, detailed expressive faces, realistic fabric and hair textures, cozy atmosphere, shallow depth of field, smooth character animation, natural camera movement, emotional storytelling.
-
-Vertical 9:16 composition, cinematic framing, consistent character appearance throughout, smooth transitions, detailed environment, wholesome emotional ending.
 ```
 
 </details>

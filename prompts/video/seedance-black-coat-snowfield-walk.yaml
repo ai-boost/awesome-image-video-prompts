@@ -1,0 +1,35 @@
+id: seedance-black-coat-snowfield-walk
+title:
+  en: Woman in black coat walks through snowy field
+  zh: 黑大衣女子独行雪原
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- winter
+- snow
+- fashion
+- portrait
+source:
+  name: '@ZyrenaNoor on X'
+  url: https://x.com/ZyrenaNoor/status/2138145665750274234
+  credit: ZyrenaNoor
+  captured: '2027-01-01'
+  posted: '2026-12-30'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ZyrenaNoor/status/2138145665750274234
+notes:
+  en: 'The prompt is written as a shot sequence: a wide side tracking shot, then close-up portraits with explicit camera moves, then a wide rear shot as she leaves. A fixed style block (lens, color grade, lighting) and identity and no-flicker constraints keep the look consistent across cuts.'
+  zh: 提示词按镜头顺序书写：先是侧面远景跟拍，再转为带明确运镜的近景人像，最后以远景背影收尾。统一的风格段落（镜头、色调、光线）以及人物一致性和防闪烁约束，保证各镜头之间画面稳定。
+prompt: |
+  Create an ultra-realistic cinematic winter fashion film featuring a beautiful young woman walking alone through a vast snowy landscape. She wears an elegant oversized black winter coat with a cozy black scarf, and has long, naturally flowing black hair.
+
+  Soft snowflakes gently fall around her as the cold winter breeze moves her hair naturally. Begin with a wide cinematic side shot of her walking through the snow-covered field. Slowly transition into beautiful close-up portraits as she turns toward the camera with a gentle, natural smile.
+
+  Capture delicate facial expressions, dreamy eye contact, subtle head movements, and peaceful emotional moments. She occasionally looks down and smiles softly before looking back toward the camera.
+
+  End with a wide rear shot of her slowly walking away into the endless snowy landscape.
+
+  Visual style: Korean winter cinematic aesthetic, soft blue-gray color grading, dreamy atmosphere, natural overcast lighting, shallow depth of field, realistic snowfall, 85mm portrait lens, smooth camera movements, professional fashion cinematography, photorealistic 4K quality.
+
+  Maintain consistent facial identity, natural skin texture, realistic hair physics, and elegant movements throughout. No face distortion, no flickering, no sudden scene changes, no artificial expressions.

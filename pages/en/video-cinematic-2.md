@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 213 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 214 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-beret-woman-masked-men-formation"></a>
 ### Woman in beret stands calm among masked men in formation
@@ -76,6 +76,35 @@ The pumpkins behind it begin shaking violently as black smoke erupts from the gr
 The cat slowly walks toward the camera, staring directly into the lens. Its glowing eyes become brighter with every step.
 It suddenly stops inches from the camera, opens its mouth impossibly wide, revealing rows of terrifying sharp teeth, and unleashes a horrifying demonic scream.
 FINAL SHOT: Extreme close-up of the cat's fiery orange eyes and monstrous grin. The pumpkins behind it simultaneously explode into darkness as the screen cuts to black.
+```
+
+</details>
+
+<a id="seedance-black-coat-snowfield-walk"></a>
+### Woman in black coat walks through snowy field
+
+<a href="https://x.com/ZyrenaNoor/status/2138145665750274234"><img src="../../previews/seedance-black-coat-snowfield-walk.jpg" width="360"></a>
+
+The prompt is written as a shot sequence: a wide side tracking shot, then close-up portraits with explicit camera moves, then a wide rear shot as she leaves. A fixed style block (lens, color grade, lighting) and identity and no-flicker constraints keep the look consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@ZyrenaNoor on X](https://x.com/ZyrenaNoor/status/2138145665750274234) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`winter`](tags.md#tag-winter) [`snow`](tags.md#tag-snow) [`fashion`](tags.md#tag-fashion) [`portrait`](tags.md#tag-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create an ultra-realistic cinematic winter fashion film featuring a beautiful young woman walking alone through a vast snowy landscape. She wears an elegant oversized black winter coat with a cozy black scarf, and has long, naturally flowing black hair.
+
+Soft snowflakes gently fall around her as the cold winter breeze moves her hair naturally. Begin with a wide cinematic side shot of her walking through the snow-covered field. Slowly transition into beautiful close-up portraits as she turns toward the camera with a gentle, natural smile.
+
+Capture delicate facial expressions, dreamy eye contact, subtle head movements, and peaceful emotional moments. She occasionally looks down and smiles softly before looking back toward the camera.
+
+End with a wide rear shot of her slowly walking away into the endless snowy landscape.
+
+Visual style: Korean winter cinematic aesthetic, soft blue-gray color grading, dreamy atmosphere, natural overcast lighting, shallow depth of field, realistic snowfall, 85mm portrait lens, smooth camera movements, professional fashion cinematography, photorealistic 4K quality.
+
+Maintain consistent facial identity, natural skin texture, realistic hair physics, and elegant movements throughout. No face distortion, no flickering, no sudden scene changes, no artificial expressions.
 ```
 
 </details>
@@ -5008,35 +5037,6 @@ Seedance 2.5 · Text-to-video · Source: [@noorlewisx on X](https://x.com/noorle
 
 ```text
 Two young attractive East Asian women working out together in a small indoor gym on a very hot day, AC is broken, room is steaming. Both wearing matching tight mint green long-sleeve crop tops that are completely soaked with sweat and clinging to their bodies, one wearing tight brown/grey high-waist leggings, the other wearing light grey sweatpants. Long dark hair tied in high ponytails, faces and necks glistening with sweat, wet hair sticking to skin. They are doing barbell squats on a Smith machine, intense strained expressions, sweat dripping from hands onto the knurled bar. Then they take a water break, drinking from plastic water bottles, water dripping down their chins and chests. After that they do forearm planks on blue yoga mats, laughing and competing who gives up first. Close-up shots of sweat drops, wet fabric, smiling faces. Gym background with standing fan, window AC units, large mirrors, black workout benches, dumbbell rack. Realistic lighting, slightly dim indoor gym atmosphere, cinematic, highly detailed, photorealistic.
-```
-
-</details>
-
-<a id="seedance-taco-chase-food-truck-animation"></a>
-### Woman at a neon food truck at night
-
-<a href="https://x.com/ai_anelia/status/2107655230628548720"><img src="../../previews/seedance-taco-chase-food-truck-animation.jpg" width="360"></a>
-
-The prompt is split into labeled sections for style, camera, story beats and audio, which gives the model a clear shot plan. Naming handheld tracking, low angles and a chain of comic escalations keeps the clip moving and easy to follow.
-
-Seedance 2.5 · Text-to-video · Source: [@ai_anelia on X](https://x.com/ai_anelia/status/2107655230628548720)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`food-truck`](tags.md#tag-food-truck) [`neon`](tags.md#tag-neon)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A stylish young woman with short wavy brown hair, a red bomber jacket, black cargo pants, and white sneakers works alone at a colorful late-night food truck.
-
-Style: Stylized cinematic 3D animation, expressive character acting, vibrant neon lighting, exaggerated physics, detailed environments, playful comedy, quirky animated-film aesthetic.
-
-Camera: Handheld-style tracking, dramatic low angles, overhead city views, quick push-ins, wide shots, and energetic close-ups.
-
-Story: While preparing a giant taco, a strong gust of wind sends the tortilla flying across the street. She chases it through the busy neon-lit city, dodging pedestrians and scooters, until it lands on a moving delivery van. She jumps onto the van, grabs it, and triumphantly holds it up—only for her hat to fly away.
-
-She chases the hat through a neon alley, somehow keeping the tortilla balanced on her head. She finally returns to the food truck, places the tortilla down proudly, and looks at the camera. A tiny pigeon immediately steals it.
-
-Audio: Lively city ambience, footsteps, traffic, comedic whooshes, playful music, food-truck sounds, and exaggerated impact effects. No dialogue.
 ```
 
 </details>

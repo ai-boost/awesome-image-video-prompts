@@ -1,6 +1,35 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 213 entries · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+[Back to the list](../../README.md) · All 214 entries · [1](video-cinematic.md) · [2](video-cinematic-2.md) · **3**
+
+<a id="seedance-taco-chase-food-truck-animation"></a>
+### Woman at a neon food truck at night
+
+<a href="https://x.com/ai_anelia/status/2107655230628548720"><img src="../../previews/seedance-taco-chase-food-truck-animation.jpg" width="360"></a>
+
+The prompt is split into labeled sections for style, camera, story beats and audio, which gives the model a clear shot plan. Naming handheld tracking, low angles and a chain of comic escalations keeps the clip moving and easy to follow.
+
+Seedance 2.5 · Text-to-video · Source: [@ai_anelia on X](https://x.com/ai_anelia/status/2107655230628548720)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`food-truck`](tags.md#tag-food-truck) [`neon`](tags.md#tag-neon)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A stylish young woman with short wavy brown hair, a red bomber jacket, black cargo pants, and white sneakers works alone at a colorful late-night food truck.
+
+Style: Stylized cinematic 3D animation, expressive character acting, vibrant neon lighting, exaggerated physics, detailed environments, playful comedy, quirky animated-film aesthetic.
+
+Camera: Handheld-style tracking, dramatic low angles, overhead city views, quick push-ins, wide shots, and energetic close-ups.
+
+Story: While preparing a giant taco, a strong gust of wind sends the tortilla flying across the street. She chases it through the busy neon-lit city, dodging pedestrians and scooters, until it lands on a moving delivery van. She jumps onto the van, grabs it, and triumphantly holds it up—only for her hat to fly away.
+
+She chases the hat through a neon alley, somehow keeping the tortilla balanced on her head. She finally returns to the food truck, places the tortilla down proudly, and looks at the camera. A tiny pigeon immediately steals it.
+
+Audio: Lively city ambience, footsteps, traffic, comedic whooshes, playful music, food-truck sounds, and exaggerated impact effects. No dialogue.
+```
+
+</details>
 
 <a id="seedance-teen-prank-goalpost-phones"></a>
 ### Teen prank backfires as phones get stuck on goalpost
